@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/connection
+// https://registry.terraform.io/providers/databricks/databricks/1.146.0/docs/resources/connection
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,66 +13,62 @@ import * as cdktn from 'cdktn';
 
 export interface ConnectionConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/connection#comment Connection#comment}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.146.0/docs/resources/connection#comment Connection#comment}
   */
   readonly comment?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/connection#connection_type Connection#connection_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.146.0/docs/resources/connection#connection_type Connection#connection_type}
   */
   readonly connectionType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/connection#id Connection#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.146.0/docs/resources/connection#id Connection#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/connection#name Connection#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.146.0/docs/resources/connection#name Connection#name}
   */
   readonly name?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/connection#options Connection#options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.146.0/docs/resources/connection#options Connection#options}
   */
   readonly options?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/connection#options_wo Connection#options_wo}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.146.0/docs/resources/connection#options_wo Connection#options_wo}
   */
   readonly optionsWo?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/connection#options_wo_version Connection#options_wo_version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.146.0/docs/resources/connection#options_wo_version Connection#options_wo_version}
   */
   readonly optionsWoVersion?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/connection#owner Connection#owner}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.146.0/docs/resources/connection#owner Connection#owner}
   */
   readonly owner?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/connection#parent Connection#parent}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.146.0/docs/resources/connection#parent Connection#parent}
   */
   readonly parent?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/connection#properties Connection#properties}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.146.0/docs/resources/connection#properties Connection#properties}
   */
   readonly properties?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/connection#read_only Connection#read_only}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.146.0/docs/resources/connection#read_only Connection#read_only}
   */
   readonly readOnly?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/connection#secrets Connection#secrets}
-  */
-  readonly secrets?: { [key: string]: string };
-  /**
   * environment_settings block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/connection#environment_settings Connection#environment_settings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.146.0/docs/resources/connection#environment_settings Connection#environment_settings}
   */
   readonly environmentSettings?: ConnectionEnvironmentSettings;
   /**
   * provider_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/connection#provider_config Connection#provider_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.146.0/docs/resources/connection#provider_config Connection#provider_config}
   */
   readonly providerConfig?: ConnectionProviderConfig;
 }
@@ -153,11 +149,11 @@ export class ConnectionProvisioningInfoList extends cdktn.ComplexList {
 }
 export interface ConnectionEnvironmentSettings {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/connection#environment_version Connection#environment_version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.146.0/docs/resources/connection#environment_version Connection#environment_version}
   */
   readonly environmentVersion?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/connection#java_dependencies Connection#java_dependencies}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.146.0/docs/resources/connection#java_dependencies Connection#java_dependencies}
   */
   readonly javaDependencies?: string[];
 }
@@ -270,7 +266,7 @@ export class ConnectionEnvironmentSettingsOutputReference extends cdktn.ComplexO
 }
 export interface ConnectionProviderConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/connection#workspace_id Connection#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.146.0/docs/resources/connection#workspace_id Connection#workspace_id}
   */
   readonly workspaceId?: string;
 }
@@ -354,7 +350,7 @@ export class ConnectionProviderConfigOutputReference extends cdktn.ComplexObject
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/connection databricks_connection}
+* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.146.0/docs/resources/connection databricks_connection}
 */
 export class Connection extends cdktn.TerraformResource {
 
@@ -370,7 +366,7 @@ export class Connection extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a Connection resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the Connection to import
-  * @param importFromId The id of the existing Connection that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/connection#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing Connection that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.146.0/docs/resources/connection#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the Connection to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -382,7 +378,7 @@ export class Connection extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/connection databricks_connection} Resource
+  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.146.0/docs/resources/connection databricks_connection} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -393,7 +389,7 @@ export class Connection extends cdktn.TerraformResource {
       terraformResourceType: 'databricks_connection',
       terraformGeneratorMetadata: {
         providerName: 'databricks',
-        providerVersion: '1.145.0',
+        providerVersion: '1.146.0',
         providerVersionConstraint: '~> 1.0'
       },
       provider: config.provider,
@@ -415,7 +411,6 @@ export class Connection extends cdktn.TerraformResource {
     this._parent = config.parent;
     this._properties = config.properties;
     this._readOnly = config.readOnly;
-    this._secrets = config.secrets;
     this._environmentSettings.internalValue = config.environmentSettings;
     this._providerConfig.internalValue = config.providerConfig;
   }
@@ -639,22 +634,6 @@ export class Connection extends cdktn.TerraformResource {
     return this._readOnly;
   }
 
-  // secrets - computed: false, optional: true, required: false
-  private _secrets?: { [key: string]: string }; 
-  public get secrets() {
-    return this.getStringMapAttribute('secrets');
-  }
-  public set secrets(value: { [key: string]: string }) {
-    this._secrets = value;
-  }
-  public resetSecrets() {
-    this._secrets = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretsInput() {
-    return this._secrets;
-  }
-
   // securable_type - computed: true, optional: false, required: false
   public get securableType() {
     return this.getStringAttribute('securable_type');
@@ -724,7 +703,6 @@ export class Connection extends cdktn.TerraformResource {
       parent: cdktn.stringToTerraform(this._parent),
       properties: cdktn.hashMapper(cdktn.stringToTerraform)(this._properties),
       read_only: cdktn.booleanToTerraform(this._readOnly),
-      secrets: cdktn.hashMapper(cdktn.stringToTerraform)(this._secrets),
       environment_settings: connectionEnvironmentSettingsToTerraform(this._environmentSettings.internalValue),
       provider_config: connectionProviderConfigToTerraform(this._providerConfig.internalValue),
     };
@@ -797,12 +775,6 @@ export class Connection extends cdktn.TerraformResource {
         isBlock: false,
         type: "simple",
         storageClassType: "boolean",
-      },
-      secrets: {
-        value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(this._secrets),
-        isBlock: false,
-        type: "map",
-        storageClassType: "stringMap",
       },
       environment_settings: {
         value: connectionEnvironmentSettingsToHclTerraform(this._environmentSettings.internalValue),
