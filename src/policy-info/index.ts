@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info
+// https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,73 +13,77 @@ import * as cdktn from 'cdktn';
 
 export interface PolicyInfoConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#column_mask PolicyInfo#column_mask}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#column_mask PolicyInfo#column_mask}
   */
   readonly columnMask?: PolicyInfoColumnMask;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#comment PolicyInfo#comment}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#comment PolicyInfo#comment}
   */
   readonly comment?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#deny PolicyInfo#deny}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#deny PolicyInfo#deny}
   */
   readonly deny?: PolicyInfoDeny;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#except_principals PolicyInfo#except_principals}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#except_principals PolicyInfo#except_principals}
   */
   readonly exceptPrincipals?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#for_securable_type PolicyInfo#for_securable_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#for_securable_type PolicyInfo#for_securable_type}
   */
   readonly forSecurableType: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#grant PolicyInfo#grant}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#grant PolicyInfo#grant}
   */
   readonly grant?: PolicyInfoGrant;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#match_columns PolicyInfo#match_columns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#match_columns PolicyInfo#match_columns}
   */
   readonly matchColumns?: PolicyInfoMatchColumns[] | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#name PolicyInfo#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#name PolicyInfo#name}
   */
   readonly name?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#on_securable_fullname PolicyInfo#on_securable_fullname}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#on_securable_fullname PolicyInfo#on_securable_fullname}
   */
   readonly onSecurableFullname?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#on_securable_type PolicyInfo#on_securable_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#on_securable_type PolicyInfo#on_securable_type}
   */
   readonly onSecurableType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#policy_type PolicyInfo#policy_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#policy_type PolicyInfo#policy_type}
   */
   readonly policyType: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#provider_config PolicyInfo#provider_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#provider_config PolicyInfo#provider_config}
   */
   readonly providerConfig?: PolicyInfoProviderConfig;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#row_filter PolicyInfo#row_filter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#row_filter PolicyInfo#row_filter}
   */
   readonly rowFilter?: PolicyInfoRowFilter;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#to_principals PolicyInfo#to_principals}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#service PolicyInfo#service}
+  */
+  readonly service?: PolicyInfoService;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#to_principals PolicyInfo#to_principals}
   */
   readonly toPrincipals: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#when_condition PolicyInfo#when_condition}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#when_condition PolicyInfo#when_condition}
   */
   readonly whenCondition?: string;
 }
 export interface PolicyInfoColumnMaskUsingFunctionArgExpressionTagIntrospectionColumnTagValue {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#column_alias PolicyInfo#column_alias}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#column_alias PolicyInfo#column_alias}
   */
   readonly columnAlias: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#tag_key PolicyInfo#tag_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#tag_key PolicyInfo#tag_key}
   */
   readonly tagKey: string;
 }
@@ -196,7 +200,7 @@ export class PolicyInfoColumnMaskUsingFunctionArgExpressionTagIntrospectionColum
 }
 export interface PolicyInfoColumnMaskUsingFunctionArgExpressionTagIntrospectionTagValue {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#tag_key PolicyInfo#tag_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#tag_key PolicyInfo#tag_key}
   */
   readonly tagKey: string;
 }
@@ -287,11 +291,11 @@ export class PolicyInfoColumnMaskUsingFunctionArgExpressionTagIntrospectionTagVa
 }
 export interface PolicyInfoColumnMaskUsingFunctionArgExpressionTagIntrospection {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#column_tag_value PolicyInfo#column_tag_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#column_tag_value PolicyInfo#column_tag_value}
   */
   readonly columnTagValue?: PolicyInfoColumnMaskUsingFunctionArgExpressionTagIntrospectionColumnTagValue;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#tag_value PolicyInfo#tag_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#tag_value PolicyInfo#tag_value}
   */
   readonly tagValue?: PolicyInfoColumnMaskUsingFunctionArgExpressionTagIntrospectionTagValue;
 }
@@ -414,7 +418,7 @@ export class PolicyInfoColumnMaskUsingFunctionArgExpressionTagIntrospectionOutpu
 }
 export interface PolicyInfoColumnMaskUsingFunctionArgExpression {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#tag_introspection PolicyInfo#tag_introspection}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#tag_introspection PolicyInfo#tag_introspection}
   */
   readonly tagIntrospection?: PolicyInfoColumnMaskUsingFunctionArgExpressionTagIntrospection;
 }
@@ -508,15 +512,15 @@ export class PolicyInfoColumnMaskUsingFunctionArgExpressionOutputReference exten
 }
 export interface PolicyInfoColumnMaskUsing {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#alias PolicyInfo#alias}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#alias PolicyInfo#alias}
   */
   readonly alias?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#constant PolicyInfo#constant}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#constant PolicyInfo#constant}
   */
   readonly constant?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#function_arg_expression PolicyInfo#function_arg_expression}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#function_arg_expression PolicyInfo#function_arg_expression}
   */
   readonly functionArgExpression?: PolicyInfoColumnMaskUsingFunctionArgExpression;
 }
@@ -690,15 +694,15 @@ export class PolicyInfoColumnMaskUsingList extends cdktn.ComplexList {
 }
 export interface PolicyInfoColumnMask {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#function_name PolicyInfo#function_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#function_name PolicyInfo#function_name}
   */
   readonly functionName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#on_column PolicyInfo#on_column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#on_column PolicyInfo#on_column}
   */
   readonly onColumn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#using PolicyInfo#using}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#using PolicyInfo#using}
   */
   readonly using?: PolicyInfoColumnMaskUsing[] | cdktn.IResolvable;
 }
@@ -844,7 +848,7 @@ export class PolicyInfoColumnMaskOutputReference extends cdktn.ComplexObject {
 }
 export interface PolicyInfoDeny {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#privileges PolicyInfo#privileges}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#privileges PolicyInfo#privileges}
   */
   readonly privileges: string[];
 }
@@ -935,11 +939,11 @@ export class PolicyInfoDenyOutputReference extends cdktn.ComplexObject {
 }
 export interface PolicyInfoGovernedTags {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#tag_key PolicyInfo#tag_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#tag_key PolicyInfo#tag_key}
   */
   readonly tagKey: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#tag_value PolicyInfo#tag_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#tag_value PolicyInfo#tag_value}
   */
   readonly tagValue?: string;
 }
@@ -1071,7 +1075,7 @@ export class PolicyInfoGovernedTagsList extends cdktn.ComplexList {
 }
 export interface PolicyInfoGrant {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#privileges PolicyInfo#privileges}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#privileges PolicyInfo#privileges}
   */
   readonly privileges: string[];
 }
@@ -1162,11 +1166,11 @@ export class PolicyInfoGrantOutputReference extends cdktn.ComplexObject {
 }
 export interface PolicyInfoMatchColumns {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#alias PolicyInfo#alias}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#alias PolicyInfo#alias}
   */
   readonly alias?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#condition PolicyInfo#condition}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#condition PolicyInfo#condition}
   */
   readonly condition?: string;
 }
@@ -1311,7 +1315,7 @@ export class PolicyInfoMatchColumnsList extends cdktn.ComplexList {
 }
 export interface PolicyInfoProviderConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#workspace_id PolicyInfo#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#workspace_id PolicyInfo#workspace_id}
   */
   readonly workspaceId?: string;
 }
@@ -1405,11 +1409,11 @@ export class PolicyInfoProviderConfigOutputReference extends cdktn.ComplexObject
 }
 export interface PolicyInfoRowFilterUsingFunctionArgExpressionTagIntrospectionColumnTagValue {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#column_alias PolicyInfo#column_alias}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#column_alias PolicyInfo#column_alias}
   */
   readonly columnAlias: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#tag_key PolicyInfo#tag_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#tag_key PolicyInfo#tag_key}
   */
   readonly tagKey: string;
 }
@@ -1526,7 +1530,7 @@ export class PolicyInfoRowFilterUsingFunctionArgExpressionTagIntrospectionColumn
 }
 export interface PolicyInfoRowFilterUsingFunctionArgExpressionTagIntrospectionTagValue {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#tag_key PolicyInfo#tag_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#tag_key PolicyInfo#tag_key}
   */
   readonly tagKey: string;
 }
@@ -1617,11 +1621,11 @@ export class PolicyInfoRowFilterUsingFunctionArgExpressionTagIntrospectionTagVal
 }
 export interface PolicyInfoRowFilterUsingFunctionArgExpressionTagIntrospection {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#column_tag_value PolicyInfo#column_tag_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#column_tag_value PolicyInfo#column_tag_value}
   */
   readonly columnTagValue?: PolicyInfoRowFilterUsingFunctionArgExpressionTagIntrospectionColumnTagValue;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#tag_value PolicyInfo#tag_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#tag_value PolicyInfo#tag_value}
   */
   readonly tagValue?: PolicyInfoRowFilterUsingFunctionArgExpressionTagIntrospectionTagValue;
 }
@@ -1744,7 +1748,7 @@ export class PolicyInfoRowFilterUsingFunctionArgExpressionTagIntrospectionOutput
 }
 export interface PolicyInfoRowFilterUsingFunctionArgExpression {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#tag_introspection PolicyInfo#tag_introspection}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#tag_introspection PolicyInfo#tag_introspection}
   */
   readonly tagIntrospection?: PolicyInfoRowFilterUsingFunctionArgExpressionTagIntrospection;
 }
@@ -1838,15 +1842,15 @@ export class PolicyInfoRowFilterUsingFunctionArgExpressionOutputReference extend
 }
 export interface PolicyInfoRowFilterUsing {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#alias PolicyInfo#alias}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#alias PolicyInfo#alias}
   */
   readonly alias?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#constant PolicyInfo#constant}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#constant PolicyInfo#constant}
   */
   readonly constant?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#function_arg_expression PolicyInfo#function_arg_expression}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#function_arg_expression PolicyInfo#function_arg_expression}
   */
   readonly functionArgExpression?: PolicyInfoRowFilterUsingFunctionArgExpression;
 }
@@ -2020,11 +2024,11 @@ export class PolicyInfoRowFilterUsingList extends cdktn.ComplexList {
 }
 export interface PolicyInfoRowFilter {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#function_name PolicyInfo#function_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#function_name PolicyInfo#function_name}
   */
   readonly functionName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#using PolicyInfo#using}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#using PolicyInfo#using}
   */
   readonly using?: PolicyInfoRowFilterUsing[] | cdktn.IResolvable;
 }
@@ -2142,9 +2146,1648 @@ export class PolicyInfoRowFilterOutputReference extends cdktn.ComplexObject {
     return this._using.internalValue;
   }
 }
+export interface PolicyInfoServiceBuiltinLlmJudge {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#guardrail PolicyInfo#guardrail}
+  */
+  readonly guardrail: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#model_service_name PolicyInfo#model_service_name}
+  */
+  readonly modelServiceName: string;
+}
+
+export function policyInfoServiceBuiltinLlmJudgeToTerraform(struct?: PolicyInfoServiceBuiltinLlmJudge | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    guardrail: cdktn.stringToTerraform(struct!.guardrail),
+    model_service_name: cdktn.stringToTerraform(struct!.modelServiceName),
+  }
+}
+
+
+export function policyInfoServiceBuiltinLlmJudgeToHclTerraform(struct?: PolicyInfoServiceBuiltinLlmJudge | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    guardrail: {
+      value: cdktn.stringToHclTerraform(struct!.guardrail),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    model_service_name: {
+      value: cdktn.stringToHclTerraform(struct!.modelServiceName),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class PolicyInfoServiceBuiltinLlmJudgeOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): PolicyInfoServiceBuiltinLlmJudge | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._guardrail !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.guardrail = this._guardrail;
+    }
+    if (this._modelServiceName !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.modelServiceName = this._modelServiceName;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: PolicyInfoServiceBuiltinLlmJudge | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._guardrail = undefined;
+      this._modelServiceName = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._guardrail = value.guardrail;
+      this._modelServiceName = value.modelServiceName;
+    }
+  }
+
+  // guardrail - computed: false, optional: false, required: true
+  private _guardrail?: string; 
+  public get guardrail() {
+    return this.getStringAttribute('guardrail');
+  }
+  public set guardrail(value: string) {
+    this._guardrail = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get guardrailInput() {
+    return this._guardrail;
+  }
+
+  // is_deleted - computed: true, optional: false, required: false
+  public get isDeleted() {
+    return this.getBooleanAttribute('is_deleted');
+  }
+
+  // model_service_name - computed: false, optional: false, required: true
+  private _modelServiceName?: string; 
+  public get modelServiceName() {
+    return this.getStringAttribute('model_service_name');
+  }
+  public set modelServiceName(value: string) {
+    this._modelServiceName = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get modelServiceNameInput() {
+    return this._modelServiceName;
+  }
+}
+export interface PolicyInfoServiceBuiltinSensitiveDataClassifiers {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#classifier_name PolicyInfo#classifier_name}
+  */
+  readonly classifierName: string;
+}
+
+export function policyInfoServiceBuiltinSensitiveDataClassifiersToTerraform(struct?: PolicyInfoServiceBuiltinSensitiveDataClassifiers | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    classifier_name: cdktn.stringToTerraform(struct!.classifierName),
+  }
+}
+
+
+export function policyInfoServiceBuiltinSensitiveDataClassifiersToHclTerraform(struct?: PolicyInfoServiceBuiltinSensitiveDataClassifiers | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    classifier_name: {
+      value: cdktn.stringToHclTerraform(struct!.classifierName),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class PolicyInfoServiceBuiltinSensitiveDataClassifiersOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): PolicyInfoServiceBuiltinSensitiveDataClassifiers | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._classifierName !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.classifierName = this._classifierName;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: PolicyInfoServiceBuiltinSensitiveDataClassifiers | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._classifierName = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._classifierName = value.classifierName;
+    }
+  }
+
+  // classifier_name - computed: false, optional: false, required: true
+  private _classifierName?: string; 
+  public get classifierName() {
+    return this.getStringAttribute('classifier_name');
+  }
+  public set classifierName(value: string) {
+    this._classifierName = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get classifierNameInput() {
+    return this._classifierName;
+  }
+}
+
+export class PolicyInfoServiceBuiltinSensitiveDataClassifiersList extends cdktn.ComplexList {
+  public internalValue? : PolicyInfoServiceBuiltinSensitiveDataClassifiers[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): PolicyInfoServiceBuiltinSensitiveDataClassifiersOutputReference {
+    return new PolicyInfoServiceBuiltinSensitiveDataClassifiersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface PolicyInfoServiceBuiltinSensitiveData {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#action PolicyInfo#action}
+  */
+  readonly action: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#classifiers PolicyInfo#classifiers}
+  */
+  readonly classifiers: PolicyInfoServiceBuiltinSensitiveDataClassifiers[] | cdktn.IResolvable;
+}
+
+export function policyInfoServiceBuiltinSensitiveDataToTerraform(struct?: PolicyInfoServiceBuiltinSensitiveData | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    action: cdktn.stringToTerraform(struct!.action),
+    classifiers: cdktn.listMapper(policyInfoServiceBuiltinSensitiveDataClassifiersToTerraform, false)(struct!.classifiers),
+  }
+}
+
+
+export function policyInfoServiceBuiltinSensitiveDataToHclTerraform(struct?: PolicyInfoServiceBuiltinSensitiveData | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    action: {
+      value: cdktn.stringToHclTerraform(struct!.action),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    classifiers: {
+      value: cdktn.listMapperHcl(policyInfoServiceBuiltinSensitiveDataClassifiersToHclTerraform, false)(struct!.classifiers),
+      isBlock: true,
+      type: "list",
+      storageClassType: "PolicyInfoServiceBuiltinSensitiveDataClassifiersList",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class PolicyInfoServiceBuiltinSensitiveDataOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): PolicyInfoServiceBuiltinSensitiveData | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._action !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.action = this._action;
+    }
+    if (this._classifiers?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.classifiers = this._classifiers?.internalValue;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: PolicyInfoServiceBuiltinSensitiveData | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._action = undefined;
+      this._classifiers.internalValue = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._action = value.action;
+      this._classifiers.internalValue = value.classifiers;
+    }
+  }
+
+  // action - computed: false, optional: false, required: true
+  private _action?: string; 
+  public get action() {
+    return this.getStringAttribute('action');
+  }
+  public set action(value: string) {
+    this._action = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get actionInput() {
+    return this._action;
+  }
+
+  // classifiers - computed: false, optional: false, required: true
+  private _classifiers = new PolicyInfoServiceBuiltinSensitiveDataClassifiersList(this, "classifiers", false);
+  public get classifiers() {
+    return this._classifiers;
+  }
+  public putClassifiers(value: PolicyInfoServiceBuiltinSensitiveDataClassifiers[] | cdktn.IResolvable) {
+    this._classifiers.internalValue = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get classifiersInput() {
+    return this._classifiers.internalValue;
+  }
+}
+export interface PolicyInfoServiceBuiltin {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#llm_judge PolicyInfo#llm_judge}
+  */
+  readonly llmJudge?: PolicyInfoServiceBuiltinLlmJudge;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#sensitive_data PolicyInfo#sensitive_data}
+  */
+  readonly sensitiveData?: PolicyInfoServiceBuiltinSensitiveData;
+}
+
+export function policyInfoServiceBuiltinToTerraform(struct?: PolicyInfoServiceBuiltin | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    llm_judge: policyInfoServiceBuiltinLlmJudgeToTerraform(struct!.llmJudge),
+    sensitive_data: policyInfoServiceBuiltinSensitiveDataToTerraform(struct!.sensitiveData),
+  }
+}
+
+
+export function policyInfoServiceBuiltinToHclTerraform(struct?: PolicyInfoServiceBuiltin | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    llm_judge: {
+      value: policyInfoServiceBuiltinLlmJudgeToHclTerraform(struct!.llmJudge),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "PolicyInfoServiceBuiltinLlmJudge",
+    },
+    sensitive_data: {
+      value: policyInfoServiceBuiltinSensitiveDataToHclTerraform(struct!.sensitiveData),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "PolicyInfoServiceBuiltinSensitiveData",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class PolicyInfoServiceBuiltinOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): PolicyInfoServiceBuiltin | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._llmJudge?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.llmJudge = this._llmJudge?.internalValue;
+    }
+    if (this._sensitiveData?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.sensitiveData = this._sensitiveData?.internalValue;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: PolicyInfoServiceBuiltin | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._llmJudge.internalValue = undefined;
+      this._sensitiveData.internalValue = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._llmJudge.internalValue = value.llmJudge;
+      this._sensitiveData.internalValue = value.sensitiveData;
+    }
+  }
+
+  // llm_judge - computed: false, optional: true, required: false
+  private _llmJudge = new PolicyInfoServiceBuiltinLlmJudgeOutputReference(this, "llm_judge");
+  public get llmJudge() {
+    return this._llmJudge;
+  }
+  public putLlmJudge(value: PolicyInfoServiceBuiltinLlmJudge) {
+    this._llmJudge.internalValue = value;
+  }
+  public resetLlmJudge() {
+    this._llmJudge.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get llmJudgeInput() {
+    return this._llmJudge.internalValue;
+  }
+
+  // sensitive_data - computed: false, optional: true, required: false
+  private _sensitiveData = new PolicyInfoServiceBuiltinSensitiveDataOutputReference(this, "sensitive_data");
+  public get sensitiveData() {
+    return this._sensitiveData;
+  }
+  public putSensitiveData(value: PolicyInfoServiceBuiltinSensitiveData) {
+    this._sensitiveData.internalValue = value;
+  }
+  public resetSensitiveData() {
+    this._sensitiveData.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get sensitiveDataInput() {
+    return this._sensitiveData.internalValue;
+  }
+}
+export interface PolicyInfoServiceConversationWindow {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#max_turns PolicyInfo#max_turns}
+  */
+  readonly maxTurns?: number;
+}
+
+export function policyInfoServiceConversationWindowToTerraform(struct?: PolicyInfoServiceConversationWindow | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    max_turns: cdktn.numberToTerraform(struct!.maxTurns),
+  }
+}
+
+
+export function policyInfoServiceConversationWindowToHclTerraform(struct?: PolicyInfoServiceConversationWindow | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    max_turns: {
+      value: cdktn.numberToHclTerraform(struct!.maxTurns),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class PolicyInfoServiceConversationWindowOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): PolicyInfoServiceConversationWindow | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._maxTurns !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.maxTurns = this._maxTurns;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: PolicyInfoServiceConversationWindow | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._maxTurns = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._maxTurns = value.maxTurns;
+    }
+  }
+
+  // max_turns - computed: false, optional: true, required: false
+  private _maxTurns?: number; 
+  public get maxTurns() {
+    return this.getNumberAttribute('max_turns');
+  }
+  public set maxTurns(value: number) {
+    this._maxTurns = value;
+  }
+  public resetMaxTurns() {
+    this._maxTurns = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get maxTurnsInput() {
+    return this._maxTurns;
+  }
+}
+export interface PolicyInfoServiceCustomLlmJudge {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#action PolicyInfo#action}
+  */
+  readonly action: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#model_service_name PolicyInfo#model_service_name}
+  */
+  readonly modelServiceName: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#prompt PolicyInfo#prompt}
+  */
+  readonly prompt: string;
+}
+
+export function policyInfoServiceCustomLlmJudgeToTerraform(struct?: PolicyInfoServiceCustomLlmJudge | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    action: cdktn.stringToTerraform(struct!.action),
+    model_service_name: cdktn.stringToTerraform(struct!.modelServiceName),
+    prompt: cdktn.stringToTerraform(struct!.prompt),
+  }
+}
+
+
+export function policyInfoServiceCustomLlmJudgeToHclTerraform(struct?: PolicyInfoServiceCustomLlmJudge | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    action: {
+      value: cdktn.stringToHclTerraform(struct!.action),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    model_service_name: {
+      value: cdktn.stringToHclTerraform(struct!.modelServiceName),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    prompt: {
+      value: cdktn.stringToHclTerraform(struct!.prompt),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class PolicyInfoServiceCustomLlmJudgeOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): PolicyInfoServiceCustomLlmJudge | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._action !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.action = this._action;
+    }
+    if (this._modelServiceName !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.modelServiceName = this._modelServiceName;
+    }
+    if (this._prompt !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.prompt = this._prompt;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: PolicyInfoServiceCustomLlmJudge | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._action = undefined;
+      this._modelServiceName = undefined;
+      this._prompt = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._action = value.action;
+      this._modelServiceName = value.modelServiceName;
+      this._prompt = value.prompt;
+    }
+  }
+
+  // action - computed: false, optional: false, required: true
+  private _action?: string; 
+  public get action() {
+    return this.getStringAttribute('action');
+  }
+  public set action(value: string) {
+    this._action = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get actionInput() {
+    return this._action;
+  }
+
+  // is_deleted - computed: true, optional: false, required: false
+  public get isDeleted() {
+    return this.getBooleanAttribute('is_deleted');
+  }
+
+  // model_service_name - computed: false, optional: false, required: true
+  private _modelServiceName?: string; 
+  public get modelServiceName() {
+    return this.getStringAttribute('model_service_name');
+  }
+  public set modelServiceName(value: string) {
+    this._modelServiceName = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get modelServiceNameInput() {
+    return this._modelServiceName;
+  }
+
+  // prompt - computed: false, optional: false, required: true
+  private _prompt?: string; 
+  public get prompt() {
+    return this.getStringAttribute('prompt');
+  }
+  public set prompt(value: string) {
+    this._prompt = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get promptInput() {
+    return this._prompt;
+  }
+}
+export interface PolicyInfoServiceCustomPythonFunction {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#config PolicyInfo#config}
+  */
+  readonly config?: { [key: string]: string };
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#function_name PolicyInfo#function_name}
+  */
+  readonly functionName: string;
+}
+
+export function policyInfoServiceCustomPythonFunctionToTerraform(struct?: PolicyInfoServiceCustomPythonFunction | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    config: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.config),
+    function_name: cdktn.stringToTerraform(struct!.functionName),
+  }
+}
+
+
+export function policyInfoServiceCustomPythonFunctionToHclTerraform(struct?: PolicyInfoServiceCustomPythonFunction | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    config: {
+      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.config),
+      isBlock: false,
+      type: "map",
+      storageClassType: "stringMap",
+    },
+    function_name: {
+      value: cdktn.stringToHclTerraform(struct!.functionName),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class PolicyInfoServiceCustomPythonFunctionOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): PolicyInfoServiceCustomPythonFunction | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._config !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.config = this._config;
+    }
+    if (this._functionName !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.functionName = this._functionName;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: PolicyInfoServiceCustomPythonFunction | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._config = undefined;
+      this._functionName = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._config = value.config;
+      this._functionName = value.functionName;
+    }
+  }
+
+  // config - computed: false, optional: true, required: false
+  private _config?: { [key: string]: string }; 
+  public get config() {
+    return this.getStringMapAttribute('config');
+  }
+  public set config(value: { [key: string]: string }) {
+    this._config = value;
+  }
+  public resetConfig() {
+    this._config = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get configInput() {
+    return this._config;
+  }
+
+  // function_name - computed: false, optional: false, required: true
+  private _functionName?: string; 
+  public get functionName() {
+    return this.getStringAttribute('function_name');
+  }
+  public set functionName(value: string) {
+    this._functionName = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get functionNameInput() {
+    return this._functionName;
+  }
+
+  // is_deleted - computed: true, optional: false, required: false
+  public get isDeleted() {
+    return this.getBooleanAttribute('is_deleted');
+  }
+}
+export interface PolicyInfoServiceCustomSqlFunction {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#function_name PolicyInfo#function_name}
+  */
+  readonly functionName: string;
+}
+
+export function policyInfoServiceCustomSqlFunctionToTerraform(struct?: PolicyInfoServiceCustomSqlFunction | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    function_name: cdktn.stringToTerraform(struct!.functionName),
+  }
+}
+
+
+export function policyInfoServiceCustomSqlFunctionToHclTerraform(struct?: PolicyInfoServiceCustomSqlFunction | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    function_name: {
+      value: cdktn.stringToHclTerraform(struct!.functionName),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class PolicyInfoServiceCustomSqlFunctionOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): PolicyInfoServiceCustomSqlFunction | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._functionName !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.functionName = this._functionName;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: PolicyInfoServiceCustomSqlFunction | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._functionName = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._functionName = value.functionName;
+    }
+  }
+
+  // function_name - computed: false, optional: false, required: true
+  private _functionName?: string; 
+  public get functionName() {
+    return this.getStringAttribute('function_name');
+  }
+  public set functionName(value: string) {
+    this._functionName = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get functionNameInput() {
+    return this._functionName;
+  }
+
+  // is_deleted - computed: true, optional: false, required: false
+  public get isDeleted() {
+    return this.getBooleanAttribute('is_deleted');
+  }
+}
+export interface PolicyInfoServiceCustom {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#llm_judge PolicyInfo#llm_judge}
+  */
+  readonly llmJudge?: PolicyInfoServiceCustomLlmJudge;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#python_function PolicyInfo#python_function}
+  */
+  readonly pythonFunction?: PolicyInfoServiceCustomPythonFunction;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#sql_function PolicyInfo#sql_function}
+  */
+  readonly sqlFunction?: PolicyInfoServiceCustomSqlFunction;
+}
+
+export function policyInfoServiceCustomToTerraform(struct?: PolicyInfoServiceCustom | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    llm_judge: policyInfoServiceCustomLlmJudgeToTerraform(struct!.llmJudge),
+    python_function: policyInfoServiceCustomPythonFunctionToTerraform(struct!.pythonFunction),
+    sql_function: policyInfoServiceCustomSqlFunctionToTerraform(struct!.sqlFunction),
+  }
+}
+
+
+export function policyInfoServiceCustomToHclTerraform(struct?: PolicyInfoServiceCustom | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    llm_judge: {
+      value: policyInfoServiceCustomLlmJudgeToHclTerraform(struct!.llmJudge),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "PolicyInfoServiceCustomLlmJudge",
+    },
+    python_function: {
+      value: policyInfoServiceCustomPythonFunctionToHclTerraform(struct!.pythonFunction),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "PolicyInfoServiceCustomPythonFunction",
+    },
+    sql_function: {
+      value: policyInfoServiceCustomSqlFunctionToHclTerraform(struct!.sqlFunction),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "PolicyInfoServiceCustomSqlFunction",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class PolicyInfoServiceCustomOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): PolicyInfoServiceCustom | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._llmJudge?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.llmJudge = this._llmJudge?.internalValue;
+    }
+    if (this._pythonFunction?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.pythonFunction = this._pythonFunction?.internalValue;
+    }
+    if (this._sqlFunction?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.sqlFunction = this._sqlFunction?.internalValue;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: PolicyInfoServiceCustom | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._llmJudge.internalValue = undefined;
+      this._pythonFunction.internalValue = undefined;
+      this._sqlFunction.internalValue = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._llmJudge.internalValue = value.llmJudge;
+      this._pythonFunction.internalValue = value.pythonFunction;
+      this._sqlFunction.internalValue = value.sqlFunction;
+    }
+  }
+
+  // llm_judge - computed: false, optional: true, required: false
+  private _llmJudge = new PolicyInfoServiceCustomLlmJudgeOutputReference(this, "llm_judge");
+  public get llmJudge() {
+    return this._llmJudge;
+  }
+  public putLlmJudge(value: PolicyInfoServiceCustomLlmJudge) {
+    this._llmJudge.internalValue = value;
+  }
+  public resetLlmJudge() {
+    this._llmJudge.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get llmJudgeInput() {
+    return this._llmJudge.internalValue;
+  }
+
+  // python_function - computed: false, optional: true, required: false
+  private _pythonFunction = new PolicyInfoServiceCustomPythonFunctionOutputReference(this, "python_function");
+  public get pythonFunction() {
+    return this._pythonFunction;
+  }
+  public putPythonFunction(value: PolicyInfoServiceCustomPythonFunction) {
+    this._pythonFunction.internalValue = value;
+  }
+  public resetPythonFunction() {
+    this._pythonFunction.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get pythonFunctionInput() {
+    return this._pythonFunction.internalValue;
+  }
+
+  // sql_function - computed: false, optional: true, required: false
+  private _sqlFunction = new PolicyInfoServiceCustomSqlFunctionOutputReference(this, "sql_function");
+  public get sqlFunction() {
+    return this._sqlFunction;
+  }
+  public putSqlFunction(value: PolicyInfoServiceCustomSqlFunction) {
+    this._sqlFunction.internalValue = value;
+  }
+  public resetSqlFunction() {
+    this._sqlFunction.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get sqlFunctionInput() {
+    return this._sqlFunction.internalValue;
+  }
+}
+export interface PolicyInfoServiceExternal {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#connection_name PolicyInfo#connection_name}
+  */
+  readonly connectionName: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#path PolicyInfo#path}
+  */
+  readonly path?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#policy_config PolicyInfo#policy_config}
+  */
+  readonly policyConfig?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#timeout PolicyInfo#timeout}
+  */
+  readonly timeout?: string;
+}
+
+export function policyInfoServiceExternalToTerraform(struct?: PolicyInfoServiceExternal | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    connection_name: cdktn.stringToTerraform(struct!.connectionName),
+    path: cdktn.stringToTerraform(struct!.path),
+    policy_config: cdktn.stringToTerraform(struct!.policyConfig),
+    timeout: cdktn.stringToTerraform(struct!.timeout),
+  }
+}
+
+
+export function policyInfoServiceExternalToHclTerraform(struct?: PolicyInfoServiceExternal | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    connection_name: {
+      value: cdktn.stringToHclTerraform(struct!.connectionName),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    path: {
+      value: cdktn.stringToHclTerraform(struct!.path),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    policy_config: {
+      value: cdktn.stringToHclTerraform(struct!.policyConfig),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    timeout: {
+      value: cdktn.stringToHclTerraform(struct!.timeout),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class PolicyInfoServiceExternalOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): PolicyInfoServiceExternal | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._connectionName !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.connectionName = this._connectionName;
+    }
+    if (this._path !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.path = this._path;
+    }
+    if (this._policyConfig !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.policyConfig = this._policyConfig;
+    }
+    if (this._timeout !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.timeout = this._timeout;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: PolicyInfoServiceExternal | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._connectionName = undefined;
+      this._path = undefined;
+      this._policyConfig = undefined;
+      this._timeout = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._connectionName = value.connectionName;
+      this._path = value.path;
+      this._policyConfig = value.policyConfig;
+      this._timeout = value.timeout;
+    }
+  }
+
+  // connection_name - computed: false, optional: false, required: true
+  private _connectionName?: string; 
+  public get connectionName() {
+    return this.getStringAttribute('connection_name');
+  }
+  public set connectionName(value: string) {
+    this._connectionName = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get connectionNameInput() {
+    return this._connectionName;
+  }
+
+  // is_deleted - computed: true, optional: false, required: false
+  public get isDeleted() {
+    return this.getBooleanAttribute('is_deleted');
+  }
+
+  // path - computed: false, optional: true, required: false
+  private _path?: string; 
+  public get path() {
+    return this.getStringAttribute('path');
+  }
+  public set path(value: string) {
+    this._path = value;
+  }
+  public resetPath() {
+    this._path = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get pathInput() {
+    return this._path;
+  }
+
+  // policy_config - computed: false, optional: true, required: false
+  private _policyConfig?: string; 
+  public get policyConfig() {
+    return this.getStringAttribute('policy_config');
+  }
+  public set policyConfig(value: string) {
+    this._policyConfig = value;
+  }
+  public resetPolicyConfig() {
+    this._policyConfig = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get policyConfigInput() {
+    return this._policyConfig;
+  }
+
+  // timeout - computed: false, optional: true, required: false
+  private _timeout?: string; 
+  public get timeout() {
+    return this.getStringAttribute('timeout');
+  }
+  public set timeout(value: string) {
+    this._timeout = value;
+  }
+  public resetTimeout() {
+    this._timeout = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get timeoutInput() {
+    return this._timeout;
+  }
+}
+export interface PolicyInfoService {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#builtin PolicyInfo#builtin}
+  */
+  readonly builtin?: PolicyInfoServiceBuiltin;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#conversation_window PolicyInfo#conversation_window}
+  */
+  readonly conversationWindow?: PolicyInfoServiceConversationWindow;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#custom PolicyInfo#custom}
+  */
+  readonly custom?: PolicyInfoServiceCustom;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#external PolicyInfo#external}
+  */
+  readonly external?: PolicyInfoServiceExternal;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#mode PolicyInfo#mode}
+  */
+  readonly mode: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#phases PolicyInfo#phases}
+  */
+  readonly phases?: string[];
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#rank PolicyInfo#rank}
+  */
+  readonly rank?: number;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#stream_mode PolicyInfo#stream_mode}
+  */
+  readonly streamMode?: string;
+}
+
+export function policyInfoServiceToTerraform(struct?: PolicyInfoService | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    builtin: policyInfoServiceBuiltinToTerraform(struct!.builtin),
+    conversation_window: policyInfoServiceConversationWindowToTerraform(struct!.conversationWindow),
+    custom: policyInfoServiceCustomToTerraform(struct!.custom),
+    external: policyInfoServiceExternalToTerraform(struct!.external),
+    mode: cdktn.stringToTerraform(struct!.mode),
+    phases: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.phases),
+    rank: cdktn.numberToTerraform(struct!.rank),
+    stream_mode: cdktn.stringToTerraform(struct!.streamMode),
+  }
+}
+
+
+export function policyInfoServiceToHclTerraform(struct?: PolicyInfoService | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    builtin: {
+      value: policyInfoServiceBuiltinToHclTerraform(struct!.builtin),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "PolicyInfoServiceBuiltin",
+    },
+    conversation_window: {
+      value: policyInfoServiceConversationWindowToHclTerraform(struct!.conversationWindow),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "PolicyInfoServiceConversationWindow",
+    },
+    custom: {
+      value: policyInfoServiceCustomToHclTerraform(struct!.custom),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "PolicyInfoServiceCustom",
+    },
+    external: {
+      value: policyInfoServiceExternalToHclTerraform(struct!.external),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "PolicyInfoServiceExternal",
+    },
+    mode: {
+      value: cdktn.stringToHclTerraform(struct!.mode),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    phases: {
+      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.phases),
+      isBlock: false,
+      type: "list",
+      storageClassType: "stringList",
+    },
+    rank: {
+      value: cdktn.numberToHclTerraform(struct!.rank),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
+    },
+    stream_mode: {
+      value: cdktn.stringToHclTerraform(struct!.streamMode),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class PolicyInfoServiceOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): PolicyInfoService | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._builtin?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.builtin = this._builtin?.internalValue;
+    }
+    if (this._conversationWindow?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.conversationWindow = this._conversationWindow?.internalValue;
+    }
+    if (this._custom?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.custom = this._custom?.internalValue;
+    }
+    if (this._external?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.external = this._external?.internalValue;
+    }
+    if (this._mode !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.mode = this._mode;
+    }
+    if (this._phases !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.phases = this._phases;
+    }
+    if (this._rank !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.rank = this._rank;
+    }
+    if (this._streamMode !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.streamMode = this._streamMode;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: PolicyInfoService | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._builtin.internalValue = undefined;
+      this._conversationWindow.internalValue = undefined;
+      this._custom.internalValue = undefined;
+      this._external.internalValue = undefined;
+      this._mode = undefined;
+      this._phases = undefined;
+      this._rank = undefined;
+      this._streamMode = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._builtin.internalValue = value.builtin;
+      this._conversationWindow.internalValue = value.conversationWindow;
+      this._custom.internalValue = value.custom;
+      this._external.internalValue = value.external;
+      this._mode = value.mode;
+      this._phases = value.phases;
+      this._rank = value.rank;
+      this._streamMode = value.streamMode;
+    }
+  }
+
+  // builtin - computed: false, optional: true, required: false
+  private _builtin = new PolicyInfoServiceBuiltinOutputReference(this, "builtin");
+  public get builtin() {
+    return this._builtin;
+  }
+  public putBuiltin(value: PolicyInfoServiceBuiltin) {
+    this._builtin.internalValue = value;
+  }
+  public resetBuiltin() {
+    this._builtin.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get builtinInput() {
+    return this._builtin.internalValue;
+  }
+
+  // conversation_window - computed: false, optional: true, required: false
+  private _conversationWindow = new PolicyInfoServiceConversationWindowOutputReference(this, "conversation_window");
+  public get conversationWindow() {
+    return this._conversationWindow;
+  }
+  public putConversationWindow(value: PolicyInfoServiceConversationWindow) {
+    this._conversationWindow.internalValue = value;
+  }
+  public resetConversationWindow() {
+    this._conversationWindow.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get conversationWindowInput() {
+    return this._conversationWindow.internalValue;
+  }
+
+  // custom - computed: false, optional: true, required: false
+  private _custom = new PolicyInfoServiceCustomOutputReference(this, "custom");
+  public get custom() {
+    return this._custom;
+  }
+  public putCustom(value: PolicyInfoServiceCustom) {
+    this._custom.internalValue = value;
+  }
+  public resetCustom() {
+    this._custom.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get customInput() {
+    return this._custom.internalValue;
+  }
+
+  // external - computed: false, optional: true, required: false
+  private _external = new PolicyInfoServiceExternalOutputReference(this, "external");
+  public get external() {
+    return this._external;
+  }
+  public putExternal(value: PolicyInfoServiceExternal) {
+    this._external.internalValue = value;
+  }
+  public resetExternal() {
+    this._external.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get externalInput() {
+    return this._external.internalValue;
+  }
+
+  // mode - computed: false, optional: false, required: true
+  private _mode?: string; 
+  public get mode() {
+    return this.getStringAttribute('mode');
+  }
+  public set mode(value: string) {
+    this._mode = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get modeInput() {
+    return this._mode;
+  }
+
+  // phases - computed: false, optional: true, required: false
+  private _phases?: string[]; 
+  public get phases() {
+    return this.getListAttribute('phases');
+  }
+  public set phases(value: string[]) {
+    this._phases = value;
+  }
+  public resetPhases() {
+    this._phases = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get phasesInput() {
+    return this._phases;
+  }
+
+  // rank - computed: false, optional: true, required: false
+  private _rank?: number; 
+  public get rank() {
+    return this.getNumberAttribute('rank');
+  }
+  public set rank(value: number) {
+    this._rank = value;
+  }
+  public resetRank() {
+    this._rank = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get rankInput() {
+    return this._rank;
+  }
+
+  // stream_mode - computed: false, optional: true, required: false
+  private _streamMode?: string; 
+  public get streamMode() {
+    return this.getStringAttribute('stream_mode');
+  }
+  public set streamMode(value: string) {
+    this._streamMode = value;
+  }
+  public resetStreamMode() {
+    this._streamMode = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get streamModeInput() {
+    return this._streamMode;
+  }
+}
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info databricks_policy_info}
+* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info databricks_policy_info}
 */
 export class PolicyInfo extends cdktn.TerraformResource {
 
@@ -2160,7 +3803,7 @@ export class PolicyInfo extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a PolicyInfo resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the PolicyInfo to import
-  * @param importFromId The id of the existing PolicyInfo that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing PolicyInfo that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the PolicyInfo to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -2172,7 +3815,7 @@ export class PolicyInfo extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info databricks_policy_info} Resource
+  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info databricks_policy_info} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -2183,7 +3826,7 @@ export class PolicyInfo extends cdktn.TerraformResource {
       terraformResourceType: 'databricks_policy_info',
       terraformGeneratorMetadata: {
         providerName: 'databricks',
-        providerVersion: '1.145.0',
+        providerVersion: '1.147.1',
         providerVersionConstraint: '~> 1.0'
       },
       provider: config.provider,
@@ -2207,6 +3850,7 @@ export class PolicyInfo extends cdktn.TerraformResource {
     this._policyType = config.policyType;
     this._providerConfig.internalValue = config.providerConfig;
     this._rowFilter.internalValue = config.rowFilter;
+    this._service.internalValue = config.service;
     this._toPrincipals = config.toPrincipals;
     this._whenCondition = config.whenCondition;
   }
@@ -2438,6 +4082,22 @@ export class PolicyInfo extends cdktn.TerraformResource {
     return this._rowFilter.internalValue;
   }
 
+  // service - computed: false, optional: true, required: false
+  private _service = new PolicyInfoServiceOutputReference(this, "service");
+  public get service() {
+    return this._service;
+  }
+  public putService(value: PolicyInfoService) {
+    this._service.internalValue = value;
+  }
+  public resetService() {
+    this._service.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get serviceInput() {
+    return this._service.internalValue;
+  }
+
   // to_principals - computed: false, optional: false, required: true
   private _toPrincipals?: string[]; 
   public get toPrincipals() {
@@ -2496,6 +4156,7 @@ export class PolicyInfo extends cdktn.TerraformResource {
       policy_type: cdktn.stringToTerraform(this._policyType),
       provider_config: policyInfoProviderConfigToTerraform(this._providerConfig.internalValue),
       row_filter: policyInfoRowFilterToTerraform(this._rowFilter.internalValue),
+      service: policyInfoServiceToTerraform(this._service.internalValue),
       to_principals: cdktn.listMapper(cdktn.stringToTerraform, false)(this._toPrincipals),
       when_condition: cdktn.stringToTerraform(this._whenCondition),
     };
@@ -2580,6 +4241,12 @@ export class PolicyInfo extends cdktn.TerraformResource {
         isBlock: true,
         type: "struct",
         storageClassType: "PolicyInfoRowFilter",
+      },
+      service: {
+        value: policyInfoServiceToHclTerraform(this._service.internalValue),
+        isBlock: true,
+        type: "struct",
+        storageClassType: "PolicyInfoService",
       },
       to_principals: {
         value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(this._toPrincipals),

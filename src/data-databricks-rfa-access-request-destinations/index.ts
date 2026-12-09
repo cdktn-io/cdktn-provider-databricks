@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/rfa_access_request_destinations
+// https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/rfa_access_request_destinations
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,29 +13,29 @@ import * as cdktn from 'cdktn';
 
 export interface DataDatabricksRfaAccessRequestDestinationsConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/rfa_access_request_destinations#full_name DataDatabricksRfaAccessRequestDestinations#full_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/rfa_access_request_destinations#full_name DataDatabricksRfaAccessRequestDestinations#full_name}
   */
   readonly fullName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/rfa_access_request_destinations#provider_config DataDatabricksRfaAccessRequestDestinations#provider_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/rfa_access_request_destinations#provider_config DataDatabricksRfaAccessRequestDestinations#provider_config}
   */
   readonly providerConfig?: DataDatabricksRfaAccessRequestDestinationsProviderConfig;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/rfa_access_request_destinations#securable_type DataDatabricksRfaAccessRequestDestinations#securable_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/rfa_access_request_destinations#securable_type DataDatabricksRfaAccessRequestDestinations#securable_type}
   */
   readonly securableType: string;
 }
 export interface DataDatabricksRfaAccessRequestDestinationsDestinationSourceSecurable {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/rfa_access_request_destinations#full_name DataDatabricksRfaAccessRequestDestinations#full_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/rfa_access_request_destinations#full_name DataDatabricksRfaAccessRequestDestinations#full_name}
   */
   readonly fullName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/rfa_access_request_destinations#provider_share DataDatabricksRfaAccessRequestDestinations#provider_share}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/rfa_access_request_destinations#provider_share DataDatabricksRfaAccessRequestDestinations#provider_share}
   */
   readonly providerShare?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/rfa_access_request_destinations#type DataDatabricksRfaAccessRequestDestinations#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/rfa_access_request_destinations#type DataDatabricksRfaAccessRequestDestinations#type}
   */
   readonly type?: string;
 }
@@ -177,15 +177,15 @@ export class DataDatabricksRfaAccessRequestDestinationsDestinationSourceSecurabl
 }
 export interface DataDatabricksRfaAccessRequestDestinationsDestinations {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/rfa_access_request_destinations#destination_id DataDatabricksRfaAccessRequestDestinations#destination_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/rfa_access_request_destinations#destination_id DataDatabricksRfaAccessRequestDestinations#destination_id}
   */
   readonly destinationId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/rfa_access_request_destinations#destination_type DataDatabricksRfaAccessRequestDestinations#destination_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/rfa_access_request_destinations#destination_type DataDatabricksRfaAccessRequestDestinations#destination_type}
   */
   readonly destinationType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/rfa_access_request_destinations#special_destination DataDatabricksRfaAccessRequestDestinations#special_destination}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/rfa_access_request_destinations#special_destination DataDatabricksRfaAccessRequestDestinations#special_destination}
   */
   readonly specialDestination?: string;
 }
@@ -349,7 +349,7 @@ export class DataDatabricksRfaAccessRequestDestinationsDestinationsList extends 
 }
 export interface DataDatabricksRfaAccessRequestDestinationsProviderConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/rfa_access_request_destinations#workspace_id DataDatabricksRfaAccessRequestDestinations#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/rfa_access_request_destinations#workspace_id DataDatabricksRfaAccessRequestDestinations#workspace_id}
   */
   readonly workspaceId?: string;
 }
@@ -443,15 +443,15 @@ export class DataDatabricksRfaAccessRequestDestinationsProviderConfigOutputRefer
 }
 export interface DataDatabricksRfaAccessRequestDestinationsSecurable {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/rfa_access_request_destinations#full_name DataDatabricksRfaAccessRequestDestinations#full_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/rfa_access_request_destinations#full_name DataDatabricksRfaAccessRequestDestinations#full_name}
   */
   readonly fullName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/rfa_access_request_destinations#provider_share DataDatabricksRfaAccessRequestDestinations#provider_share}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/rfa_access_request_destinations#provider_share DataDatabricksRfaAccessRequestDestinations#provider_share}
   */
   readonly providerShare?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/rfa_access_request_destinations#type DataDatabricksRfaAccessRequestDestinations#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/rfa_access_request_destinations#type DataDatabricksRfaAccessRequestDestinations#type}
   */
   readonly type?: string;
 }
@@ -591,9 +591,159 @@ export class DataDatabricksRfaAccessRequestDestinationsSecurableOutputReference 
     return this._type;
   }
 }
+export interface DataDatabricksRfaAccessRequestDestinationsUrlConfiguration {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/rfa_access_request_destinations#dynamic_url DataDatabricksRfaAccessRequestDestinations#dynamic_url}
+  */
+  readonly dynamicUrl?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/rfa_access_request_destinations#redirect_url DataDatabricksRfaAccessRequestDestinations#redirect_url}
+  */
+  readonly redirectUrl?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/rfa_access_request_destinations#syntax_version DataDatabricksRfaAccessRequestDestinations#syntax_version}
+  */
+  readonly syntaxVersion?: number;
+}
+
+export function dataDatabricksRfaAccessRequestDestinationsUrlConfigurationToTerraform(struct?: DataDatabricksRfaAccessRequestDestinationsUrlConfiguration): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    dynamic_url: cdktn.stringToTerraform(struct!.dynamicUrl),
+    redirect_url: cdktn.stringToTerraform(struct!.redirectUrl),
+    syntax_version: cdktn.numberToTerraform(struct!.syntaxVersion),
+  }
+}
+
+
+export function dataDatabricksRfaAccessRequestDestinationsUrlConfigurationToHclTerraform(struct?: DataDatabricksRfaAccessRequestDestinationsUrlConfiguration): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    dynamic_url: {
+      value: cdktn.stringToHclTerraform(struct!.dynamicUrl),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    redirect_url: {
+      value: cdktn.stringToHclTerraform(struct!.redirectUrl),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    syntax_version: {
+      value: cdktn.numberToHclTerraform(struct!.syntaxVersion),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class DataDatabricksRfaAccessRequestDestinationsUrlConfigurationOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): DataDatabricksRfaAccessRequestDestinationsUrlConfiguration | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._dynamicUrl !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.dynamicUrl = this._dynamicUrl;
+    }
+    if (this._redirectUrl !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.redirectUrl = this._redirectUrl;
+    }
+    if (this._syntaxVersion !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.syntaxVersion = this._syntaxVersion;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataDatabricksRfaAccessRequestDestinationsUrlConfiguration | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this._dynamicUrl = undefined;
+      this._redirectUrl = undefined;
+      this._syntaxVersion = undefined;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this._dynamicUrl = value.dynamicUrl;
+      this._redirectUrl = value.redirectUrl;
+      this._syntaxVersion = value.syntaxVersion;
+    }
+  }
+
+  // dynamic_url - computed: true, optional: true, required: false
+  private _dynamicUrl?: string; 
+  public get dynamicUrl() {
+    return this.getStringAttribute('dynamic_url');
+  }
+  public set dynamicUrl(value: string) {
+    this._dynamicUrl = value;
+  }
+  public resetDynamicUrl() {
+    this._dynamicUrl = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get dynamicUrlInput() {
+    return this._dynamicUrl;
+  }
+
+  // redirect_url - computed: true, optional: true, required: false
+  private _redirectUrl?: string; 
+  public get redirectUrl() {
+    return this.getStringAttribute('redirect_url');
+  }
+  public set redirectUrl(value: string) {
+    this._redirectUrl = value;
+  }
+  public resetRedirectUrl() {
+    this._redirectUrl = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get redirectUrlInput() {
+    return this._redirectUrl;
+  }
+
+  // syntax_version - computed: true, optional: true, required: false
+  private _syntaxVersion?: number; 
+  public get syntaxVersion() {
+    return this.getNumberAttribute('syntax_version');
+  }
+  public set syntaxVersion(value: number) {
+    this._syntaxVersion = value;
+  }
+  public resetSyntaxVersion() {
+    this._syntaxVersion = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get syntaxVersionInput() {
+    return this._syntaxVersion;
+  }
+}
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/rfa_access_request_destinations databricks_rfa_access_request_destinations}
+* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/rfa_access_request_destinations databricks_rfa_access_request_destinations}
 */
 export class DataDatabricksRfaAccessRequestDestinations extends cdktn.TerraformDataSource {
 
@@ -609,7 +759,7 @@ export class DataDatabricksRfaAccessRequestDestinations extends cdktn.TerraformD
   * Generates CDKTN code for importing a DataDatabricksRfaAccessRequestDestinations resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataDatabricksRfaAccessRequestDestinations to import
-  * @param importFromId The id of the existing DataDatabricksRfaAccessRequestDestinations that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/rfa_access_request_destinations#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataDatabricksRfaAccessRequestDestinations that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/rfa_access_request_destinations#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataDatabricksRfaAccessRequestDestinations to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -621,7 +771,7 @@ export class DataDatabricksRfaAccessRequestDestinations extends cdktn.TerraformD
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/rfa_access_request_destinations databricks_rfa_access_request_destinations} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/rfa_access_request_destinations databricks_rfa_access_request_destinations} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -632,7 +782,7 @@ export class DataDatabricksRfaAccessRequestDestinations extends cdktn.TerraformD
       terraformResourceType: 'databricks_rfa_access_request_destinations',
       terraformGeneratorMetadata: {
         providerName: 'databricks',
-        providerVersion: '1.145.0',
+        providerVersion: '1.147.1',
         providerVersionConstraint: '~> 1.0'
       },
       provider: config.provider,
@@ -715,6 +865,12 @@ export class DataDatabricksRfaAccessRequestDestinations extends cdktn.TerraformD
   // Temporarily expose input value. Use with caution.
   public get securableTypeInput() {
     return this._securableType;
+  }
+
+  // url_configuration - computed: true, optional: false, required: false
+  private _urlConfiguration = new DataDatabricksRfaAccessRequestDestinationsUrlConfigurationOutputReference(this, "url_configuration");
+  public get urlConfiguration() {
+    return this._urlConfiguration;
   }
 
   // =========

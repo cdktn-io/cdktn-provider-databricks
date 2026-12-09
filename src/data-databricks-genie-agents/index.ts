@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents
+// https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,25 +13,25 @@ import * as cdktn from 'cdktn';
 
 export interface DataDatabricksGenieAgentsConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#page_size DataDatabricksGenieAgents#page_size}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#page_size DataDatabricksGenieAgents#page_size}
   */
   readonly pageSize?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#provider_config DataDatabricksGenieAgents#provider_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#provider_config DataDatabricksGenieAgents#provider_config}
   */
   readonly providerConfig?: DataDatabricksGenieAgentsProviderConfig;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#view DataDatabricksGenieAgents#view}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#view DataDatabricksGenieAgents#view}
   */
   readonly view?: string;
 }
 export interface DataDatabricksGenieAgentsGenieAgentsDefinitionBenchmarksQuestionsAnswer {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#content DataDatabricksGenieAgents#content}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#content DataDatabricksGenieAgents#content}
   */
   readonly content: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#format DataDatabricksGenieAgents#format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#format DataDatabricksGenieAgents#format}
   */
   readonly format: string;
 }
@@ -170,22 +170,22 @@ export class DataDatabricksGenieAgentsGenieAgentsDefinitionBenchmarksQuestionsAn
 }
 export interface DataDatabricksGenieAgentsGenieAgentsDefinitionBenchmarksQuestions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#answer DataDatabricksGenieAgents#answer}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#answer DataDatabricksGenieAgents#answer}
   */
   readonly answer?: DataDatabricksGenieAgentsGenieAgentsDefinitionBenchmarksQuestionsAnswer[] | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#evaluation_note DataDatabricksGenieAgents#evaluation_note}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#evaluation_note DataDatabricksGenieAgents#evaluation_note}
   */
   readonly evaluationNote?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#id DataDatabricksGenieAgents#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#id DataDatabricksGenieAgents#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#question DataDatabricksGenieAgents#question}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#question DataDatabricksGenieAgents#question}
   */
   readonly question: string;
 }
@@ -382,7 +382,7 @@ export class DataDatabricksGenieAgentsGenieAgentsDefinitionBenchmarksQuestionsLi
 }
 export interface DataDatabricksGenieAgentsGenieAgentsDefinitionBenchmarks {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#questions DataDatabricksGenieAgents#questions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#questions DataDatabricksGenieAgents#questions}
   */
   readonly questions?: DataDatabricksGenieAgentsGenieAgentsDefinitionBenchmarksQuestions[] | cdktn.IResolvable;
 }
@@ -476,14 +476,14 @@ export class DataDatabricksGenieAgentsGenieAgentsDefinitionBenchmarksOutputRefer
 }
 export interface DataDatabricksGenieAgentsGenieAgentsDefinitionConfigSampleQuestions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#id DataDatabricksGenieAgents#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#id DataDatabricksGenieAgents#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#question DataDatabricksGenieAgents#question}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#question DataDatabricksGenieAgents#question}
   */
   readonly question: string;
 }
@@ -622,7 +622,7 @@ export class DataDatabricksGenieAgentsGenieAgentsDefinitionConfigSampleQuestions
 }
 export interface DataDatabricksGenieAgentsGenieAgentsDefinitionConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#sample_questions DataDatabricksGenieAgents#sample_questions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#sample_questions DataDatabricksGenieAgents#sample_questions}
   */
   readonly sampleQuestions?: DataDatabricksGenieAgentsGenieAgentsDefinitionConfigSampleQuestions[] | cdktn.IResolvable;
 }
@@ -714,922 +714,13 @@ export class DataDatabricksGenieAgentsGenieAgentsDefinitionConfigOutputReference
     return this._sampleQuestions.internalValue;
   }
 }
-export interface DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesMcpConnections {
-  /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#mcp_connection DataDatabricksGenieAgents#mcp_connection}
-  */
-  readonly mcpConnection: string;
-}
-
-export function dataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesMcpConnectionsToTerraform(struct?: DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesMcpConnections | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    mcp_connection: cdktn.stringToTerraform(struct!.mcpConnection),
-  }
-}
-
-
-export function dataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesMcpConnectionsToHclTerraform(struct?: DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesMcpConnections | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    mcp_connection: {
-      value: cdktn.stringToHclTerraform(struct!.mcpConnection),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesMcpConnectionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesMcpConnections | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._mcpConnection !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mcpConnection = this._mcpConnection;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesMcpConnections | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._mcpConnection = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._mcpConnection = value.mcpConnection;
-    }
-  }
-
-  // mcp_connection - computed: true, optional: false, required: true
-  private _mcpConnection?: string; 
-  public get mcpConnection() {
-    return this.getStringAttribute('mcp_connection');
-  }
-  public set mcpConnection(value: string) {
-    this._mcpConnection = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mcpConnectionInput() {
-    return this._mcpConnection;
-  }
-}
-
-export class DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesMcpConnectionsList extends cdktn.ComplexList {
-  public internalValue? : DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesMcpConnections[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesMcpConnectionsOutputReference {
-    return new DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesMcpConnectionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
-}
-export interface DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesTablesColumnConfigs {
-  /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#column DataDatabricksGenieAgents#column}
-  */
-  readonly column: string;
-  /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#description DataDatabricksGenieAgents#description}
-  */
-  readonly description?: string;
-  /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#display_name DataDatabricksGenieAgents#display_name}
-  */
-  readonly displayName?: string;
-  /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#enable_entity_matching DataDatabricksGenieAgents#enable_entity_matching}
-  */
-  readonly enableEntityMatching?: boolean | cdktn.IResolvable;
-  /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#enable_format_assistance DataDatabricksGenieAgents#enable_format_assistance}
-  */
-  readonly enableFormatAssistance?: boolean | cdktn.IResolvable;
-  /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#exclude DataDatabricksGenieAgents#exclude}
-  */
-  readonly exclude?: boolean | cdktn.IResolvable;
-  /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#synonyms DataDatabricksGenieAgents#synonyms}
-  */
-  readonly synonyms?: string[];
-}
-
-export function dataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesTablesColumnConfigsToTerraform(struct?: DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesTablesColumnConfigs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    column: cdktn.stringToTerraform(struct!.column),
-    description: cdktn.stringToTerraform(struct!.description),
-    display_name: cdktn.stringToTerraform(struct!.displayName),
-    enable_entity_matching: cdktn.booleanToTerraform(struct!.enableEntityMatching),
-    enable_format_assistance: cdktn.booleanToTerraform(struct!.enableFormatAssistance),
-    exclude: cdktn.booleanToTerraform(struct!.exclude),
-    synonyms: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.synonyms),
-  }
-}
-
-
-export function dataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesTablesColumnConfigsToHclTerraform(struct?: DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesTablesColumnConfigs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    column: {
-      value: cdktn.stringToHclTerraform(struct!.column),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    description: {
-      value: cdktn.stringToHclTerraform(struct!.description),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    display_name: {
-      value: cdktn.stringToHclTerraform(struct!.displayName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    enable_entity_matching: {
-      value: cdktn.booleanToHclTerraform(struct!.enableEntityMatching),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    enable_format_assistance: {
-      value: cdktn.booleanToHclTerraform(struct!.enableFormatAssistance),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    exclude: {
-      value: cdktn.booleanToHclTerraform(struct!.exclude),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    synonyms: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.synonyms),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesTablesColumnConfigsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesTablesColumnConfigs | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._column !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.column = this._column;
-    }
-    if (this._description !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.description = this._description;
-    }
-    if (this._displayName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.displayName = this._displayName;
-    }
-    if (this._enableEntityMatching !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enableEntityMatching = this._enableEntityMatching;
-    }
-    if (this._enableFormatAssistance !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enableFormatAssistance = this._enableFormatAssistance;
-    }
-    if (this._exclude !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.exclude = this._exclude;
-    }
-    if (this._synonyms !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.synonyms = this._synonyms;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesTablesColumnConfigs | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._column = undefined;
-      this._description = undefined;
-      this._displayName = undefined;
-      this._enableEntityMatching = undefined;
-      this._enableFormatAssistance = undefined;
-      this._exclude = undefined;
-      this._synonyms = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._column = value.column;
-      this._description = value.description;
-      this._displayName = value.displayName;
-      this._enableEntityMatching = value.enableEntityMatching;
-      this._enableFormatAssistance = value.enableFormatAssistance;
-      this._exclude = value.exclude;
-      this._synonyms = value.synonyms;
-    }
-  }
-
-  // column - computed: true, optional: false, required: true
-  private _column?: string; 
-  public get column() {
-    return this.getStringAttribute('column');
-  }
-  public set column(value: string) {
-    this._column = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get columnInput() {
-    return this._column;
-  }
-
-  // description - computed: true, optional: true, required: false
-  private _description?: string; 
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-  public set description(value: string) {
-    this._description = value;
-  }
-  public resetDescription() {
-    this._description = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get descriptionInput() {
-    return this._description;
-  }
-
-  // display_name - computed: true, optional: true, required: false
-  private _displayName?: string; 
-  public get displayName() {
-    return this.getStringAttribute('display_name');
-  }
-  public set displayName(value: string) {
-    this._displayName = value;
-  }
-  public resetDisplayName() {
-    this._displayName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get displayNameInput() {
-    return this._displayName;
-  }
-
-  // enable_entity_matching - computed: true, optional: true, required: false
-  private _enableEntityMatching?: boolean | cdktn.IResolvable; 
-  public get enableEntityMatching() {
-    return this.getBooleanAttribute('enable_entity_matching');
-  }
-  public set enableEntityMatching(value: boolean | cdktn.IResolvable) {
-    this._enableEntityMatching = value;
-  }
-  public resetEnableEntityMatching() {
-    this._enableEntityMatching = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enableEntityMatchingInput() {
-    return this._enableEntityMatching;
-  }
-
-  // enable_format_assistance - computed: true, optional: true, required: false
-  private _enableFormatAssistance?: boolean | cdktn.IResolvable; 
-  public get enableFormatAssistance() {
-    return this.getBooleanAttribute('enable_format_assistance');
-  }
-  public set enableFormatAssistance(value: boolean | cdktn.IResolvable) {
-    this._enableFormatAssistance = value;
-  }
-  public resetEnableFormatAssistance() {
-    this._enableFormatAssistance = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enableFormatAssistanceInput() {
-    return this._enableFormatAssistance;
-  }
-
-  // exclude - computed: true, optional: true, required: false
-  private _exclude?: boolean | cdktn.IResolvable; 
-  public get exclude() {
-    return this.getBooleanAttribute('exclude');
-  }
-  public set exclude(value: boolean | cdktn.IResolvable) {
-    this._exclude = value;
-  }
-  public resetExclude() {
-    this._exclude = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get excludeInput() {
-    return this._exclude;
-  }
-
-  // synonyms - computed: true, optional: true, required: false
-  private _synonyms?: string[]; 
-  public get synonyms() {
-    return this.getListAttribute('synonyms');
-  }
-  public set synonyms(value: string[]) {
-    this._synonyms = value;
-  }
-  public resetSynonyms() {
-    this._synonyms = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get synonymsInput() {
-    return this._synonyms;
-  }
-}
-
-export class DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesTablesColumnConfigsList extends cdktn.ComplexList {
-  public internalValue? : DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesTablesColumnConfigs[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesTablesColumnConfigsOutputReference {
-    return new DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesTablesColumnConfigsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
-}
-export interface DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesTables {
-  /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#column_configs DataDatabricksGenieAgents#column_configs}
-  */
-  readonly columnConfigs?: DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesTablesColumnConfigs[] | cdktn.IResolvable;
-  /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#description DataDatabricksGenieAgents#description}
-  */
-  readonly description?: string;
-  /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#identifier DataDatabricksGenieAgents#identifier}
-  */
-  readonly identifier: string;
-}
-
-export function dataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesTablesToTerraform(struct?: DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesTables | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    column_configs: cdktn.listMapper(dataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesTablesColumnConfigsToTerraform, false)(struct!.columnConfigs),
-    description: cdktn.stringToTerraform(struct!.description),
-    identifier: cdktn.stringToTerraform(struct!.identifier),
-  }
-}
-
-
-export function dataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesTablesToHclTerraform(struct?: DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesTables | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    column_configs: {
-      value: cdktn.listMapperHcl(dataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesTablesColumnConfigsToHclTerraform, false)(struct!.columnConfigs),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesTablesColumnConfigsList",
-    },
-    description: {
-      value: cdktn.stringToHclTerraform(struct!.description),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    identifier: {
-      value: cdktn.stringToHclTerraform(struct!.identifier),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesTablesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesTables | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._columnConfigs?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.columnConfigs = this._columnConfigs?.internalValue;
-    }
-    if (this._description !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.description = this._description;
-    }
-    if (this._identifier !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.identifier = this._identifier;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesTables | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._columnConfigs.internalValue = undefined;
-      this._description = undefined;
-      this._identifier = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._columnConfigs.internalValue = value.columnConfigs;
-      this._description = value.description;
-      this._identifier = value.identifier;
-    }
-  }
-
-  // column_configs - computed: true, optional: true, required: false
-  private _columnConfigs = new DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesTablesColumnConfigsList(this, "column_configs", false);
-  public get columnConfigs() {
-    return this._columnConfigs;
-  }
-  public putColumnConfigs(value: DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesTablesColumnConfigs[] | cdktn.IResolvable) {
-    this._columnConfigs.internalValue = value;
-  }
-  public resetColumnConfigs() {
-    this._columnConfigs.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get columnConfigsInput() {
-    return this._columnConfigs.internalValue;
-  }
-
-  // description - computed: true, optional: true, required: false
-  private _description?: string; 
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-  public set description(value: string) {
-    this._description = value;
-  }
-  public resetDescription() {
-    this._description = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get descriptionInput() {
-    return this._description;
-  }
-
-  // identifier - computed: true, optional: false, required: true
-  private _identifier?: string; 
-  public get identifier() {
-    return this.getStringAttribute('identifier');
-  }
-  public set identifier(value: string) {
-    this._identifier = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get identifierInput() {
-    return this._identifier;
-  }
-}
-
-export class DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesTablesList extends cdktn.ComplexList {
-  public internalValue? : DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesTables[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesTablesOutputReference {
-    return new DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesTablesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
-}
-export interface DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesVolumes {
-  /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#description DataDatabricksGenieAgents#description}
-  */
-  readonly description?: string;
-  /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#path DataDatabricksGenieAgents#path}
-  */
-  readonly path: string;
-}
-
-export function dataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesVolumesToTerraform(struct?: DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesVolumes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    description: cdktn.stringToTerraform(struct!.description),
-    path: cdktn.stringToTerraform(struct!.path),
-  }
-}
-
-
-export function dataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesVolumesToHclTerraform(struct?: DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesVolumes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    description: {
-      value: cdktn.stringToHclTerraform(struct!.description),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    path: {
-      value: cdktn.stringToHclTerraform(struct!.path),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesVolumesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesVolumes | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._description !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.description = this._description;
-    }
-    if (this._path !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.path = this._path;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesVolumes | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._description = undefined;
-      this._path = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._description = value.description;
-      this._path = value.path;
-    }
-  }
-
-  // description - computed: true, optional: true, required: false
-  private _description?: string; 
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-  public set description(value: string) {
-    this._description = value;
-  }
-  public resetDescription() {
-    this._description = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get descriptionInput() {
-    return this._description;
-  }
-
-  // path - computed: true, optional: false, required: true
-  private _path?: string; 
-  public get path() {
-    return this.getStringAttribute('path');
-  }
-  public set path(value: string) {
-    this._path = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pathInput() {
-    return this._path;
-  }
-}
-
-export class DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesVolumesList extends cdktn.ComplexList {
-  public internalValue? : DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesVolumes[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesVolumesOutputReference {
-    return new DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesVolumesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
-}
-export interface DataDatabricksGenieAgentsGenieAgentsDefinitionDataSources {
-  /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#mcp_connections DataDatabricksGenieAgents#mcp_connections}
-  */
-  readonly mcpConnections?: DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesMcpConnections[] | cdktn.IResolvable;
-  /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#tables DataDatabricksGenieAgents#tables}
-  */
-  readonly tables?: DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesTables[] | cdktn.IResolvable;
-  /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#volumes DataDatabricksGenieAgents#volumes}
-  */
-  readonly volumes?: DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesVolumes[] | cdktn.IResolvable;
-}
-
-export function dataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesToTerraform(struct?: DataDatabricksGenieAgentsGenieAgentsDefinitionDataSources | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    mcp_connections: cdktn.listMapper(dataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesMcpConnectionsToTerraform, false)(struct!.mcpConnections),
-    tables: cdktn.listMapper(dataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesTablesToTerraform, false)(struct!.tables),
-    volumes: cdktn.listMapper(dataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesVolumesToTerraform, false)(struct!.volumes),
-  }
-}
-
-
-export function dataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesToHclTerraform(struct?: DataDatabricksGenieAgentsGenieAgentsDefinitionDataSources | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    mcp_connections: {
-      value: cdktn.listMapperHcl(dataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesMcpConnectionsToHclTerraform, false)(struct!.mcpConnections),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesMcpConnectionsList",
-    },
-    tables: {
-      value: cdktn.listMapperHcl(dataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesTablesToHclTerraform, false)(struct!.tables),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesTablesList",
-    },
-    volumes: {
-      value: cdktn.listMapperHcl(dataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesVolumesToHclTerraform, false)(struct!.volumes),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesVolumesList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataDatabricksGenieAgentsGenieAgentsDefinitionDataSources | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._mcpConnections?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mcpConnections = this._mcpConnections?.internalValue;
-    }
-    if (this._tables?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tables = this._tables?.internalValue;
-    }
-    if (this._volumes?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.volumes = this._volumes?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatabricksGenieAgentsGenieAgentsDefinitionDataSources | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._mcpConnections.internalValue = undefined;
-      this._tables.internalValue = undefined;
-      this._volumes.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._mcpConnections.internalValue = value.mcpConnections;
-      this._tables.internalValue = value.tables;
-      this._volumes.internalValue = value.volumes;
-    }
-  }
-
-  // mcp_connections - computed: true, optional: true, required: false
-  private _mcpConnections = new DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesMcpConnectionsList(this, "mcp_connections", false);
-  public get mcpConnections() {
-    return this._mcpConnections;
-  }
-  public putMcpConnections(value: DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesMcpConnections[] | cdktn.IResolvable) {
-    this._mcpConnections.internalValue = value;
-  }
-  public resetMcpConnections() {
-    this._mcpConnections.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mcpConnectionsInput() {
-    return this._mcpConnections.internalValue;
-  }
-
-  // tables - computed: true, optional: true, required: false
-  private _tables = new DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesTablesList(this, "tables", false);
-  public get tables() {
-    return this._tables;
-  }
-  public putTables(value: DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesTables[] | cdktn.IResolvable) {
-    this._tables.internalValue = value;
-  }
-  public resetTables() {
-    this._tables.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tablesInput() {
-    return this._tables.internalValue;
-  }
-
-  // volumes - computed: true, optional: true, required: false
-  private _volumes = new DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesVolumesList(this, "volumes", false);
-  public get volumes() {
-    return this._volumes;
-  }
-  public putVolumes(value: DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesVolumes[] | cdktn.IResolvable) {
-    this._volumes.internalValue = value;
-  }
-  public resetVolumes() {
-    this._volumes.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get volumesInput() {
-    return this._volumes.internalValue;
-  }
-}
 export interface DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsExampleQuestionSqlsParametersDefaultValueValueRange {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#max DataDatabricksGenieAgents#max}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#max DataDatabricksGenieAgents#max}
   */
   readonly max?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#min DataDatabricksGenieAgents#min}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#min DataDatabricksGenieAgents#min}
   */
   readonly min?: string;
 }
@@ -1752,11 +843,11 @@ export class DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsExampleQu
 }
 export interface DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsExampleQuestionSqlsParametersDefaultValue {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#value_range DataDatabricksGenieAgents#value_range}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#value_range DataDatabricksGenieAgents#value_range}
   */
   readonly valueRange?: DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsExampleQuestionSqlsParametersDefaultValueValueRange;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#values DataDatabricksGenieAgents#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#values DataDatabricksGenieAgents#values}
   */
   readonly values?: string[];
 }
@@ -1879,19 +970,19 @@ export class DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsExampleQu
 }
 export interface DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsExampleQuestionSqlsParameters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#default_value DataDatabricksGenieAgents#default_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#default_value DataDatabricksGenieAgents#default_value}
   */
   readonly defaultValue?: DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsExampleQuestionSqlsParametersDefaultValue;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#description DataDatabricksGenieAgents#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#description DataDatabricksGenieAgents#description}
   */
   readonly description?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#name DataDatabricksGenieAgents#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#name DataDatabricksGenieAgents#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#type_hint DataDatabricksGenieAgents#type_hint}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#type_hint DataDatabricksGenieAgents#type_hint}
   */
   readonly typeHint?: string;
 }
@@ -2091,26 +1182,26 @@ export class DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsExampleQu
 }
 export interface DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsExampleQuestionSqls {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#id DataDatabricksGenieAgents#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#id DataDatabricksGenieAgents#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#parameters DataDatabricksGenieAgents#parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#parameters DataDatabricksGenieAgents#parameters}
   */
   readonly parameters?: DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsExampleQuestionSqlsParameters[] | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#question DataDatabricksGenieAgents#question}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#question DataDatabricksGenieAgents#question}
   */
   readonly question: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#sql DataDatabricksGenieAgents#sql}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#sql DataDatabricksGenieAgents#sql}
   */
   readonly sql: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#usage_guidance DataDatabricksGenieAgents#usage_guidance}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#usage_guidance DataDatabricksGenieAgents#usage_guidance}
   */
   readonly usageGuidance?: string;
 }
@@ -2333,11 +1424,11 @@ export class DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsExampleQu
 }
 export interface DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsJoinSpecsLeft {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#alias DataDatabricksGenieAgents#alias}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#alias DataDatabricksGenieAgents#alias}
   */
   readonly alias?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#identifier DataDatabricksGenieAgents#identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#identifier DataDatabricksGenieAgents#identifier}
   */
   readonly identifier: string;
 }
@@ -2447,11 +1538,11 @@ export class DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsJoinSpecs
 }
 export interface DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsJoinSpecsRight {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#alias DataDatabricksGenieAgents#alias}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#alias DataDatabricksGenieAgents#alias}
   */
   readonly alias?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#identifier DataDatabricksGenieAgents#identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#identifier DataDatabricksGenieAgents#identifier}
   */
   readonly identifier: string;
 }
@@ -2561,34 +1652,34 @@ export class DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsJoinSpecs
 }
 export interface DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsJoinSpecs {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#comment DataDatabricksGenieAgents#comment}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#comment DataDatabricksGenieAgents#comment}
   */
   readonly comment?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#id DataDatabricksGenieAgents#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#id DataDatabricksGenieAgents#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#instruction DataDatabricksGenieAgents#instruction}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#instruction DataDatabricksGenieAgents#instruction}
   */
   readonly instruction?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#left DataDatabricksGenieAgents#left}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#left DataDatabricksGenieAgents#left}
   */
   readonly left: DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsJoinSpecsLeft;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#relationship_type DataDatabricksGenieAgents#relationship_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#relationship_type DataDatabricksGenieAgents#relationship_type}
   */
   readonly relationshipType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#right DataDatabricksGenieAgents#right}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#right DataDatabricksGenieAgents#right}
   */
   readonly right: DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsJoinSpecsRight;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#sql DataDatabricksGenieAgents#sql}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#sql DataDatabricksGenieAgents#sql}
   */
   readonly sql: string;
 }
@@ -2864,178 +1955,32 @@ export class DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsJoinSpecs
     return new DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsJoinSpecsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
   }
 }
-export interface DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsSqlFunctions {
-  /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#id DataDatabricksGenieAgents#id}
-  *
-  * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
-  * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
-  */
-  readonly id: string;
-  /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#identifier DataDatabricksGenieAgents#identifier}
-  */
-  readonly identifier: string;
-}
-
-export function dataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsSqlFunctionsToTerraform(struct?: DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsSqlFunctions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    id: cdktn.stringToTerraform(struct!.id),
-    identifier: cdktn.stringToTerraform(struct!.identifier),
-  }
-}
-
-
-export function dataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsSqlFunctionsToHclTerraform(struct?: DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsSqlFunctions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    id: {
-      value: cdktn.stringToHclTerraform(struct!.id),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    identifier: {
-      value: cdktn.stringToHclTerraform(struct!.identifier),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsSqlFunctionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsSqlFunctions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._id !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.id = this._id;
-    }
-    if (this._identifier !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.identifier = this._identifier;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsSqlFunctions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._id = undefined;
-      this._identifier = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._id = value.id;
-      this._identifier = value.identifier;
-    }
-  }
-
-  // id - computed: true, optional: false, required: true
-  private _id?: string; 
-  public get id() {
-    return this.getStringAttribute('id');
-  }
-  public set id(value: string) {
-    this._id = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get idInput() {
-    return this._id;
-  }
-
-  // identifier - computed: true, optional: false, required: true
-  private _identifier?: string; 
-  public get identifier() {
-    return this.getStringAttribute('identifier');
-  }
-  public set identifier(value: string) {
-    this._identifier = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get identifierInput() {
-    return this._identifier;
-  }
-}
-
-export class DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsSqlFunctionsList extends cdktn.ComplexList {
-  public internalValue? : DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsSqlFunctions[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsSqlFunctionsOutputReference {
-    return new DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsSqlFunctionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
-}
 export interface DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsSqlSnippetsExpressions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#alias DataDatabricksGenieAgents#alias}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#alias DataDatabricksGenieAgents#alias}
   */
   readonly alias?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#display_name DataDatabricksGenieAgents#display_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#display_name DataDatabricksGenieAgents#display_name}
   */
   readonly displayName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#id DataDatabricksGenieAgents#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#id DataDatabricksGenieAgents#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#instruction DataDatabricksGenieAgents#instruction}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#instruction DataDatabricksGenieAgents#instruction}
   */
   readonly instruction?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#sql DataDatabricksGenieAgents#sql}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#sql DataDatabricksGenieAgents#sql}
   */
   readonly sql: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#synonyms DataDatabricksGenieAgents#synonyms}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#synonyms DataDatabricksGenieAgents#synonyms}
   */
   readonly synonyms?: string[];
 }
@@ -3290,26 +2235,26 @@ export class DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsSqlSnippe
 }
 export interface DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsSqlSnippetsFilters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#display_name DataDatabricksGenieAgents#display_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#display_name DataDatabricksGenieAgents#display_name}
   */
   readonly displayName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#id DataDatabricksGenieAgents#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#id DataDatabricksGenieAgents#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#instruction DataDatabricksGenieAgents#instruction}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#instruction DataDatabricksGenieAgents#instruction}
   */
   readonly instruction?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#sql DataDatabricksGenieAgents#sql}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#sql DataDatabricksGenieAgents#sql}
   */
   readonly sql: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#synonyms DataDatabricksGenieAgents#synonyms}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#synonyms DataDatabricksGenieAgents#synonyms}
   */
   readonly synonyms?: string[];
 }
@@ -3535,30 +2480,30 @@ export class DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsSqlSnippe
 }
 export interface DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsSqlSnippetsMeasures {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#alias DataDatabricksGenieAgents#alias}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#alias DataDatabricksGenieAgents#alias}
   */
   readonly alias?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#display_name DataDatabricksGenieAgents#display_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#display_name DataDatabricksGenieAgents#display_name}
   */
   readonly displayName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#id DataDatabricksGenieAgents#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#id DataDatabricksGenieAgents#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#instruction DataDatabricksGenieAgents#instruction}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#instruction DataDatabricksGenieAgents#instruction}
   */
   readonly instruction?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#sql DataDatabricksGenieAgents#sql}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#sql DataDatabricksGenieAgents#sql}
   */
   readonly sql: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#synonyms DataDatabricksGenieAgents#synonyms}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#synonyms DataDatabricksGenieAgents#synonyms}
   */
   readonly synonyms?: string[];
 }
@@ -3813,15 +2758,15 @@ export class DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsSqlSnippe
 }
 export interface DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsSqlSnippets {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#expressions DataDatabricksGenieAgents#expressions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#expressions DataDatabricksGenieAgents#expressions}
   */
   readonly expressions?: DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsSqlSnippetsExpressions[] | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#filters DataDatabricksGenieAgents#filters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#filters DataDatabricksGenieAgents#filters}
   */
   readonly filters?: DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsSqlSnippetsFilters[] | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#measures DataDatabricksGenieAgents#measures}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#measures DataDatabricksGenieAgents#measures}
   */
   readonly measures?: DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsSqlSnippetsMeasures[] | cdktn.IResolvable;
 }
@@ -3971,13 +2916,13 @@ export class DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsSqlSnippe
     return this._measures.internalValue;
   }
 }
-export interface DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextInstructions {
+export interface DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextInstruction {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#content DataDatabricksGenieAgents#content}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#content DataDatabricksGenieAgents#content}
   */
   readonly content: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#id DataDatabricksGenieAgents#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#id DataDatabricksGenieAgents#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -3985,7 +2930,7 @@ export interface DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextI
   readonly id: string;
 }
 
-export function dataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextInstructionsToTerraform(struct?: DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextInstructions | cdktn.IResolvable): any {
+export function dataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextInstructionToTerraform(struct?: DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextInstruction | cdktn.IResolvable): any {
   if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
   if (cdktn.isComplexElement(struct)) {
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
@@ -3997,7 +2942,7 @@ export function dataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextIn
 }
 
 
-export function dataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextInstructionsToHclTerraform(struct?: DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextInstructions | cdktn.IResolvable): any {
+export function dataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextInstructionToHclTerraform(struct?: DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextInstruction | cdktn.IResolvable): any {
   if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
   if (cdktn.isComplexElement(struct)) {
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
@@ -4021,21 +2966,19 @@ export function dataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextIn
   return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
 }
 
-export class DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextInstructionsOutputReference extends cdktn.ComplexObject {
+export class DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextInstructionOutputReference extends cdktn.ComplexObject {
   private isEmptyObject = false;
   private resolvableValue?: cdktn.IResolvable;
 
   /**
   * @param terraformResource The parent resource
   * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
   */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
   }
 
-  public get internalValue(): DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextInstructions | cdktn.IResolvable | undefined {
+  public get internalValue(): DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextInstruction | cdktn.IResolvable | undefined {
     if (this.resolvableValue) {
       return this.resolvableValue;
     }
@@ -4052,7 +2995,7 @@ export class DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextInstr
     return hasAnyValues ? internalValueResult : undefined;
   }
 
-  public set internalValue(value: DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextInstructions | cdktn.IResolvable | undefined) {
+  public set internalValue(value: DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextInstruction | cdktn.IResolvable | undefined) {
     if (value === undefined) {
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
@@ -4097,47 +3040,23 @@ export class DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextInstr
     return this._id;
   }
 }
-
-export class DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextInstructionsList extends cdktn.ComplexList {
-  public internalValue? : DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextInstructions[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextInstructionsOutputReference {
-    return new DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextInstructionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
-}
 export interface DataDatabricksGenieAgentsGenieAgentsDefinitionInstructions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#example_question_sqls DataDatabricksGenieAgents#example_question_sqls}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#example_question_sqls DataDatabricksGenieAgents#example_question_sqls}
   */
   readonly exampleQuestionSqls?: DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsExampleQuestionSqls[] | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#join_specs DataDatabricksGenieAgents#join_specs}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#join_specs DataDatabricksGenieAgents#join_specs}
   */
   readonly joinSpecs?: DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsJoinSpecs[] | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#sql_functions DataDatabricksGenieAgents#sql_functions}
-  */
-  readonly sqlFunctions?: DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsSqlFunctions[] | cdktn.IResolvable;
-  /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#sql_snippets DataDatabricksGenieAgents#sql_snippets}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#sql_snippets DataDatabricksGenieAgents#sql_snippets}
   */
   readonly sqlSnippets?: DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsSqlSnippets;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#text_instructions DataDatabricksGenieAgents#text_instructions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#text_instruction DataDatabricksGenieAgents#text_instruction}
   */
-  readonly textInstructions?: DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextInstructions[] | cdktn.IResolvable;
+  readonly textInstruction?: DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextInstruction;
 }
 
 export function dataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsToTerraform(struct?: DataDatabricksGenieAgentsGenieAgentsDefinitionInstructions | cdktn.IResolvable): any {
@@ -4148,9 +3067,8 @@ export function dataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsToTerr
   return {
     example_question_sqls: cdktn.listMapper(dataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsExampleQuestionSqlsToTerraform, false)(struct!.exampleQuestionSqls),
     join_specs: cdktn.listMapper(dataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsJoinSpecsToTerraform, false)(struct!.joinSpecs),
-    sql_functions: cdktn.listMapper(dataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsSqlFunctionsToTerraform, false)(struct!.sqlFunctions),
     sql_snippets: dataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsSqlSnippetsToTerraform(struct!.sqlSnippets),
-    text_instructions: cdktn.listMapper(dataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextInstructionsToTerraform, false)(struct!.textInstructions),
+    text_instruction: dataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextInstructionToTerraform(struct!.textInstruction),
   }
 }
 
@@ -4173,23 +3091,17 @@ export function dataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsToHclT
       type: "list",
       storageClassType: "DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsJoinSpecsList",
     },
-    sql_functions: {
-      value: cdktn.listMapperHcl(dataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsSqlFunctionsToHclTerraform, false)(struct!.sqlFunctions),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsSqlFunctionsList",
-    },
     sql_snippets: {
       value: dataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsSqlSnippetsToHclTerraform(struct!.sqlSnippets),
       isBlock: true,
       type: "struct",
       storageClassType: "DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsSqlSnippets",
     },
-    text_instructions: {
-      value: cdktn.listMapperHcl(dataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextInstructionsToHclTerraform, false)(struct!.textInstructions),
+    text_instruction: {
+      value: dataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextInstructionToHclTerraform(struct!.textInstruction),
       isBlock: true,
-      type: "list",
-      storageClassType: "DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextInstructionsList",
+      type: "struct",
+      storageClassType: "DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextInstruction",
     },
   };
 
@@ -4223,17 +3135,13 @@ export class DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsOutputRef
       hasAnyValues = true;
       internalValueResult.joinSpecs = this._joinSpecs?.internalValue;
     }
-    if (this._sqlFunctions?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sqlFunctions = this._sqlFunctions?.internalValue;
-    }
     if (this._sqlSnippets?.internalValue !== undefined) {
       hasAnyValues = true;
       internalValueResult.sqlSnippets = this._sqlSnippets?.internalValue;
     }
-    if (this._textInstructions?.internalValue !== undefined) {
+    if (this._textInstruction?.internalValue !== undefined) {
       hasAnyValues = true;
-      internalValueResult.textInstructions = this._textInstructions?.internalValue;
+      internalValueResult.textInstruction = this._textInstruction?.internalValue;
     }
     return hasAnyValues ? internalValueResult : undefined;
   }
@@ -4244,9 +3152,8 @@ export class DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsOutputRef
       this.resolvableValue = undefined;
       this._exampleQuestionSqls.internalValue = undefined;
       this._joinSpecs.internalValue = undefined;
-      this._sqlFunctions.internalValue = undefined;
       this._sqlSnippets.internalValue = undefined;
-      this._textInstructions.internalValue = undefined;
+      this._textInstruction.internalValue = undefined;
     }
     else if (cdktn.Tokenization.isResolvable(value)) {
       this.isEmptyObject = false;
@@ -4257,9 +3164,8 @@ export class DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsOutputRef
       this.resolvableValue = undefined;
       this._exampleQuestionSqls.internalValue = value.exampleQuestionSqls;
       this._joinSpecs.internalValue = value.joinSpecs;
-      this._sqlFunctions.internalValue = value.sqlFunctions;
       this._sqlSnippets.internalValue = value.sqlSnippets;
-      this._textInstructions.internalValue = value.textInstructions;
+      this._textInstruction.internalValue = value.textInstruction;
     }
   }
 
@@ -4295,22 +3201,6 @@ export class DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsOutputRef
     return this._joinSpecs.internalValue;
   }
 
-  // sql_functions - computed: true, optional: true, required: false
-  private _sqlFunctions = new DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsSqlFunctionsList(this, "sql_functions", false);
-  public get sqlFunctions() {
-    return this._sqlFunctions;
-  }
-  public putSqlFunctions(value: DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsSqlFunctions[] | cdktn.IResolvable) {
-    this._sqlFunctions.internalValue = value;
-  }
-  public resetSqlFunctions() {
-    this._sqlFunctions.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sqlFunctionsInput() {
-    return this._sqlFunctions.internalValue;
-  }
-
   // sql_snippets - computed: true, optional: true, required: false
   private _sqlSnippets = new DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsSqlSnippetsOutputReference(this, "sql_snippets");
   public get sqlSnippets() {
@@ -4327,39 +3217,1127 @@ export class DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsOutputRef
     return this._sqlSnippets.internalValue;
   }
 
-  // text_instructions - computed: true, optional: true, required: false
-  private _textInstructions = new DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextInstructionsList(this, "text_instructions", false);
-  public get textInstructions() {
-    return this._textInstructions;
+  // text_instruction - computed: true, optional: true, required: false
+  private _textInstruction = new DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextInstructionOutputReference(this, "text_instruction");
+  public get textInstruction() {
+    return this._textInstruction;
   }
-  public putTextInstructions(value: DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextInstructions[] | cdktn.IResolvable) {
-    this._textInstructions.internalValue = value;
+  public putTextInstruction(value: DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsTextInstruction) {
+    this._textInstruction.internalValue = value;
   }
-  public resetTextInstructions() {
-    this._textInstructions.internalValue = undefined;
+  public resetTextInstruction() {
+    this._textInstruction.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get textInstructionsInput() {
-    return this._textInstructions.internalValue;
+  public get textInstructionInput() {
+    return this._textInstruction.internalValue;
+  }
+}
+export interface DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesMcpConnections {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#mcp_connection DataDatabricksGenieAgents#mcp_connection}
+  */
+  readonly mcpConnection: string;
+}
+
+export function dataDatabricksGenieAgentsGenieAgentsDefinitionResourcesMcpConnectionsToTerraform(struct?: DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesMcpConnections | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    mcp_connection: cdktn.stringToTerraform(struct!.mcpConnection),
+  }
+}
+
+
+export function dataDatabricksGenieAgentsGenieAgentsDefinitionResourcesMcpConnectionsToHclTerraform(struct?: DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesMcpConnections | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    mcp_connection: {
+      value: cdktn.stringToHclTerraform(struct!.mcpConnection),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesMcpConnectionsOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesMcpConnections | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._mcpConnection !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.mcpConnection = this._mcpConnection;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesMcpConnections | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._mcpConnection = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._mcpConnection = value.mcpConnection;
+    }
+  }
+
+  // mcp_connection - computed: true, optional: false, required: true
+  private _mcpConnection?: string; 
+  public get mcpConnection() {
+    return this.getStringAttribute('mcp_connection');
+  }
+  public set mcpConnection(value: string) {
+    this._mcpConnection = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get mcpConnectionInput() {
+    return this._mcpConnection;
+  }
+}
+
+export class DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesMcpConnectionsList extends cdktn.ComplexList {
+  public internalValue? : DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesMcpConnections[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesMcpConnectionsOutputReference {
+    return new DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesMcpConnectionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesSqlFunctions {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#id DataDatabricksGenieAgents#id}
+  *
+  * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
+  * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
+  */
+  readonly id: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#identifier DataDatabricksGenieAgents#identifier}
+  */
+  readonly identifier: string;
+}
+
+export function dataDatabricksGenieAgentsGenieAgentsDefinitionResourcesSqlFunctionsToTerraform(struct?: DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesSqlFunctions | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    id: cdktn.stringToTerraform(struct!.id),
+    identifier: cdktn.stringToTerraform(struct!.identifier),
+  }
+}
+
+
+export function dataDatabricksGenieAgentsGenieAgentsDefinitionResourcesSqlFunctionsToHclTerraform(struct?: DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesSqlFunctions | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    id: {
+      value: cdktn.stringToHclTerraform(struct!.id),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    identifier: {
+      value: cdktn.stringToHclTerraform(struct!.identifier),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesSqlFunctionsOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesSqlFunctions | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._id !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.id = this._id;
+    }
+    if (this._identifier !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.identifier = this._identifier;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesSqlFunctions | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._id = undefined;
+      this._identifier = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._id = value.id;
+      this._identifier = value.identifier;
+    }
+  }
+
+  // id - computed: true, optional: false, required: true
+  private _id?: string; 
+  public get id() {
+    return this.getStringAttribute('id');
+  }
+  public set id(value: string) {
+    this._id = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get idInput() {
+    return this._id;
+  }
+
+  // identifier - computed: true, optional: false, required: true
+  private _identifier?: string; 
+  public get identifier() {
+    return this.getStringAttribute('identifier');
+  }
+  public set identifier(value: string) {
+    this._identifier = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get identifierInput() {
+    return this._identifier;
+  }
+}
+
+export class DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesSqlFunctionsList extends cdktn.ComplexList {
+  public internalValue? : DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesSqlFunctions[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesSqlFunctionsOutputReference {
+    return new DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesSqlFunctionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesTablesColumnConfigs {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#column DataDatabricksGenieAgents#column}
+  */
+  readonly column: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#description DataDatabricksGenieAgents#description}
+  */
+  readonly description?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#display_name DataDatabricksGenieAgents#display_name}
+  */
+  readonly displayName?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#enable_entity_matching DataDatabricksGenieAgents#enable_entity_matching}
+  */
+  readonly enableEntityMatching?: boolean | cdktn.IResolvable;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#enable_format_assistance DataDatabricksGenieAgents#enable_format_assistance}
+  */
+  readonly enableFormatAssistance?: boolean | cdktn.IResolvable;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#exclude DataDatabricksGenieAgents#exclude}
+  */
+  readonly exclude?: boolean | cdktn.IResolvable;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#synonyms DataDatabricksGenieAgents#synonyms}
+  */
+  readonly synonyms?: string[];
+}
+
+export function dataDatabricksGenieAgentsGenieAgentsDefinitionResourcesTablesColumnConfigsToTerraform(struct?: DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesTablesColumnConfigs | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    column: cdktn.stringToTerraform(struct!.column),
+    description: cdktn.stringToTerraform(struct!.description),
+    display_name: cdktn.stringToTerraform(struct!.displayName),
+    enable_entity_matching: cdktn.booleanToTerraform(struct!.enableEntityMatching),
+    enable_format_assistance: cdktn.booleanToTerraform(struct!.enableFormatAssistance),
+    exclude: cdktn.booleanToTerraform(struct!.exclude),
+    synonyms: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.synonyms),
+  }
+}
+
+
+export function dataDatabricksGenieAgentsGenieAgentsDefinitionResourcesTablesColumnConfigsToHclTerraform(struct?: DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesTablesColumnConfigs | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    column: {
+      value: cdktn.stringToHclTerraform(struct!.column),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    description: {
+      value: cdktn.stringToHclTerraform(struct!.description),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    display_name: {
+      value: cdktn.stringToHclTerraform(struct!.displayName),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    enable_entity_matching: {
+      value: cdktn.booleanToHclTerraform(struct!.enableEntityMatching),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+    enable_format_assistance: {
+      value: cdktn.booleanToHclTerraform(struct!.enableFormatAssistance),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+    exclude: {
+      value: cdktn.booleanToHclTerraform(struct!.exclude),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+    synonyms: {
+      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.synonyms),
+      isBlock: false,
+      type: "list",
+      storageClassType: "stringList",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesTablesColumnConfigsOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesTablesColumnConfigs | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._column !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.column = this._column;
+    }
+    if (this._description !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.description = this._description;
+    }
+    if (this._displayName !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.displayName = this._displayName;
+    }
+    if (this._enableEntityMatching !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.enableEntityMatching = this._enableEntityMatching;
+    }
+    if (this._enableFormatAssistance !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.enableFormatAssistance = this._enableFormatAssistance;
+    }
+    if (this._exclude !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.exclude = this._exclude;
+    }
+    if (this._synonyms !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.synonyms = this._synonyms;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesTablesColumnConfigs | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._column = undefined;
+      this._description = undefined;
+      this._displayName = undefined;
+      this._enableEntityMatching = undefined;
+      this._enableFormatAssistance = undefined;
+      this._exclude = undefined;
+      this._synonyms = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._column = value.column;
+      this._description = value.description;
+      this._displayName = value.displayName;
+      this._enableEntityMatching = value.enableEntityMatching;
+      this._enableFormatAssistance = value.enableFormatAssistance;
+      this._exclude = value.exclude;
+      this._synonyms = value.synonyms;
+    }
+  }
+
+  // column - computed: true, optional: false, required: true
+  private _column?: string; 
+  public get column() {
+    return this.getStringAttribute('column');
+  }
+  public set column(value: string) {
+    this._column = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get columnInput() {
+    return this._column;
+  }
+
+  // description - computed: true, optional: true, required: false
+  private _description?: string; 
+  public get description() {
+    return this.getStringAttribute('description');
+  }
+  public set description(value: string) {
+    this._description = value;
+  }
+  public resetDescription() {
+    this._description = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get descriptionInput() {
+    return this._description;
+  }
+
+  // display_name - computed: true, optional: true, required: false
+  private _displayName?: string; 
+  public get displayName() {
+    return this.getStringAttribute('display_name');
+  }
+  public set displayName(value: string) {
+    this._displayName = value;
+  }
+  public resetDisplayName() {
+    this._displayName = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get displayNameInput() {
+    return this._displayName;
+  }
+
+  // enable_entity_matching - computed: true, optional: true, required: false
+  private _enableEntityMatching?: boolean | cdktn.IResolvable; 
+  public get enableEntityMatching() {
+    return this.getBooleanAttribute('enable_entity_matching');
+  }
+  public set enableEntityMatching(value: boolean | cdktn.IResolvable) {
+    this._enableEntityMatching = value;
+  }
+  public resetEnableEntityMatching() {
+    this._enableEntityMatching = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get enableEntityMatchingInput() {
+    return this._enableEntityMatching;
+  }
+
+  // enable_format_assistance - computed: true, optional: true, required: false
+  private _enableFormatAssistance?: boolean | cdktn.IResolvable; 
+  public get enableFormatAssistance() {
+    return this.getBooleanAttribute('enable_format_assistance');
+  }
+  public set enableFormatAssistance(value: boolean | cdktn.IResolvable) {
+    this._enableFormatAssistance = value;
+  }
+  public resetEnableFormatAssistance() {
+    this._enableFormatAssistance = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get enableFormatAssistanceInput() {
+    return this._enableFormatAssistance;
+  }
+
+  // exclude - computed: true, optional: true, required: false
+  private _exclude?: boolean | cdktn.IResolvable; 
+  public get exclude() {
+    return this.getBooleanAttribute('exclude');
+  }
+  public set exclude(value: boolean | cdktn.IResolvable) {
+    this._exclude = value;
+  }
+  public resetExclude() {
+    this._exclude = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get excludeInput() {
+    return this._exclude;
+  }
+
+  // synonyms - computed: true, optional: true, required: false
+  private _synonyms?: string[]; 
+  public get synonyms() {
+    return this.getListAttribute('synonyms');
+  }
+  public set synonyms(value: string[]) {
+    this._synonyms = value;
+  }
+  public resetSynonyms() {
+    this._synonyms = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get synonymsInput() {
+    return this._synonyms;
+  }
+}
+
+export class DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesTablesColumnConfigsList extends cdktn.ComplexList {
+  public internalValue? : DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesTablesColumnConfigs[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesTablesColumnConfigsOutputReference {
+    return new DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesTablesColumnConfigsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesTables {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#column_configs DataDatabricksGenieAgents#column_configs}
+  */
+  readonly columnConfigs?: DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesTablesColumnConfigs[] | cdktn.IResolvable;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#description DataDatabricksGenieAgents#description}
+  */
+  readonly description?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#identifier DataDatabricksGenieAgents#identifier}
+  */
+  readonly identifier: string;
+}
+
+export function dataDatabricksGenieAgentsGenieAgentsDefinitionResourcesTablesToTerraform(struct?: DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesTables | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    column_configs: cdktn.listMapper(dataDatabricksGenieAgentsGenieAgentsDefinitionResourcesTablesColumnConfigsToTerraform, false)(struct!.columnConfigs),
+    description: cdktn.stringToTerraform(struct!.description),
+    identifier: cdktn.stringToTerraform(struct!.identifier),
+  }
+}
+
+
+export function dataDatabricksGenieAgentsGenieAgentsDefinitionResourcesTablesToHclTerraform(struct?: DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesTables | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    column_configs: {
+      value: cdktn.listMapperHcl(dataDatabricksGenieAgentsGenieAgentsDefinitionResourcesTablesColumnConfigsToHclTerraform, false)(struct!.columnConfigs),
+      isBlock: true,
+      type: "list",
+      storageClassType: "DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesTablesColumnConfigsList",
+    },
+    description: {
+      value: cdktn.stringToHclTerraform(struct!.description),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    identifier: {
+      value: cdktn.stringToHclTerraform(struct!.identifier),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesTablesOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesTables | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._columnConfigs?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.columnConfigs = this._columnConfigs?.internalValue;
+    }
+    if (this._description !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.description = this._description;
+    }
+    if (this._identifier !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.identifier = this._identifier;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesTables | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._columnConfigs.internalValue = undefined;
+      this._description = undefined;
+      this._identifier = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._columnConfigs.internalValue = value.columnConfigs;
+      this._description = value.description;
+      this._identifier = value.identifier;
+    }
+  }
+
+  // column_configs - computed: true, optional: true, required: false
+  private _columnConfigs = new DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesTablesColumnConfigsList(this, "column_configs", false);
+  public get columnConfigs() {
+    return this._columnConfigs;
+  }
+  public putColumnConfigs(value: DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesTablesColumnConfigs[] | cdktn.IResolvable) {
+    this._columnConfigs.internalValue = value;
+  }
+  public resetColumnConfigs() {
+    this._columnConfigs.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get columnConfigsInput() {
+    return this._columnConfigs.internalValue;
+  }
+
+  // description - computed: true, optional: true, required: false
+  private _description?: string; 
+  public get description() {
+    return this.getStringAttribute('description');
+  }
+  public set description(value: string) {
+    this._description = value;
+  }
+  public resetDescription() {
+    this._description = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get descriptionInput() {
+    return this._description;
+  }
+
+  // identifier - computed: true, optional: false, required: true
+  private _identifier?: string; 
+  public get identifier() {
+    return this.getStringAttribute('identifier');
+  }
+  public set identifier(value: string) {
+    this._identifier = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get identifierInput() {
+    return this._identifier;
+  }
+}
+
+export class DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesTablesList extends cdktn.ComplexList {
+  public internalValue? : DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesTables[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesTablesOutputReference {
+    return new DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesTablesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesVolumes {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#description DataDatabricksGenieAgents#description}
+  */
+  readonly description?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#path DataDatabricksGenieAgents#path}
+  */
+  readonly path: string;
+}
+
+export function dataDatabricksGenieAgentsGenieAgentsDefinitionResourcesVolumesToTerraform(struct?: DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesVolumes | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    description: cdktn.stringToTerraform(struct!.description),
+    path: cdktn.stringToTerraform(struct!.path),
+  }
+}
+
+
+export function dataDatabricksGenieAgentsGenieAgentsDefinitionResourcesVolumesToHclTerraform(struct?: DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesVolumes | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    description: {
+      value: cdktn.stringToHclTerraform(struct!.description),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    path: {
+      value: cdktn.stringToHclTerraform(struct!.path),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesVolumesOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesVolumes | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._description !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.description = this._description;
+    }
+    if (this._path !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.path = this._path;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesVolumes | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._description = undefined;
+      this._path = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._description = value.description;
+      this._path = value.path;
+    }
+  }
+
+  // description - computed: true, optional: true, required: false
+  private _description?: string; 
+  public get description() {
+    return this.getStringAttribute('description');
+  }
+  public set description(value: string) {
+    this._description = value;
+  }
+  public resetDescription() {
+    this._description = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get descriptionInput() {
+    return this._description;
+  }
+
+  // path - computed: true, optional: false, required: true
+  private _path?: string; 
+  public get path() {
+    return this.getStringAttribute('path');
+  }
+  public set path(value: string) {
+    this._path = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get pathInput() {
+    return this._path;
+  }
+}
+
+export class DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesVolumesList extends cdktn.ComplexList {
+  public internalValue? : DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesVolumes[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesVolumesOutputReference {
+    return new DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesVolumesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface DataDatabricksGenieAgentsGenieAgentsDefinitionResources {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#mcp_connections DataDatabricksGenieAgents#mcp_connections}
+  */
+  readonly mcpConnections?: DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesMcpConnections[] | cdktn.IResolvable;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#sql_functions DataDatabricksGenieAgents#sql_functions}
+  */
+  readonly sqlFunctions?: DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesSqlFunctions[] | cdktn.IResolvable;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#tables DataDatabricksGenieAgents#tables}
+  */
+  readonly tables?: DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesTables[] | cdktn.IResolvable;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#volumes DataDatabricksGenieAgents#volumes}
+  */
+  readonly volumes?: DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesVolumes[] | cdktn.IResolvable;
+}
+
+export function dataDatabricksGenieAgentsGenieAgentsDefinitionResourcesToTerraform(struct?: DataDatabricksGenieAgentsGenieAgentsDefinitionResources | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    mcp_connections: cdktn.listMapper(dataDatabricksGenieAgentsGenieAgentsDefinitionResourcesMcpConnectionsToTerraform, false)(struct!.mcpConnections),
+    sql_functions: cdktn.listMapper(dataDatabricksGenieAgentsGenieAgentsDefinitionResourcesSqlFunctionsToTerraform, false)(struct!.sqlFunctions),
+    tables: cdktn.listMapper(dataDatabricksGenieAgentsGenieAgentsDefinitionResourcesTablesToTerraform, false)(struct!.tables),
+    volumes: cdktn.listMapper(dataDatabricksGenieAgentsGenieAgentsDefinitionResourcesVolumesToTerraform, false)(struct!.volumes),
+  }
+}
+
+
+export function dataDatabricksGenieAgentsGenieAgentsDefinitionResourcesToHclTerraform(struct?: DataDatabricksGenieAgentsGenieAgentsDefinitionResources | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    mcp_connections: {
+      value: cdktn.listMapperHcl(dataDatabricksGenieAgentsGenieAgentsDefinitionResourcesMcpConnectionsToHclTerraform, false)(struct!.mcpConnections),
+      isBlock: true,
+      type: "list",
+      storageClassType: "DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesMcpConnectionsList",
+    },
+    sql_functions: {
+      value: cdktn.listMapperHcl(dataDatabricksGenieAgentsGenieAgentsDefinitionResourcesSqlFunctionsToHclTerraform, false)(struct!.sqlFunctions),
+      isBlock: true,
+      type: "list",
+      storageClassType: "DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesSqlFunctionsList",
+    },
+    tables: {
+      value: cdktn.listMapperHcl(dataDatabricksGenieAgentsGenieAgentsDefinitionResourcesTablesToHclTerraform, false)(struct!.tables),
+      isBlock: true,
+      type: "list",
+      storageClassType: "DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesTablesList",
+    },
+    volumes: {
+      value: cdktn.listMapperHcl(dataDatabricksGenieAgentsGenieAgentsDefinitionResourcesVolumesToHclTerraform, false)(struct!.volumes),
+      isBlock: true,
+      type: "list",
+      storageClassType: "DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesVolumesList",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): DataDatabricksGenieAgentsGenieAgentsDefinitionResources | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._mcpConnections?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.mcpConnections = this._mcpConnections?.internalValue;
+    }
+    if (this._sqlFunctions?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.sqlFunctions = this._sqlFunctions?.internalValue;
+    }
+    if (this._tables?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.tables = this._tables?.internalValue;
+    }
+    if (this._volumes?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.volumes = this._volumes?.internalValue;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataDatabricksGenieAgentsGenieAgentsDefinitionResources | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._mcpConnections.internalValue = undefined;
+      this._sqlFunctions.internalValue = undefined;
+      this._tables.internalValue = undefined;
+      this._volumes.internalValue = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._mcpConnections.internalValue = value.mcpConnections;
+      this._sqlFunctions.internalValue = value.sqlFunctions;
+      this._tables.internalValue = value.tables;
+      this._volumes.internalValue = value.volumes;
+    }
+  }
+
+  // mcp_connections - computed: true, optional: true, required: false
+  private _mcpConnections = new DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesMcpConnectionsList(this, "mcp_connections", false);
+  public get mcpConnections() {
+    return this._mcpConnections;
+  }
+  public putMcpConnections(value: DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesMcpConnections[] | cdktn.IResolvable) {
+    this._mcpConnections.internalValue = value;
+  }
+  public resetMcpConnections() {
+    this._mcpConnections.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get mcpConnectionsInput() {
+    return this._mcpConnections.internalValue;
+  }
+
+  // sql_functions - computed: true, optional: true, required: false
+  private _sqlFunctions = new DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesSqlFunctionsList(this, "sql_functions", false);
+  public get sqlFunctions() {
+    return this._sqlFunctions;
+  }
+  public putSqlFunctions(value: DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesSqlFunctions[] | cdktn.IResolvable) {
+    this._sqlFunctions.internalValue = value;
+  }
+  public resetSqlFunctions() {
+    this._sqlFunctions.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get sqlFunctionsInput() {
+    return this._sqlFunctions.internalValue;
+  }
+
+  // tables - computed: true, optional: true, required: false
+  private _tables = new DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesTablesList(this, "tables", false);
+  public get tables() {
+    return this._tables;
+  }
+  public putTables(value: DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesTables[] | cdktn.IResolvable) {
+    this._tables.internalValue = value;
+  }
+  public resetTables() {
+    this._tables.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get tablesInput() {
+    return this._tables.internalValue;
+  }
+
+  // volumes - computed: true, optional: true, required: false
+  private _volumes = new DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesVolumesList(this, "volumes", false);
+  public get volumes() {
+    return this._volumes;
+  }
+  public putVolumes(value: DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesVolumes[] | cdktn.IResolvable) {
+    this._volumes.internalValue = value;
+  }
+  public resetVolumes() {
+    this._volumes.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get volumesInput() {
+    return this._volumes.internalValue;
   }
 }
 export interface DataDatabricksGenieAgentsGenieAgentsDefinition {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#benchmarks DataDatabricksGenieAgents#benchmarks}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#benchmarks DataDatabricksGenieAgents#benchmarks}
   */
   readonly benchmarks?: DataDatabricksGenieAgentsGenieAgentsDefinitionBenchmarks;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#config DataDatabricksGenieAgents#config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#config DataDatabricksGenieAgents#config}
   */
   readonly config?: DataDatabricksGenieAgentsGenieAgentsDefinitionConfig;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#data_sources DataDatabricksGenieAgents#data_sources}
-  */
-  readonly dataSources?: DataDatabricksGenieAgentsGenieAgentsDefinitionDataSources;
-  /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#instructions DataDatabricksGenieAgents#instructions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#instructions DataDatabricksGenieAgents#instructions}
   */
   readonly instructions?: DataDatabricksGenieAgentsGenieAgentsDefinitionInstructions;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#resources DataDatabricksGenieAgents#resources}
+  */
+  readonly resources?: DataDatabricksGenieAgentsGenieAgentsDefinitionResources;
 }
 
 export function dataDatabricksGenieAgentsGenieAgentsDefinitionToTerraform(struct?: DataDatabricksGenieAgentsGenieAgentsDefinition): any {
@@ -4370,8 +4348,8 @@ export function dataDatabricksGenieAgentsGenieAgentsDefinitionToTerraform(struct
   return {
     benchmarks: dataDatabricksGenieAgentsGenieAgentsDefinitionBenchmarksToTerraform(struct!.benchmarks),
     config: dataDatabricksGenieAgentsGenieAgentsDefinitionConfigToTerraform(struct!.config),
-    data_sources: dataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesToTerraform(struct!.dataSources),
     instructions: dataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsToTerraform(struct!.instructions),
+    resources: dataDatabricksGenieAgentsGenieAgentsDefinitionResourcesToTerraform(struct!.resources),
   }
 }
 
@@ -4394,17 +4372,17 @@ export function dataDatabricksGenieAgentsGenieAgentsDefinitionToHclTerraform(str
       type: "struct",
       storageClassType: "DataDatabricksGenieAgentsGenieAgentsDefinitionConfig",
     },
-    data_sources: {
-      value: dataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesToHclTerraform(struct!.dataSources),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "DataDatabricksGenieAgentsGenieAgentsDefinitionDataSources",
-    },
     instructions: {
       value: dataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsToHclTerraform(struct!.instructions),
       isBlock: true,
       type: "struct",
       storageClassType: "DataDatabricksGenieAgentsGenieAgentsDefinitionInstructions",
+    },
+    resources: {
+      value: dataDatabricksGenieAgentsGenieAgentsDefinitionResourcesToHclTerraform(struct!.resources),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "DataDatabricksGenieAgentsGenieAgentsDefinitionResources",
     },
   };
 
@@ -4434,13 +4412,13 @@ export class DataDatabricksGenieAgentsGenieAgentsDefinitionOutputReference exten
       hasAnyValues = true;
       internalValueResult.config = this._config?.internalValue;
     }
-    if (this._dataSources?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dataSources = this._dataSources?.internalValue;
-    }
     if (this._instructions?.internalValue !== undefined) {
       hasAnyValues = true;
       internalValueResult.instructions = this._instructions?.internalValue;
+    }
+    if (this._resources?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.resources = this._resources?.internalValue;
     }
     return hasAnyValues ? internalValueResult : undefined;
   }
@@ -4450,15 +4428,15 @@ export class DataDatabricksGenieAgentsGenieAgentsDefinitionOutputReference exten
       this.isEmptyObject = false;
       this._benchmarks.internalValue = undefined;
       this._config.internalValue = undefined;
-      this._dataSources.internalValue = undefined;
       this._instructions.internalValue = undefined;
+      this._resources.internalValue = undefined;
     }
     else {
       this.isEmptyObject = Object.keys(value).length === 0;
       this._benchmarks.internalValue = value.benchmarks;
       this._config.internalValue = value.config;
-      this._dataSources.internalValue = value.dataSources;
       this._instructions.internalValue = value.instructions;
+      this._resources.internalValue = value.resources;
     }
   }
 
@@ -4494,22 +4472,6 @@ export class DataDatabricksGenieAgentsGenieAgentsDefinitionOutputReference exten
     return this._config.internalValue;
   }
 
-  // data_sources - computed: true, optional: true, required: false
-  private _dataSources = new DataDatabricksGenieAgentsGenieAgentsDefinitionDataSourcesOutputReference(this, "data_sources");
-  public get dataSources() {
-    return this._dataSources;
-  }
-  public putDataSources(value: DataDatabricksGenieAgentsGenieAgentsDefinitionDataSources) {
-    this._dataSources.internalValue = value;
-  }
-  public resetDataSources() {
-    this._dataSources.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dataSourcesInput() {
-    return this._dataSources.internalValue;
-  }
-
   // instructions - computed: true, optional: true, required: false
   private _instructions = new DataDatabricksGenieAgentsGenieAgentsDefinitionInstructionsOutputReference(this, "instructions");
   public get instructions() {
@@ -4525,10 +4487,26 @@ export class DataDatabricksGenieAgentsGenieAgentsDefinitionOutputReference exten
   public get instructionsInput() {
     return this._instructions.internalValue;
   }
+
+  // resources - computed: true, optional: true, required: false
+  private _resources = new DataDatabricksGenieAgentsGenieAgentsDefinitionResourcesOutputReference(this, "resources");
+  public get resources() {
+    return this._resources;
+  }
+  public putResources(value: DataDatabricksGenieAgentsGenieAgentsDefinitionResources) {
+    this._resources.internalValue = value;
+  }
+  public resetResources() {
+    this._resources.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get resourcesInput() {
+    return this._resources.internalValue;
+  }
 }
 export interface DataDatabricksGenieAgentsGenieAgentsProviderConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#workspace_id DataDatabricksGenieAgents#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#workspace_id DataDatabricksGenieAgents#workspace_id}
   */
   readonly workspaceId?: string;
 }
@@ -4622,11 +4600,11 @@ export class DataDatabricksGenieAgentsGenieAgentsProviderConfigOutputReference e
 }
 export interface DataDatabricksGenieAgentsGenieAgents {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#name DataDatabricksGenieAgents#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#name DataDatabricksGenieAgents#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#provider_config DataDatabricksGenieAgents#provider_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#provider_config DataDatabricksGenieAgents#provider_config}
   */
   readonly providerConfig?: DataDatabricksGenieAgentsGenieAgentsProviderConfig;
 }
@@ -4804,7 +4782,7 @@ export class DataDatabricksGenieAgentsGenieAgentsList extends cdktn.ComplexList 
 }
 export interface DataDatabricksGenieAgentsProviderConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#workspace_id DataDatabricksGenieAgents#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#workspace_id DataDatabricksGenieAgents#workspace_id}
   */
   readonly workspaceId?: string;
 }
@@ -4898,7 +4876,7 @@ export class DataDatabricksGenieAgentsProviderConfigOutputReference extends cdkt
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents databricks_genie_agents}
+* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents databricks_genie_agents}
 */
 export class DataDatabricksGenieAgents extends cdktn.TerraformDataSource {
 
@@ -4914,7 +4892,7 @@ export class DataDatabricksGenieAgents extends cdktn.TerraformDataSource {
   * Generates CDKTN code for importing a DataDatabricksGenieAgents resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataDatabricksGenieAgents to import
-  * @param importFromId The id of the existing DataDatabricksGenieAgents that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataDatabricksGenieAgents that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataDatabricksGenieAgents to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -4926,7 +4904,7 @@ export class DataDatabricksGenieAgents extends cdktn.TerraformDataSource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/genie_agents databricks_genie_agents} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/genie_agents databricks_genie_agents} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -4937,7 +4915,7 @@ export class DataDatabricksGenieAgents extends cdktn.TerraformDataSource {
       terraformResourceType: 'databricks_genie_agents',
       terraformGeneratorMetadata: {
         providerName: 'databricks',
-        providerVersion: '1.145.0',
+        providerVersion: '1.147.1',
         providerVersionConstraint: '~> 1.0'
       },
       provider: config.provider,

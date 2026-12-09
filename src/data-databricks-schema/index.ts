@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/schema
+// https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/schema
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,32 +13,32 @@ import * as cdktn from 'cdktn';
 
 export interface DataDatabricksSchemaConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/schema#id DataDatabricksSchema#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/schema#id DataDatabricksSchema#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/schema#name DataDatabricksSchema#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/schema#name DataDatabricksSchema#name}
   */
   readonly name: string;
   /**
   * provider_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/schema#provider_config DataDatabricksSchema#provider_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/schema#provider_config DataDatabricksSchema#provider_config}
   */
   readonly providerConfig?: DataDatabricksSchemaProviderConfig;
   /**
   * schema_info block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/schema#schema_info DataDatabricksSchema#schema_info}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/schema#schema_info DataDatabricksSchema#schema_info}
   */
   readonly schemaInfo?: DataDatabricksSchemaSchemaInfo;
 }
 export interface DataDatabricksSchemaProviderConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/schema#workspace_id DataDatabricksSchema#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/schema#workspace_id DataDatabricksSchema#workspace_id}
   */
   readonly workspaceId?: string;
 }
@@ -122,15 +122,15 @@ export class DataDatabricksSchemaProviderConfigOutputReference extends cdktn.Com
 }
 export interface DataDatabricksSchemaSchemaInfoEffectivePredictiveOptimizationFlag {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/schema#inherited_from_name DataDatabricksSchema#inherited_from_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/schema#inherited_from_name DataDatabricksSchema#inherited_from_name}
   */
   readonly inheritedFromName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/schema#inherited_from_type DataDatabricksSchema#inherited_from_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/schema#inherited_from_type DataDatabricksSchema#inherited_from_type}
   */
   readonly inheritedFromType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/schema#value DataDatabricksSchema#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/schema#value DataDatabricksSchema#value}
   */
   readonly value: string;
 }
@@ -267,85 +267,208 @@ export class DataDatabricksSchemaSchemaInfoEffectivePredictiveOptimizationFlagOu
     return this._value;
   }
 }
+export interface DataDatabricksSchemaSchemaInfoSecretStorage {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/schema#connection_name DataDatabricksSchema#connection_name}
+  */
+  readonly connectionName?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/schema#storage_type DataDatabricksSchema#storage_type}
+  */
+  readonly storageType?: string;
+}
+
+export function dataDatabricksSchemaSchemaInfoSecretStorageToTerraform(struct?: DataDatabricksSchemaSchemaInfoSecretStorageOutputReference | DataDatabricksSchemaSchemaInfoSecretStorage): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    connection_name: cdktn.stringToTerraform(struct!.connectionName),
+    storage_type: cdktn.stringToTerraform(struct!.storageType),
+  }
+}
+
+
+export function dataDatabricksSchemaSchemaInfoSecretStorageToHclTerraform(struct?: DataDatabricksSchemaSchemaInfoSecretStorageOutputReference | DataDatabricksSchemaSchemaInfoSecretStorage): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    connection_name: {
+      value: cdktn.stringToHclTerraform(struct!.connectionName),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    storage_type: {
+      value: cdktn.stringToHclTerraform(struct!.storageType),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class DataDatabricksSchemaSchemaInfoSecretStorageOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false, 0);
+  }
+
+  public get internalValue(): DataDatabricksSchemaSchemaInfoSecretStorage | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._connectionName !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.connectionName = this._connectionName;
+    }
+    if (this._storageType !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.storageType = this._storageType;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataDatabricksSchemaSchemaInfoSecretStorage | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this._connectionName = undefined;
+      this._storageType = undefined;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this._connectionName = value.connectionName;
+      this._storageType = value.storageType;
+    }
+  }
+
+  // connection_name - computed: false, optional: true, required: false
+  private _connectionName?: string; 
+  public get connectionName() {
+    return this.getStringAttribute('connection_name');
+  }
+  public set connectionName(value: string) {
+    this._connectionName = value;
+  }
+  public resetConnectionName() {
+    this._connectionName = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get connectionNameInput() {
+    return this._connectionName;
+  }
+
+  // storage_type - computed: false, optional: true, required: false
+  private _storageType?: string; 
+  public get storageType() {
+    return this.getStringAttribute('storage_type');
+  }
+  public set storageType(value: string) {
+    this._storageType = value;
+  }
+  public resetStorageType() {
+    this._storageType = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get storageTypeInput() {
+    return this._storageType;
+  }
+}
 export interface DataDatabricksSchemaSchemaInfo {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/schema#browse_only DataDatabricksSchema#browse_only}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/schema#browse_only DataDatabricksSchema#browse_only}
   */
   readonly browseOnly?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/schema#catalog_name DataDatabricksSchema#catalog_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/schema#catalog_name DataDatabricksSchema#catalog_name}
   */
   readonly catalogName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/schema#catalog_type DataDatabricksSchema#catalog_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/schema#catalog_type DataDatabricksSchema#catalog_type}
   */
   readonly catalogType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/schema#comment DataDatabricksSchema#comment}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/schema#comment DataDatabricksSchema#comment}
   */
   readonly comment?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/schema#created_at DataDatabricksSchema#created_at}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/schema#created_at DataDatabricksSchema#created_at}
   */
   readonly createdAt?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/schema#created_by DataDatabricksSchema#created_by}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/schema#created_by DataDatabricksSchema#created_by}
   */
   readonly createdBy?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/schema#custom_max_retention_hours DataDatabricksSchema#custom_max_retention_hours}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/schema#custom_max_retention_hours DataDatabricksSchema#custom_max_retention_hours}
   */
   readonly customMaxRetentionHours?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/schema#enable_predictive_optimization DataDatabricksSchema#enable_predictive_optimization}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/schema#enable_predictive_optimization DataDatabricksSchema#enable_predictive_optimization}
   */
   readonly enablePredictiveOptimization?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/schema#full_name DataDatabricksSchema#full_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/schema#full_name DataDatabricksSchema#full_name}
   */
   readonly fullName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/schema#metastore_id DataDatabricksSchema#metastore_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/schema#metastore_id DataDatabricksSchema#metastore_id}
   */
   readonly metastoreId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/schema#name DataDatabricksSchema#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/schema#name DataDatabricksSchema#name}
   */
   readonly name?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/schema#owner DataDatabricksSchema#owner}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/schema#owner DataDatabricksSchema#owner}
   */
   readonly owner?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/schema#properties DataDatabricksSchema#properties}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/schema#properties DataDatabricksSchema#properties}
   */
   readonly properties?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/schema#schema_id DataDatabricksSchema#schema_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/schema#schema_id DataDatabricksSchema#schema_id}
   */
   readonly schemaId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/schema#storage_location DataDatabricksSchema#storage_location}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/schema#storage_location DataDatabricksSchema#storage_location}
   */
   readonly storageLocation?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/schema#storage_root DataDatabricksSchema#storage_root}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/schema#storage_root DataDatabricksSchema#storage_root}
   */
   readonly storageRoot?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/schema#updated_at DataDatabricksSchema#updated_at}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/schema#updated_at DataDatabricksSchema#updated_at}
   */
   readonly updatedAt?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/schema#updated_by DataDatabricksSchema#updated_by}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/schema#updated_by DataDatabricksSchema#updated_by}
   */
   readonly updatedBy?: string;
   /**
   * effective_predictive_optimization_flag block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/schema#effective_predictive_optimization_flag DataDatabricksSchema#effective_predictive_optimization_flag}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/schema#effective_predictive_optimization_flag DataDatabricksSchema#effective_predictive_optimization_flag}
   */
   readonly effectivePredictiveOptimizationFlag?: DataDatabricksSchemaSchemaInfoEffectivePredictiveOptimizationFlag;
+  /**
+  * secret_storage block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/schema#secret_storage DataDatabricksSchema#secret_storage}
+  */
+  readonly secretStorage?: DataDatabricksSchemaSchemaInfoSecretStorage;
 }
 
 export function dataDatabricksSchemaSchemaInfoToTerraform(struct?: DataDatabricksSchemaSchemaInfoOutputReference | DataDatabricksSchemaSchemaInfo): any {
@@ -373,6 +496,7 @@ export function dataDatabricksSchemaSchemaInfoToTerraform(struct?: DataDatabrick
     updated_at: cdktn.numberToTerraform(struct!.updatedAt),
     updated_by: cdktn.stringToTerraform(struct!.updatedBy),
     effective_predictive_optimization_flag: dataDatabricksSchemaSchemaInfoEffectivePredictiveOptimizationFlagToTerraform(struct!.effectivePredictiveOptimizationFlag),
+    secret_storage: dataDatabricksSchemaSchemaInfoSecretStorageToTerraform(struct!.secretStorage),
   }
 }
 
@@ -497,6 +621,12 @@ export function dataDatabricksSchemaSchemaInfoToHclTerraform(struct?: DataDatabr
       type: "list",
       storageClassType: "DataDatabricksSchemaSchemaInfoEffectivePredictiveOptimizationFlagList",
     },
+    secret_storage: {
+      value: dataDatabricksSchemaSchemaInfoSecretStorageToHclTerraform(struct!.secretStorage),
+      isBlock: true,
+      type: "list",
+      storageClassType: "DataDatabricksSchemaSchemaInfoSecretStorageList",
+    },
   };
 
   // remove undefined attributes
@@ -593,6 +723,10 @@ export class DataDatabricksSchemaSchemaInfoOutputReference extends cdktn.Complex
       hasAnyValues = true;
       internalValueResult.effectivePredictiveOptimizationFlag = this._effectivePredictiveOptimizationFlag?.internalValue;
     }
+    if (this._secretStorage?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.secretStorage = this._secretStorage?.internalValue;
+    }
     return hasAnyValues ? internalValueResult : undefined;
   }
 
@@ -618,6 +752,7 @@ export class DataDatabricksSchemaSchemaInfoOutputReference extends cdktn.Complex
       this._updatedAt = undefined;
       this._updatedBy = undefined;
       this._effectivePredictiveOptimizationFlag.internalValue = undefined;
+      this._secretStorage.internalValue = undefined;
     }
     else {
       this.isEmptyObject = Object.keys(value).length === 0;
@@ -640,6 +775,7 @@ export class DataDatabricksSchemaSchemaInfoOutputReference extends cdktn.Complex
       this._updatedAt = value.updatedAt;
       this._updatedBy = value.updatedBy;
       this._effectivePredictiveOptimizationFlag.internalValue = value.effectivePredictiveOptimizationFlag;
+      this._secretStorage.internalValue = value.secretStorage;
     }
   }
 
@@ -946,10 +1082,26 @@ export class DataDatabricksSchemaSchemaInfoOutputReference extends cdktn.Complex
   public get effectivePredictiveOptimizationFlagInput() {
     return this._effectivePredictiveOptimizationFlag.internalValue;
   }
+
+  // secret_storage - computed: false, optional: true, required: false
+  private _secretStorage = new DataDatabricksSchemaSchemaInfoSecretStorageOutputReference(this, "secret_storage");
+  public get secretStorage() {
+    return this._secretStorage;
+  }
+  public putSecretStorage(value: DataDatabricksSchemaSchemaInfoSecretStorage) {
+    this._secretStorage.internalValue = value;
+  }
+  public resetSecretStorage() {
+    this._secretStorage.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get secretStorageInput() {
+    return this._secretStorage.internalValue;
+  }
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/schema databricks_schema}
+* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/schema databricks_schema}
 */
 export class DataDatabricksSchema extends cdktn.TerraformDataSource {
 
@@ -965,7 +1117,7 @@ export class DataDatabricksSchema extends cdktn.TerraformDataSource {
   * Generates CDKTN code for importing a DataDatabricksSchema resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataDatabricksSchema to import
-  * @param importFromId The id of the existing DataDatabricksSchema that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/schema#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataDatabricksSchema that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/schema#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataDatabricksSchema to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -977,7 +1129,7 @@ export class DataDatabricksSchema extends cdktn.TerraformDataSource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/schema databricks_schema} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/schema databricks_schema} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -988,7 +1140,7 @@ export class DataDatabricksSchema extends cdktn.TerraformDataSource {
       terraformResourceType: 'databricks_schema',
       terraformGeneratorMetadata: {
         providerName: 'databricks',
-        providerVersion: '1.145.0',
+        providerVersion: '1.147.1',
         providerVersionConstraint: '~> 1.0'
       },
       provider: config.provider,

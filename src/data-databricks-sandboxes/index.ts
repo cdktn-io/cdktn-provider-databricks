@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/sandboxes
+// https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/sandboxes
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,17 +13,17 @@ import * as cdktn from 'cdktn';
 
 export interface DataDatabricksSandboxesConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/sandboxes#page_size DataDatabricksSandboxes#page_size}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/sandboxes#page_size DataDatabricksSandboxes#page_size}
   */
   readonly pageSize?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/sandboxes#provider_config DataDatabricksSandboxes#provider_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/sandboxes#provider_config DataDatabricksSandboxes#provider_config}
   */
   readonly providerConfig?: DataDatabricksSandboxesProviderConfig;
 }
 export interface DataDatabricksSandboxesProviderConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/sandboxes#workspace_id DataDatabricksSandboxes#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/sandboxes#workspace_id DataDatabricksSandboxes#workspace_id}
   */
   readonly workspaceId?: string;
 }
@@ -117,7 +117,7 @@ export class DataDatabricksSandboxesProviderConfigOutputReference extends cdktn.
 }
 export interface DataDatabricksSandboxesSandboxesMetadata {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/sandboxes#custom_tags DataDatabricksSandboxes#custom_tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/sandboxes#custom_tags DataDatabricksSandboxes#custom_tags}
   */
   readonly customTags?: { [key: string]: string };
 }
@@ -201,7 +201,7 @@ export class DataDatabricksSandboxesSandboxesMetadataOutputReference extends cdk
 }
 export interface DataDatabricksSandboxesSandboxesProviderConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/sandboxes#workspace_id DataDatabricksSandboxes#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/sandboxes#workspace_id DataDatabricksSandboxes#workspace_id}
   */
   readonly workspaceId?: string;
 }
@@ -295,9 +295,17 @@ export class DataDatabricksSandboxesSandboxesProviderConfigOutputReference exten
 }
 export interface DataDatabricksSandboxesSandboxesSpecCompute {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/sandboxes#inactivity_timeout DataDatabricksSandboxes#inactivity_timeout}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/sandboxes#cpu DataDatabricksSandboxes#cpu}
+  */
+  readonly cpu?: number;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/sandboxes#inactivity_timeout DataDatabricksSandboxes#inactivity_timeout}
   */
   readonly inactivityTimeout?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/sandboxes#memory_mib DataDatabricksSandboxes#memory_mib}
+  */
+  readonly memoryMib?: number;
 }
 
 export function dataDatabricksSandboxesSandboxesSpecComputeToTerraform(struct?: DataDatabricksSandboxesSandboxesSpecCompute | cdktn.IResolvable): any {
@@ -306,7 +314,9 @@ export function dataDatabricksSandboxesSandboxesSpecComputeToTerraform(struct?: 
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
+    cpu: cdktn.numberToTerraform(struct!.cpu),
     inactivity_timeout: cdktn.stringToTerraform(struct!.inactivityTimeout),
+    memory_mib: cdktn.numberToTerraform(struct!.memoryMib),
   }
 }
 
@@ -317,11 +327,23 @@ export function dataDatabricksSandboxesSandboxesSpecComputeToHclTerraform(struct
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   const attrs = {
+    cpu: {
+      value: cdktn.numberToHclTerraform(struct!.cpu),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
+    },
     inactivity_timeout: {
       value: cdktn.stringToHclTerraform(struct!.inactivityTimeout),
       isBlock: false,
       type: "simple",
       storageClassType: "string",
+    },
+    memory_mib: {
+      value: cdktn.numberToHclTerraform(struct!.memoryMib),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
     },
   };
 
@@ -347,9 +369,17 @@ export class DataDatabricksSandboxesSandboxesSpecComputeOutputReference extends 
     }
     let hasAnyValues = this.isEmptyObject;
     const internalValueResult: any = {};
+    if (this._cpu !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.cpu = this._cpu;
+    }
     if (this._inactivityTimeout !== undefined) {
       hasAnyValues = true;
       internalValueResult.inactivityTimeout = this._inactivityTimeout;
+    }
+    if (this._memoryMib !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.memoryMib = this._memoryMib;
     }
     return hasAnyValues ? internalValueResult : undefined;
   }
@@ -358,7 +388,9 @@ export class DataDatabricksSandboxesSandboxesSpecComputeOutputReference extends 
     if (value === undefined) {
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
+      this._cpu = undefined;
       this._inactivityTimeout = undefined;
+      this._memoryMib = undefined;
     }
     else if (cdktn.Tokenization.isResolvable(value)) {
       this.isEmptyObject = false;
@@ -367,8 +399,26 @@ export class DataDatabricksSandboxesSandboxesSpecComputeOutputReference extends 
     else {
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
+      this._cpu = value.cpu;
       this._inactivityTimeout = value.inactivityTimeout;
+      this._memoryMib = value.memoryMib;
     }
+  }
+
+  // cpu - computed: true, optional: true, required: false
+  private _cpu?: number; 
+  public get cpu() {
+    return this.getNumberAttribute('cpu');
+  }
+  public set cpu(value: number) {
+    this._cpu = value;
+  }
+  public resetCpu() {
+    this._cpu = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get cpuInput() {
+    return this._cpu;
   }
 
   // inactivity_timeout - computed: true, optional: true, required: false
@@ -386,10 +436,26 @@ export class DataDatabricksSandboxesSandboxesSpecComputeOutputReference extends 
   public get inactivityTimeoutInput() {
     return this._inactivityTimeout;
   }
+
+  // memory_mib - computed: true, optional: true, required: false
+  private _memoryMib?: number; 
+  public get memoryMib() {
+    return this.getNumberAttribute('memory_mib');
+  }
+  public set memoryMib(value: number) {
+    this._memoryMib = value;
+  }
+  public resetMemoryMib() {
+    this._memoryMib = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get memoryMibInput() {
+    return this._memoryMib;
+  }
 }
 export interface DataDatabricksSandboxesSandboxesSpecEnvironment {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/sandboxes#image_uri DataDatabricksSandboxes#image_uri}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/sandboxes#image_uri DataDatabricksSandboxes#image_uri}
   */
   readonly imageUri?: string;
 }
@@ -481,15 +547,211 @@ export class DataDatabricksSandboxesSandboxesSpecEnvironmentOutputReference exte
     return this._imageUri;
   }
 }
+export interface DataDatabricksSandboxesSandboxesSpecNetwork {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/sandboxes#internet_access DataDatabricksSandboxes#internet_access}
+  */
+  readonly internetAccess?: boolean | cdktn.IResolvable;
+}
+
+export function dataDatabricksSandboxesSandboxesSpecNetworkToTerraform(struct?: DataDatabricksSandboxesSandboxesSpecNetwork | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    internet_access: cdktn.booleanToTerraform(struct!.internetAccess),
+  }
+}
+
+
+export function dataDatabricksSandboxesSandboxesSpecNetworkToHclTerraform(struct?: DataDatabricksSandboxesSandboxesSpecNetwork | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    internet_access: {
+      value: cdktn.booleanToHclTerraform(struct!.internetAccess),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class DataDatabricksSandboxesSandboxesSpecNetworkOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): DataDatabricksSandboxesSandboxesSpecNetwork | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._internetAccess !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.internetAccess = this._internetAccess;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataDatabricksSandboxesSandboxesSpecNetwork | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._internetAccess = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._internetAccess = value.internetAccess;
+    }
+  }
+
+  // internet_access - computed: true, optional: true, required: false
+  private _internetAccess?: boolean | cdktn.IResolvable; 
+  public get internetAccess() {
+    return this.getBooleanAttribute('internet_access');
+  }
+  public set internetAccess(value: boolean | cdktn.IResolvable) {
+    this._internetAccess = value;
+  }
+  public resetInternetAccess() {
+    this._internetAccess = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get internetAccessInput() {
+    return this._internetAccess;
+  }
+}
+export interface DataDatabricksSandboxesSandboxesSpecStorage {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/sandboxes#persistence_enabled DataDatabricksSandboxes#persistence_enabled}
+  */
+  readonly persistenceEnabled?: boolean | cdktn.IResolvable;
+}
+
+export function dataDatabricksSandboxesSandboxesSpecStorageToTerraform(struct?: DataDatabricksSandboxesSandboxesSpecStorage | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    persistence_enabled: cdktn.booleanToTerraform(struct!.persistenceEnabled),
+  }
+}
+
+
+export function dataDatabricksSandboxesSandboxesSpecStorageToHclTerraform(struct?: DataDatabricksSandboxesSandboxesSpecStorage | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    persistence_enabled: {
+      value: cdktn.booleanToHclTerraform(struct!.persistenceEnabled),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class DataDatabricksSandboxesSandboxesSpecStorageOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): DataDatabricksSandboxesSandboxesSpecStorage | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._persistenceEnabled !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.persistenceEnabled = this._persistenceEnabled;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataDatabricksSandboxesSandboxesSpecStorage | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._persistenceEnabled = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._persistenceEnabled = value.persistenceEnabled;
+    }
+  }
+
+  // persistence_enabled - computed: true, optional: true, required: false
+  private _persistenceEnabled?: boolean | cdktn.IResolvable; 
+  public get persistenceEnabled() {
+    return this.getBooleanAttribute('persistence_enabled');
+  }
+  public set persistenceEnabled(value: boolean | cdktn.IResolvable) {
+    this._persistenceEnabled = value;
+  }
+  public resetPersistenceEnabled() {
+    this._persistenceEnabled = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get persistenceEnabledInput() {
+    return this._persistenceEnabled;
+  }
+}
 export interface DataDatabricksSandboxesSandboxesSpec {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/sandboxes#compute DataDatabricksSandboxes#compute}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/sandboxes#compute DataDatabricksSandboxes#compute}
   */
   readonly compute?: DataDatabricksSandboxesSandboxesSpecCompute;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/sandboxes#environment DataDatabricksSandboxes#environment}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/sandboxes#environment DataDatabricksSandboxes#environment}
   */
   readonly environment?: DataDatabricksSandboxesSandboxesSpecEnvironment;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/sandboxes#network DataDatabricksSandboxes#network}
+  */
+  readonly network?: DataDatabricksSandboxesSandboxesSpecNetwork;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/sandboxes#storage DataDatabricksSandboxes#storage}
+  */
+  readonly storage?: DataDatabricksSandboxesSandboxesSpecStorage;
 }
 
 export function dataDatabricksSandboxesSandboxesSpecToTerraform(struct?: DataDatabricksSandboxesSandboxesSpec): any {
@@ -500,6 +762,8 @@ export function dataDatabricksSandboxesSandboxesSpecToTerraform(struct?: DataDat
   return {
     compute: dataDatabricksSandboxesSandboxesSpecComputeToTerraform(struct!.compute),
     environment: dataDatabricksSandboxesSandboxesSpecEnvironmentToTerraform(struct!.environment),
+    network: dataDatabricksSandboxesSandboxesSpecNetworkToTerraform(struct!.network),
+    storage: dataDatabricksSandboxesSandboxesSpecStorageToTerraform(struct!.storage),
   }
 }
 
@@ -521,6 +785,18 @@ export function dataDatabricksSandboxesSandboxesSpecToHclTerraform(struct?: Data
       isBlock: true,
       type: "struct",
       storageClassType: "DataDatabricksSandboxesSandboxesSpecEnvironment",
+    },
+    network: {
+      value: dataDatabricksSandboxesSandboxesSpecNetworkToHclTerraform(struct!.network),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "DataDatabricksSandboxesSandboxesSpecNetwork",
+    },
+    storage: {
+      value: dataDatabricksSandboxesSandboxesSpecStorageToHclTerraform(struct!.storage),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "DataDatabricksSandboxesSandboxesSpecStorage",
     },
   };
 
@@ -550,6 +826,14 @@ export class DataDatabricksSandboxesSandboxesSpecOutputReference extends cdktn.C
       hasAnyValues = true;
       internalValueResult.environment = this._environment?.internalValue;
     }
+    if (this._network?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.network = this._network?.internalValue;
+    }
+    if (this._storage?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.storage = this._storage?.internalValue;
+    }
     return hasAnyValues ? internalValueResult : undefined;
   }
 
@@ -558,11 +842,15 @@ export class DataDatabricksSandboxesSandboxesSpecOutputReference extends cdktn.C
       this.isEmptyObject = false;
       this._compute.internalValue = undefined;
       this._environment.internalValue = undefined;
+      this._network.internalValue = undefined;
+      this._storage.internalValue = undefined;
     }
     else {
       this.isEmptyObject = Object.keys(value).length === 0;
       this._compute.internalValue = value.compute;
       this._environment.internalValue = value.environment;
+      this._network.internalValue = value.network;
+      this._storage.internalValue = value.storage;
     }
   }
 
@@ -596,6 +884,38 @@ export class DataDatabricksSandboxesSandboxesSpecOutputReference extends cdktn.C
   // Temporarily expose input value. Use with caution.
   public get environmentInput() {
     return this._environment.internalValue;
+  }
+
+  // network - computed: true, optional: true, required: false
+  private _network = new DataDatabricksSandboxesSandboxesSpecNetworkOutputReference(this, "network");
+  public get network() {
+    return this._network;
+  }
+  public putNetwork(value: DataDatabricksSandboxesSandboxesSpecNetwork) {
+    this._network.internalValue = value;
+  }
+  public resetNetwork() {
+    this._network.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get networkInput() {
+    return this._network.internalValue;
+  }
+
+  // storage - computed: true, optional: true, required: false
+  private _storage = new DataDatabricksSandboxesSandboxesSpecStorageOutputReference(this, "storage");
+  public get storage() {
+    return this._storage;
+  }
+  public putStorage(value: DataDatabricksSandboxesSandboxesSpecStorage) {
+    this._storage.internalValue = value;
+  }
+  public resetStorage() {
+    this._storage.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get storageInput() {
+    return this._storage.internalValue;
   }
 }
 export interface DataDatabricksSandboxesSandboxesStatus {
@@ -654,11 +974,11 @@ export class DataDatabricksSandboxesSandboxesStatusOutputReference extends cdktn
 }
 export interface DataDatabricksSandboxesSandboxes {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/sandboxes#name DataDatabricksSandboxes#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/sandboxes#name DataDatabricksSandboxes#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/sandboxes#provider_config DataDatabricksSandboxes#provider_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/sandboxes#provider_config DataDatabricksSandboxes#provider_config}
   */
   readonly providerConfig?: DataDatabricksSandboxesSandboxesProviderConfig;
 }
@@ -823,7 +1143,7 @@ export class DataDatabricksSandboxesSandboxesList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/sandboxes databricks_sandboxes}
+* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/sandboxes databricks_sandboxes}
 */
 export class DataDatabricksSandboxes extends cdktn.TerraformDataSource {
 
@@ -839,7 +1159,7 @@ export class DataDatabricksSandboxes extends cdktn.TerraformDataSource {
   * Generates CDKTN code for importing a DataDatabricksSandboxes resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataDatabricksSandboxes to import
-  * @param importFromId The id of the existing DataDatabricksSandboxes that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/sandboxes#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataDatabricksSandboxes that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/sandboxes#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataDatabricksSandboxes to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -851,7 +1171,7 @@ export class DataDatabricksSandboxes extends cdktn.TerraformDataSource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/sandboxes databricks_sandboxes} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/sandboxes databricks_sandboxes} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -862,7 +1182,7 @@ export class DataDatabricksSandboxes extends cdktn.TerraformDataSource {
       terraformResourceType: 'databricks_sandboxes',
       terraformGeneratorMetadata: {
         providerName: 'databricks',
-        providerVersion: '1.145.0',
+        providerVersion: '1.147.1',
         providerVersionConstraint: '~> 1.0'
       },
       provider: config.provider,

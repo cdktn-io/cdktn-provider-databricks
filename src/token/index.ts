@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/token
+// https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,42 +13,50 @@ import * as cdktn from 'cdktn';
 
 export interface TokenConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/token#comment Token#comment}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token#comment Token#comment}
   */
   readonly comment?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/token#creation_time Token#creation_time}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token#creation_time Token#creation_time}
   */
   readonly creationTime?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/token#expiry_time Token#expiry_time}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token#disable_autoscoping Token#disable_autoscoping}
+  */
+  readonly disableAutoscoping?: boolean | cdktn.IResolvable;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token#expiry_time Token#expiry_time}
   */
   readonly expiryTime?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/token#id Token#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token#id Token#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/token#lifetime_seconds Token#lifetime_seconds}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token#lifetime_seconds Token#lifetime_seconds}
   */
   readonly lifetimeSeconds?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/token#token_id Token#token_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token#scopes Token#scopes}
+  */
+  readonly scopes?: string[];
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token#token_id Token#token_id}
   */
   readonly tokenId?: string;
   /**
   * provider_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/token#provider_config Token#provider_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token#provider_config Token#provider_config}
   */
   readonly providerConfig?: TokenProviderConfig;
 }
 export interface TokenProviderConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/token#workspace_id Token#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token#workspace_id Token#workspace_id}
   */
   readonly workspaceId?: string;
 }
@@ -132,7 +140,7 @@ export class TokenProviderConfigOutputReference extends cdktn.ComplexObject {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/token databricks_token}
+* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token databricks_token}
 */
 export class Token extends cdktn.TerraformResource {
 
@@ -148,7 +156,7 @@ export class Token extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a Token resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the Token to import
-  * @param importFromId The id of the existing Token that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/token#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing Token that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the Token to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -160,7 +168,7 @@ export class Token extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/token databricks_token} Resource
+  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token databricks_token} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -171,7 +179,7 @@ export class Token extends cdktn.TerraformResource {
       terraformResourceType: 'databricks_token',
       terraformGeneratorMetadata: {
         providerName: 'databricks',
-        providerVersion: '1.145.0',
+        providerVersion: '1.147.1',
         providerVersionConstraint: '~> 1.0'
       },
       provider: config.provider,
@@ -184,9 +192,11 @@ export class Token extends cdktn.TerraformResource {
     });
     this._comment = config.comment;
     this._creationTime = config.creationTime;
+    this._disableAutoscoping = config.disableAutoscoping;
     this._expiryTime = config.expiryTime;
     this._id = config.id;
     this._lifetimeSeconds = config.lifetimeSeconds;
+    this._scopes = config.scopes;
     this._tokenId = config.tokenId;
     this._providerConfig.internalValue = config.providerConfig;
   }
@@ -225,6 +235,27 @@ export class Token extends cdktn.TerraformResource {
   // Temporarily expose input value. Use with caution.
   public get creationTimeInput() {
     return this._creationTime;
+  }
+
+  // disable_autoscoping - computed: false, optional: true, required: false
+  private _disableAutoscoping?: boolean | cdktn.IResolvable; 
+  public get disableAutoscoping() {
+    return this.getBooleanAttribute('disable_autoscoping');
+  }
+  public set disableAutoscoping(value: boolean | cdktn.IResolvable) {
+    this._disableAutoscoping = value;
+  }
+  public resetDisableAutoscoping() {
+    this._disableAutoscoping = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get disableAutoscopingInput() {
+    return this._disableAutoscoping;
+  }
+
+  // effective_scopes - computed: true, optional: false, required: false
+  public get effectiveScopes() {
+    return cdktn.Fn.tolist(this.getListAttribute('effective_scopes'));
   }
 
   // expiry_time - computed: true, optional: true, required: false
@@ -275,6 +306,22 @@ export class Token extends cdktn.TerraformResource {
     return this._lifetimeSeconds;
   }
 
+  // scopes - computed: false, optional: true, required: false
+  private _scopes?: string[]; 
+  public get scopes() {
+    return cdktn.Fn.tolist(this.getListAttribute('scopes'));
+  }
+  public set scopes(value: string[]) {
+    this._scopes = value;
+  }
+  public resetScopes() {
+    this._scopes = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get scopesInput() {
+    return this._scopes;
+  }
+
   // token_id - computed: true, optional: true, required: false
   private _tokenId?: string; 
   public get tokenId() {
@@ -320,9 +367,11 @@ export class Token extends cdktn.TerraformResource {
     return {
       comment: cdktn.stringToTerraform(this._comment),
       creation_time: cdktn.numberToTerraform(this._creationTime),
+      disable_autoscoping: cdktn.booleanToTerraform(this._disableAutoscoping),
       expiry_time: cdktn.numberToTerraform(this._expiryTime),
       id: cdktn.stringToTerraform(this._id),
       lifetime_seconds: cdktn.numberToTerraform(this._lifetimeSeconds),
+      scopes: cdktn.listMapper(cdktn.stringToTerraform, false)(this._scopes),
       token_id: cdktn.stringToTerraform(this._tokenId),
       provider_config: tokenProviderConfigToTerraform(this._providerConfig.internalValue),
     };
@@ -342,6 +391,12 @@ export class Token extends cdktn.TerraformResource {
         type: "simple",
         storageClassType: "number",
       },
+      disable_autoscoping: {
+        value: cdktn.booleanToHclTerraform(this._disableAutoscoping),
+        isBlock: false,
+        type: "simple",
+        storageClassType: "boolean",
+      },
       expiry_time: {
         value: cdktn.numberToHclTerraform(this._expiryTime),
         isBlock: false,
@@ -359,6 +414,12 @@ export class Token extends cdktn.TerraformResource {
         isBlock: false,
         type: "simple",
         storageClassType: "number",
+      },
+      scopes: {
+        value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(this._scopes),
+        isBlock: false,
+        type: "set",
+        storageClassType: "stringList",
       },
       token_id: {
         value: cdktn.stringToHclTerraform(this._tokenId),
