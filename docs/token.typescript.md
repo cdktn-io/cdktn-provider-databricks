@@ -4,7 +4,7 @@
 
 ### Token <a name="Token" id="@cdktn/provider-databricks.token.Token"></a>
 
-Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/token databricks_token}.
+Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token databricks_token}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.token.Token.Initializer"></a>
 
@@ -77,10 +77,12 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-databricks.token.Token.putProviderConfig">putProviderConfig</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.token.Token.resetComment">resetComment</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.token.Token.resetCreationTime">resetCreationTime</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.token.Token.resetDisableAutoscoping">resetDisableAutoscoping</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.token.Token.resetExpiryTime">resetExpiryTime</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.token.Token.resetId">resetId</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.token.Token.resetLifetimeSeconds">resetLifetimeSeconds</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.token.Token.resetProviderConfig">resetProviderConfig</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.token.Token.resetScopes">resetScopes</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.token.Token.resetTokenId">resetTokenId</a></code> | *No description.* |
 
 ---
@@ -418,6 +420,12 @@ public resetComment(): void
 public resetCreationTime(): void
 ```
 
+##### `resetDisableAutoscoping` <a name="resetDisableAutoscoping" id="@cdktn/provider-databricks.token.Token.resetDisableAutoscoping"></a>
+
+```typescript
+public resetDisableAutoscoping(): void
+```
+
 ##### `resetExpiryTime` <a name="resetExpiryTime" id="@cdktn/provider-databricks.token.Token.resetExpiryTime"></a>
 
 ```typescript
@@ -440,6 +448,12 @@ public resetLifetimeSeconds(): void
 
 ```typescript
 public resetProviderConfig(): void
+```
+
+##### `resetScopes` <a name="resetScopes" id="@cdktn/provider-databricks.token.Token.resetScopes"></a>
+
+```typescript
+public resetScopes(): void
 ```
 
 ##### `resetTokenId` <a name="resetTokenId" id="@cdktn/provider-databricks.token.Token.resetTokenId"></a>
@@ -551,7 +565,7 @@ The construct id used in the generated config for the Token to import.
 
 The id of the existing Token that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/token#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -581,20 +595,25 @@ Refer to the {@link https://registry.terraform.io/providers/databricks/databrick
 | <code><a href="#@cdktn/provider-databricks.token.Token.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.token.Token.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.token.Token.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.token.Token.property.effectiveScopes">effectiveScopes</a></code> | <code>string[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.token.Token.property.providerConfig">providerConfig</a></code> | <code><a href="#@cdktn/provider-databricks.token.TokenProviderConfigOutputReference">TokenProviderConfigOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.token.Token.property.tokenValue">tokenValue</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.token.Token.property.commentInput">commentInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.token.Token.property.creationTimeInput">creationTimeInput</a></code> | <code>number</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.token.Token.property.disableAutoscopingInput">disableAutoscopingInput</a></code> | <code>boolean \| cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.token.Token.property.expiryTimeInput">expiryTimeInput</a></code> | <code>number</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.token.Token.property.idInput">idInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.token.Token.property.lifetimeSecondsInput">lifetimeSecondsInput</a></code> | <code>number</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.token.Token.property.providerConfigInput">providerConfigInput</a></code> | <code><a href="#@cdktn/provider-databricks.token.TokenProviderConfig">TokenProviderConfig</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.token.Token.property.scopesInput">scopesInput</a></code> | <code>string[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.token.Token.property.tokenIdInput">tokenIdInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.token.Token.property.comment">comment</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.token.Token.property.creationTime">creationTime</a></code> | <code>number</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.token.Token.property.disableAutoscoping">disableAutoscoping</a></code> | <code>boolean \| cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.token.Token.property.expiryTime">expiryTime</a></code> | <code>number</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.token.Token.property.id">id</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.token.Token.property.lifetimeSeconds">lifetimeSeconds</a></code> | <code>number</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.token.Token.property.scopes">scopes</a></code> | <code>string[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.token.Token.property.tokenId">tokenId</a></code> | <code>string</code> | *No description.* |
 
 ---
@@ -741,6 +760,16 @@ public readonly provisioners: (FileProvisioner | LocalExecProvisioner | RemoteEx
 
 ---
 
+##### `effectiveScopes`<sup>Required</sup> <a name="effectiveScopes" id="@cdktn/provider-databricks.token.Token.property.effectiveScopes"></a>
+
+```typescript
+public readonly effectiveScopes: string[];
+```
+
+- *Type:* string[]
+
+---
+
 ##### `providerConfig`<sup>Required</sup> <a name="providerConfig" id="@cdktn/provider-databricks.token.Token.property.providerConfig"></a>
 
 ```typescript
@@ -778,6 +807,16 @@ public readonly creationTimeInput: number;
 ```
 
 - *Type:* number
+
+---
+
+##### `disableAutoscopingInput`<sup>Optional</sup> <a name="disableAutoscopingInput" id="@cdktn/provider-databricks.token.Token.property.disableAutoscopingInput"></a>
+
+```typescript
+public readonly disableAutoscopingInput: boolean | IResolvable;
+```
+
+- *Type:* boolean | cdktn.IResolvable
 
 ---
 
@@ -821,6 +860,16 @@ public readonly providerConfigInput: TokenProviderConfig;
 
 ---
 
+##### `scopesInput`<sup>Optional</sup> <a name="scopesInput" id="@cdktn/provider-databricks.token.Token.property.scopesInput"></a>
+
+```typescript
+public readonly scopesInput: string[];
+```
+
+- *Type:* string[]
+
+---
+
 ##### `tokenIdInput`<sup>Optional</sup> <a name="tokenIdInput" id="@cdktn/provider-databricks.token.Token.property.tokenIdInput"></a>
 
 ```typescript
@@ -851,6 +900,16 @@ public readonly creationTime: number;
 
 ---
 
+##### `disableAutoscoping`<sup>Required</sup> <a name="disableAutoscoping" id="@cdktn/provider-databricks.token.Token.property.disableAutoscoping"></a>
+
+```typescript
+public readonly disableAutoscoping: boolean | IResolvable;
+```
+
+- *Type:* boolean | cdktn.IResolvable
+
+---
+
 ##### `expiryTime`<sup>Required</sup> <a name="expiryTime" id="@cdktn/provider-databricks.token.Token.property.expiryTime"></a>
 
 ```typescript
@@ -878,6 +937,16 @@ public readonly lifetimeSeconds: number;
 ```
 
 - *Type:* number
+
+---
+
+##### `scopes`<sup>Required</sup> <a name="scopes" id="@cdktn/provider-databricks.token.Token.property.scopes"></a>
+
+```typescript
+public readonly scopes: string[];
+```
+
+- *Type:* string[]
 
 ---
 
@@ -932,13 +1001,15 @@ const tokenConfig: token.TokenConfig = { ... }
 | <code><a href="#@cdktn/provider-databricks.token.TokenConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.token.TokenConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.token.TokenConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-databricks.token.TokenConfig.property.comment">comment</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/token#comment Token#comment}. |
-| <code><a href="#@cdktn/provider-databricks.token.TokenConfig.property.creationTime">creationTime</a></code> | <code>number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/token#creation_time Token#creation_time}. |
-| <code><a href="#@cdktn/provider-databricks.token.TokenConfig.property.expiryTime">expiryTime</a></code> | <code>number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/token#expiry_time Token#expiry_time}. |
-| <code><a href="#@cdktn/provider-databricks.token.TokenConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/token#id Token#id}. |
-| <code><a href="#@cdktn/provider-databricks.token.TokenConfig.property.lifetimeSeconds">lifetimeSeconds</a></code> | <code>number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/token#lifetime_seconds Token#lifetime_seconds}. |
+| <code><a href="#@cdktn/provider-databricks.token.TokenConfig.property.comment">comment</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token#comment Token#comment}. |
+| <code><a href="#@cdktn/provider-databricks.token.TokenConfig.property.creationTime">creationTime</a></code> | <code>number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token#creation_time Token#creation_time}. |
+| <code><a href="#@cdktn/provider-databricks.token.TokenConfig.property.disableAutoscoping">disableAutoscoping</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token#disable_autoscoping Token#disable_autoscoping}. |
+| <code><a href="#@cdktn/provider-databricks.token.TokenConfig.property.expiryTime">expiryTime</a></code> | <code>number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token#expiry_time Token#expiry_time}. |
+| <code><a href="#@cdktn/provider-databricks.token.TokenConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token#id Token#id}. |
+| <code><a href="#@cdktn/provider-databricks.token.TokenConfig.property.lifetimeSeconds">lifetimeSeconds</a></code> | <code>number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token#lifetime_seconds Token#lifetime_seconds}. |
 | <code><a href="#@cdktn/provider-databricks.token.TokenConfig.property.providerConfig">providerConfig</a></code> | <code><a href="#@cdktn/provider-databricks.token.TokenProviderConfig">TokenProviderConfig</a></code> | provider_config block. |
-| <code><a href="#@cdktn/provider-databricks.token.TokenConfig.property.tokenId">tokenId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/token#token_id Token#token_id}. |
+| <code><a href="#@cdktn/provider-databricks.token.TokenConfig.property.scopes">scopes</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token#scopes Token#scopes}. |
+| <code><a href="#@cdktn/provider-databricks.token.TokenConfig.property.tokenId">tokenId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token#token_id Token#token_id}. |
 
 ---
 
@@ -1020,7 +1091,7 @@ public readonly comment: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/token#comment Token#comment}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token#comment Token#comment}.
 
 ---
 
@@ -1032,7 +1103,19 @@ public readonly creationTime: number;
 
 - *Type:* number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/token#creation_time Token#creation_time}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token#creation_time Token#creation_time}.
+
+---
+
+##### `disableAutoscoping`<sup>Optional</sup> <a name="disableAutoscoping" id="@cdktn/provider-databricks.token.TokenConfig.property.disableAutoscoping"></a>
+
+```typescript
+public readonly disableAutoscoping: boolean | IResolvable;
+```
+
+- *Type:* boolean | cdktn.IResolvable
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token#disable_autoscoping Token#disable_autoscoping}.
 
 ---
 
@@ -1044,7 +1127,7 @@ public readonly expiryTime: number;
 
 - *Type:* number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/token#expiry_time Token#expiry_time}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token#expiry_time Token#expiry_time}.
 
 ---
 
@@ -1056,7 +1139,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/token#id Token#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token#id Token#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1071,7 +1154,7 @@ public readonly lifetimeSeconds: number;
 
 - *Type:* number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/token#lifetime_seconds Token#lifetime_seconds}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token#lifetime_seconds Token#lifetime_seconds}.
 
 ---
 
@@ -1085,7 +1168,19 @@ public readonly providerConfig: TokenProviderConfig;
 
 provider_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/token#provider_config Token#provider_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token#provider_config Token#provider_config}
+
+---
+
+##### `scopes`<sup>Optional</sup> <a name="scopes" id="@cdktn/provider-databricks.token.TokenConfig.property.scopes"></a>
+
+```typescript
+public readonly scopes: string[];
+```
+
+- *Type:* string[]
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token#scopes Token#scopes}.
 
 ---
 
@@ -1097,7 +1192,7 @@ public readonly tokenId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/token#token_id Token#token_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token#token_id Token#token_id}.
 
 ---
 
@@ -1115,7 +1210,7 @@ const tokenProviderConfig: token.TokenProviderConfig = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.token.TokenProviderConfig.property.workspaceId">workspaceId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/token#workspace_id Token#workspace_id}. |
+| <code><a href="#@cdktn/provider-databricks.token.TokenProviderConfig.property.workspaceId">workspaceId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token#workspace_id Token#workspace_id}. |
 
 ---
 
@@ -1127,7 +1222,7 @@ public readonly workspaceId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/token#workspace_id Token#workspace_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token#workspace_id Token#workspace_id}.
 
 ---
 
