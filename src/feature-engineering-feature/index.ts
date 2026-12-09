@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature
+// https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,53 +13,53 @@ import * as cdktn from 'cdktn';
 
 export interface FeatureEngineeringFeatureConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#description FeatureEngineeringFeature#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#description FeatureEngineeringFeature#description}
   */
   readonly description?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#entities FeatureEngineeringFeature#entities}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#entities FeatureEngineeringFeature#entities}
   */
   readonly entities?: FeatureEngineeringFeatureEntities[] | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#filter_condition FeatureEngineeringFeature#filter_condition}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#filter_condition FeatureEngineeringFeature#filter_condition}
   */
   readonly filterCondition?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#full_name FeatureEngineeringFeature#full_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#full_name FeatureEngineeringFeature#full_name}
   */
   readonly fullName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#function FeatureEngineeringFeature#function}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#function FeatureEngineeringFeature#function}
   */
   readonly function: FeatureEngineeringFeatureFunction;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#inputs FeatureEngineeringFeature#inputs}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#inputs FeatureEngineeringFeature#inputs}
   */
   readonly inputs?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#lineage_context FeatureEngineeringFeature#lineage_context}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#lineage_context FeatureEngineeringFeature#lineage_context}
   */
   readonly lineageContext?: FeatureEngineeringFeatureLineageContext;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#provider_config FeatureEngineeringFeature#provider_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#provider_config FeatureEngineeringFeature#provider_config}
   */
   readonly providerConfig?: FeatureEngineeringFeatureProviderConfig;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#source FeatureEngineeringFeature#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#source FeatureEngineeringFeature#source}
   */
   readonly source: FeatureEngineeringFeatureSource;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#time_window FeatureEngineeringFeature#time_window}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#time_window FeatureEngineeringFeature#time_window}
   */
   readonly timeWindow?: FeatureEngineeringFeatureTimeWindow;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#timeseries_column FeatureEngineeringFeature#timeseries_column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#timeseries_column FeatureEngineeringFeature#timeseries_column}
   */
   readonly timeseriesColumn?: FeatureEngineeringFeatureTimeseriesColumn;
 }
 export interface FeatureEngineeringFeatureEntities {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#name FeatureEngineeringFeature#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#name FeatureEngineeringFeature#name}
   */
   readonly name: string;
 }
@@ -172,15 +172,15 @@ export class FeatureEngineeringFeatureEntitiesList extends cdktn.ComplexList {
 }
 export interface FeatureEngineeringFeatureFunctionAggregationFunctionApproxCountDistinct {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#input FeatureEngineeringFeature#input}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#input FeatureEngineeringFeature#input}
   */
   readonly input: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#relative_error FeatureEngineeringFeature#relative_error}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#relative_error FeatureEngineeringFeature#relative_error}
   */
   readonly relativeError?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#relative_sd FeatureEngineeringFeature#relative_sd}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#relative_sd FeatureEngineeringFeature#relative_sd}
   */
   readonly relativeSd?: number;
 }
@@ -329,19 +329,19 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionApproxCountDist
 }
 export interface FeatureEngineeringFeatureFunctionAggregationFunctionApproxPercentile {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#accuracy FeatureEngineeringFeature#accuracy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#accuracy FeatureEngineeringFeature#accuracy}
   */
   readonly accuracy?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#input FeatureEngineeringFeature#input}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#input FeatureEngineeringFeature#input}
   */
   readonly input: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#percentile FeatureEngineeringFeature#percentile}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#percentile FeatureEngineeringFeature#percentile}
   */
   readonly percentile: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#relative_error FeatureEngineeringFeature#relative_error}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#relative_error FeatureEngineeringFeature#relative_error}
   */
   readonly relativeError?: number;
 }
@@ -516,7 +516,7 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionApproxPercentil
 }
 export interface FeatureEngineeringFeatureFunctionAggregationFunctionAvg {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#input FeatureEngineeringFeature#input}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#input FeatureEngineeringFeature#input}
   */
   readonly input: string;
 }
@@ -607,7 +607,7 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionAvgOutputRefere
 }
 export interface FeatureEngineeringFeatureFunctionAggregationFunctionCountFunction {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#input FeatureEngineeringFeature#input}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#input FeatureEngineeringFeature#input}
   */
   readonly input: string;
 }
@@ -698,7 +698,11 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionCountFunctionOu
 }
 export interface FeatureEngineeringFeatureFunctionAggregationFunctionFirst {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#input FeatureEngineeringFeature#input}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#ignore_nulls FeatureEngineeringFeature#ignore_nulls}
+  */
+  readonly ignoreNulls?: boolean | cdktn.IResolvable;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#input FeatureEngineeringFeature#input}
   */
   readonly input: string;
 }
@@ -709,6 +713,7 @@ export function featureEngineeringFeatureFunctionAggregationFunctionFirstToTerra
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
+    ignore_nulls: cdktn.booleanToTerraform(struct!.ignoreNulls),
     input: cdktn.stringToTerraform(struct!.input),
   }
 }
@@ -720,6 +725,12 @@ export function featureEngineeringFeatureFunctionAggregationFunctionFirstToHclTe
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   const attrs = {
+    ignore_nulls: {
+      value: cdktn.booleanToHclTerraform(struct!.ignoreNulls),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
     input: {
       value: cdktn.stringToHclTerraform(struct!.input),
       isBlock: false,
@@ -750,6 +761,10 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionFirstOutputRefe
     }
     let hasAnyValues = this.isEmptyObject;
     const internalValueResult: any = {};
+    if (this._ignoreNulls !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.ignoreNulls = this._ignoreNulls;
+    }
     if (this._input !== undefined) {
       hasAnyValues = true;
       internalValueResult.input = this._input;
@@ -761,6 +776,7 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionFirstOutputRefe
     if (value === undefined) {
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
+      this._ignoreNulls = undefined;
       this._input = undefined;
     }
     else if (cdktn.Tokenization.isResolvable(value)) {
@@ -770,8 +786,25 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionFirstOutputRefe
     else {
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
+      this._ignoreNulls = value.ignoreNulls;
       this._input = value.input;
     }
+  }
+
+  // ignore_nulls - computed: false, optional: true, required: false
+  private _ignoreNulls?: boolean | cdktn.IResolvable; 
+  public get ignoreNulls() {
+    return this.getBooleanAttribute('ignore_nulls');
+  }
+  public set ignoreNulls(value: boolean | cdktn.IResolvable) {
+    this._ignoreNulls = value;
+  }
+  public resetIgnoreNulls() {
+    this._ignoreNulls = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get ignoreNullsInput() {
+    return this._ignoreNulls;
   }
 
   // input - computed: false, optional: false, required: true
@@ -789,11 +822,15 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionFirstOutputRefe
 }
 export interface FeatureEngineeringFeatureFunctionAggregationFunctionFirstDistinct {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#input FeatureEngineeringFeature#input}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#ignore_nulls FeatureEngineeringFeature#ignore_nulls}
+  */
+  readonly ignoreNulls?: boolean | cdktn.IResolvable;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#input FeatureEngineeringFeature#input}
   */
   readonly input: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#n FeatureEngineeringFeature#n}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#n FeatureEngineeringFeature#n}
   */
   readonly n: number;
 }
@@ -804,6 +841,7 @@ export function featureEngineeringFeatureFunctionAggregationFunctionFirstDistinc
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
+    ignore_nulls: cdktn.booleanToTerraform(struct!.ignoreNulls),
     input: cdktn.stringToTerraform(struct!.input),
     n: cdktn.numberToTerraform(struct!.n),
   }
@@ -816,6 +854,12 @@ export function featureEngineeringFeatureFunctionAggregationFunctionFirstDistinc
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   const attrs = {
+    ignore_nulls: {
+      value: cdktn.booleanToHclTerraform(struct!.ignoreNulls),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
     input: {
       value: cdktn.stringToHclTerraform(struct!.input),
       isBlock: false,
@@ -852,6 +896,10 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionFirstDistinctOu
     }
     let hasAnyValues = this.isEmptyObject;
     const internalValueResult: any = {};
+    if (this._ignoreNulls !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.ignoreNulls = this._ignoreNulls;
+    }
     if (this._input !== undefined) {
       hasAnyValues = true;
       internalValueResult.input = this._input;
@@ -867,6 +915,7 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionFirstDistinctOu
     if (value === undefined) {
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
+      this._ignoreNulls = undefined;
       this._input = undefined;
       this._n = undefined;
     }
@@ -877,9 +926,26 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionFirstDistinctOu
     else {
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
+      this._ignoreNulls = value.ignoreNulls;
       this._input = value.input;
       this._n = value.n;
     }
+  }
+
+  // ignore_nulls - computed: false, optional: true, required: false
+  private _ignoreNulls?: boolean | cdktn.IResolvable; 
+  public get ignoreNulls() {
+    return this.getBooleanAttribute('ignore_nulls');
+  }
+  public set ignoreNulls(value: boolean | cdktn.IResolvable) {
+    this._ignoreNulls = value;
+  }
+  public resetIgnoreNulls() {
+    this._ignoreNulls = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get ignoreNullsInput() {
+    return this._ignoreNulls;
   }
 
   // input - computed: false, optional: false, required: true
@@ -910,11 +976,15 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionFirstDistinctOu
 }
 export interface FeatureEngineeringFeatureFunctionAggregationFunctionFirstN {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#input FeatureEngineeringFeature#input}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#ignore_nulls FeatureEngineeringFeature#ignore_nulls}
+  */
+  readonly ignoreNulls?: boolean | cdktn.IResolvable;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#input FeatureEngineeringFeature#input}
   */
   readonly input: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#n FeatureEngineeringFeature#n}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#n FeatureEngineeringFeature#n}
   */
   readonly n: number;
 }
@@ -925,6 +995,7 @@ export function featureEngineeringFeatureFunctionAggregationFunctionFirstNToTerr
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
+    ignore_nulls: cdktn.booleanToTerraform(struct!.ignoreNulls),
     input: cdktn.stringToTerraform(struct!.input),
     n: cdktn.numberToTerraform(struct!.n),
   }
@@ -937,6 +1008,12 @@ export function featureEngineeringFeatureFunctionAggregationFunctionFirstNToHclT
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   const attrs = {
+    ignore_nulls: {
+      value: cdktn.booleanToHclTerraform(struct!.ignoreNulls),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
     input: {
       value: cdktn.stringToHclTerraform(struct!.input),
       isBlock: false,
@@ -973,6 +1050,10 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionFirstNOutputRef
     }
     let hasAnyValues = this.isEmptyObject;
     const internalValueResult: any = {};
+    if (this._ignoreNulls !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.ignoreNulls = this._ignoreNulls;
+    }
     if (this._input !== undefined) {
       hasAnyValues = true;
       internalValueResult.input = this._input;
@@ -988,6 +1069,7 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionFirstNOutputRef
     if (value === undefined) {
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
+      this._ignoreNulls = undefined;
       this._input = undefined;
       this._n = undefined;
     }
@@ -998,9 +1080,26 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionFirstNOutputRef
     else {
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
+      this._ignoreNulls = value.ignoreNulls;
       this._input = value.input;
       this._n = value.n;
     }
+  }
+
+  // ignore_nulls - computed: false, optional: true, required: false
+  private _ignoreNulls?: boolean | cdktn.IResolvable; 
+  public get ignoreNulls() {
+    return this.getBooleanAttribute('ignore_nulls');
+  }
+  public set ignoreNulls(value: boolean | cdktn.IResolvable) {
+    this._ignoreNulls = value;
+  }
+  public resetIgnoreNulls() {
+    this._ignoreNulls = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get ignoreNullsInput() {
+    return this._ignoreNulls;
   }
 
   // input - computed: false, optional: false, required: true
@@ -1031,7 +1130,11 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionFirstNOutputRef
 }
 export interface FeatureEngineeringFeatureFunctionAggregationFunctionLast {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#input FeatureEngineeringFeature#input}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#ignore_nulls FeatureEngineeringFeature#ignore_nulls}
+  */
+  readonly ignoreNulls?: boolean | cdktn.IResolvable;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#input FeatureEngineeringFeature#input}
   */
   readonly input: string;
 }
@@ -1042,6 +1145,7 @@ export function featureEngineeringFeatureFunctionAggregationFunctionLastToTerraf
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
+    ignore_nulls: cdktn.booleanToTerraform(struct!.ignoreNulls),
     input: cdktn.stringToTerraform(struct!.input),
   }
 }
@@ -1053,6 +1157,12 @@ export function featureEngineeringFeatureFunctionAggregationFunctionLastToHclTer
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   const attrs = {
+    ignore_nulls: {
+      value: cdktn.booleanToHclTerraform(struct!.ignoreNulls),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
     input: {
       value: cdktn.stringToHclTerraform(struct!.input),
       isBlock: false,
@@ -1083,6 +1193,10 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionLastOutputRefer
     }
     let hasAnyValues = this.isEmptyObject;
     const internalValueResult: any = {};
+    if (this._ignoreNulls !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.ignoreNulls = this._ignoreNulls;
+    }
     if (this._input !== undefined) {
       hasAnyValues = true;
       internalValueResult.input = this._input;
@@ -1094,6 +1208,7 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionLastOutputRefer
     if (value === undefined) {
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
+      this._ignoreNulls = undefined;
       this._input = undefined;
     }
     else if (cdktn.Tokenization.isResolvable(value)) {
@@ -1103,8 +1218,25 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionLastOutputRefer
     else {
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
+      this._ignoreNulls = value.ignoreNulls;
       this._input = value.input;
     }
+  }
+
+  // ignore_nulls - computed: false, optional: true, required: false
+  private _ignoreNulls?: boolean | cdktn.IResolvable; 
+  public get ignoreNulls() {
+    return this.getBooleanAttribute('ignore_nulls');
+  }
+  public set ignoreNulls(value: boolean | cdktn.IResolvable) {
+    this._ignoreNulls = value;
+  }
+  public resetIgnoreNulls() {
+    this._ignoreNulls = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get ignoreNullsInput() {
+    return this._ignoreNulls;
   }
 
   // input - computed: false, optional: false, required: true
@@ -1122,11 +1254,15 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionLastOutputRefer
 }
 export interface FeatureEngineeringFeatureFunctionAggregationFunctionLastDistinct {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#input FeatureEngineeringFeature#input}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#ignore_nulls FeatureEngineeringFeature#ignore_nulls}
+  */
+  readonly ignoreNulls?: boolean | cdktn.IResolvable;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#input FeatureEngineeringFeature#input}
   */
   readonly input: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#n FeatureEngineeringFeature#n}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#n FeatureEngineeringFeature#n}
   */
   readonly n: number;
 }
@@ -1137,6 +1273,7 @@ export function featureEngineeringFeatureFunctionAggregationFunctionLastDistinct
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
+    ignore_nulls: cdktn.booleanToTerraform(struct!.ignoreNulls),
     input: cdktn.stringToTerraform(struct!.input),
     n: cdktn.numberToTerraform(struct!.n),
   }
@@ -1149,6 +1286,12 @@ export function featureEngineeringFeatureFunctionAggregationFunctionLastDistinct
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   const attrs = {
+    ignore_nulls: {
+      value: cdktn.booleanToHclTerraform(struct!.ignoreNulls),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
     input: {
       value: cdktn.stringToHclTerraform(struct!.input),
       isBlock: false,
@@ -1185,6 +1328,10 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionLastDistinctOut
     }
     let hasAnyValues = this.isEmptyObject;
     const internalValueResult: any = {};
+    if (this._ignoreNulls !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.ignoreNulls = this._ignoreNulls;
+    }
     if (this._input !== undefined) {
       hasAnyValues = true;
       internalValueResult.input = this._input;
@@ -1200,6 +1347,7 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionLastDistinctOut
     if (value === undefined) {
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
+      this._ignoreNulls = undefined;
       this._input = undefined;
       this._n = undefined;
     }
@@ -1210,9 +1358,26 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionLastDistinctOut
     else {
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
+      this._ignoreNulls = value.ignoreNulls;
       this._input = value.input;
       this._n = value.n;
     }
+  }
+
+  // ignore_nulls - computed: false, optional: true, required: false
+  private _ignoreNulls?: boolean | cdktn.IResolvable; 
+  public get ignoreNulls() {
+    return this.getBooleanAttribute('ignore_nulls');
+  }
+  public set ignoreNulls(value: boolean | cdktn.IResolvable) {
+    this._ignoreNulls = value;
+  }
+  public resetIgnoreNulls() {
+    this._ignoreNulls = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get ignoreNullsInput() {
+    return this._ignoreNulls;
   }
 
   // input - computed: false, optional: false, required: true
@@ -1243,11 +1408,15 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionLastDistinctOut
 }
 export interface FeatureEngineeringFeatureFunctionAggregationFunctionLastN {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#input FeatureEngineeringFeature#input}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#ignore_nulls FeatureEngineeringFeature#ignore_nulls}
+  */
+  readonly ignoreNulls?: boolean | cdktn.IResolvable;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#input FeatureEngineeringFeature#input}
   */
   readonly input: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#n FeatureEngineeringFeature#n}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#n FeatureEngineeringFeature#n}
   */
   readonly n: number;
 }
@@ -1258,6 +1427,7 @@ export function featureEngineeringFeatureFunctionAggregationFunctionLastNToTerra
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
+    ignore_nulls: cdktn.booleanToTerraform(struct!.ignoreNulls),
     input: cdktn.stringToTerraform(struct!.input),
     n: cdktn.numberToTerraform(struct!.n),
   }
@@ -1270,6 +1440,12 @@ export function featureEngineeringFeatureFunctionAggregationFunctionLastNToHclTe
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   const attrs = {
+    ignore_nulls: {
+      value: cdktn.booleanToHclTerraform(struct!.ignoreNulls),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
     input: {
       value: cdktn.stringToHclTerraform(struct!.input),
       isBlock: false,
@@ -1306,6 +1482,10 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionLastNOutputRefe
     }
     let hasAnyValues = this.isEmptyObject;
     const internalValueResult: any = {};
+    if (this._ignoreNulls !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.ignoreNulls = this._ignoreNulls;
+    }
     if (this._input !== undefined) {
       hasAnyValues = true;
       internalValueResult.input = this._input;
@@ -1321,6 +1501,7 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionLastNOutputRefe
     if (value === undefined) {
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
+      this._ignoreNulls = undefined;
       this._input = undefined;
       this._n = undefined;
     }
@@ -1331,9 +1512,26 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionLastNOutputRefe
     else {
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
+      this._ignoreNulls = value.ignoreNulls;
       this._input = value.input;
       this._n = value.n;
     }
+  }
+
+  // ignore_nulls - computed: false, optional: true, required: false
+  private _ignoreNulls?: boolean | cdktn.IResolvable; 
+  public get ignoreNulls() {
+    return this.getBooleanAttribute('ignore_nulls');
+  }
+  public set ignoreNulls(value: boolean | cdktn.IResolvable) {
+    this._ignoreNulls = value;
+  }
+  public resetIgnoreNulls() {
+    this._ignoreNulls = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get ignoreNullsInput() {
+    return this._ignoreNulls;
   }
 
   // input - computed: false, optional: false, required: true
@@ -1364,7 +1562,7 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionLastNOutputRefe
 }
 export interface FeatureEngineeringFeatureFunctionAggregationFunctionMax {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#input FeatureEngineeringFeature#input}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#input FeatureEngineeringFeature#input}
   */
   readonly input: string;
 }
@@ -1455,7 +1653,7 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionMaxOutputRefere
 }
 export interface FeatureEngineeringFeatureFunctionAggregationFunctionMin {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#input FeatureEngineeringFeature#input}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#input FeatureEngineeringFeature#input}
   */
   readonly input: string;
 }
@@ -1546,7 +1744,7 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionMinOutputRefere
 }
 export interface FeatureEngineeringFeatureFunctionAggregationFunctionStddevPop {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#input FeatureEngineeringFeature#input}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#input FeatureEngineeringFeature#input}
   */
   readonly input: string;
 }
@@ -1637,7 +1835,7 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionStddevPopOutput
 }
 export interface FeatureEngineeringFeatureFunctionAggregationFunctionStddevSamp {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#input FeatureEngineeringFeature#input}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#input FeatureEngineeringFeature#input}
   */
   readonly input: string;
 }
@@ -1728,7 +1926,7 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionStddevSampOutpu
 }
 export interface FeatureEngineeringFeatureFunctionAggregationFunctionSum {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#input FeatureEngineeringFeature#input}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#input FeatureEngineeringFeature#input}
   */
   readonly input: string;
 }
@@ -1819,11 +2017,11 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionSumOutputRefere
 }
 export interface FeatureEngineeringFeatureFunctionAggregationFunctionTimeWindowContinuous {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#offset FeatureEngineeringFeature#offset}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#offset FeatureEngineeringFeature#offset}
   */
   readonly offset?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#window_duration FeatureEngineeringFeature#window_duration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#window_duration FeatureEngineeringFeature#window_duration}
   */
   readonly windowDuration: string;
 }
@@ -1943,11 +2141,11 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionTimeWindowConti
 }
 export interface FeatureEngineeringFeatureFunctionAggregationFunctionTimeWindowRolling {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#delay FeatureEngineeringFeature#delay}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#delay FeatureEngineeringFeature#delay}
   */
   readonly delay?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#window_duration FeatureEngineeringFeature#window_duration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#window_duration FeatureEngineeringFeature#window_duration}
   */
   readonly windowDuration?: string;
 }
@@ -2070,11 +2268,11 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionTimeWindowRolli
 }
 export interface FeatureEngineeringFeatureFunctionAggregationFunctionTimeWindowSawtooth {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#delay FeatureEngineeringFeature#delay}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#delay FeatureEngineeringFeature#delay}
   */
   readonly delay?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#window_duration FeatureEngineeringFeature#window_duration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#window_duration FeatureEngineeringFeature#window_duration}
   */
   readonly windowDuration?: string;
 }
@@ -2197,19 +2395,19 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionTimeWindowSawto
 }
 export interface FeatureEngineeringFeatureFunctionAggregationFunctionTimeWindowSliding {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#delay FeatureEngineeringFeature#delay}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#delay FeatureEngineeringFeature#delay}
   */
   readonly delay?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#offset FeatureEngineeringFeature#offset}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#offset FeatureEngineeringFeature#offset}
   */
   readonly offset?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#slide_duration FeatureEngineeringFeature#slide_duration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#slide_duration FeatureEngineeringFeature#slide_duration}
   */
   readonly slideDuration: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#window_duration FeatureEngineeringFeature#window_duration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#window_duration FeatureEngineeringFeature#window_duration}
   */
   readonly windowDuration?: string;
 }
@@ -2387,15 +2585,15 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionTimeWindowSlidi
 }
 export interface FeatureEngineeringFeatureFunctionAggregationFunctionTimeWindowTumbling {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#delay FeatureEngineeringFeature#delay}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#delay FeatureEngineeringFeature#delay}
   */
   readonly delay?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#offset FeatureEngineeringFeature#offset}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#offset FeatureEngineeringFeature#offset}
   */
   readonly offset?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#window_duration FeatureEngineeringFeature#window_duration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#window_duration FeatureEngineeringFeature#window_duration}
   */
   readonly windowDuration: string;
 }
@@ -2544,27 +2742,27 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionTimeWindowTumbl
 }
 export interface FeatureEngineeringFeatureFunctionAggregationFunctionTimeWindow {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#continuous FeatureEngineeringFeature#continuous}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#continuous FeatureEngineeringFeature#continuous}
   */
   readonly continuous?: FeatureEngineeringFeatureFunctionAggregationFunctionTimeWindowContinuous;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#rolling FeatureEngineeringFeature#rolling}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#rolling FeatureEngineeringFeature#rolling}
   */
   readonly rolling?: FeatureEngineeringFeatureFunctionAggregationFunctionTimeWindowRolling;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#sawtooth FeatureEngineeringFeature#sawtooth}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#sawtooth FeatureEngineeringFeature#sawtooth}
   */
   readonly sawtooth?: FeatureEngineeringFeatureFunctionAggregationFunctionTimeWindowSawtooth;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#sliding FeatureEngineeringFeature#sliding}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#sliding FeatureEngineeringFeature#sliding}
   */
   readonly sliding?: FeatureEngineeringFeatureFunctionAggregationFunctionTimeWindowSliding;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#start_time FeatureEngineeringFeature#start_time}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#start_time FeatureEngineeringFeature#start_time}
   */
   readonly startTime?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#tumbling FeatureEngineeringFeature#tumbling}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#tumbling FeatureEngineeringFeature#tumbling}
   */
   readonly tumbling?: FeatureEngineeringFeatureFunctionAggregationFunctionTimeWindowTumbling;
 }
@@ -2803,7 +3001,7 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionTimeWindowOutpu
 }
 export interface FeatureEngineeringFeatureFunctionAggregationFunctionVarPop {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#input FeatureEngineeringFeature#input}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#input FeatureEngineeringFeature#input}
   */
   readonly input: string;
 }
@@ -2894,7 +3092,7 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionVarPopOutputRef
 }
 export interface FeatureEngineeringFeatureFunctionAggregationFunctionVarSamp {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#input FeatureEngineeringFeature#input}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#input FeatureEngineeringFeature#input}
   */
   readonly input: string;
 }
@@ -2985,75 +3183,75 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionVarSampOutputRe
 }
 export interface FeatureEngineeringFeatureFunctionAggregationFunction {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#approx_count_distinct FeatureEngineeringFeature#approx_count_distinct}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#approx_count_distinct FeatureEngineeringFeature#approx_count_distinct}
   */
   readonly approxCountDistinct?: FeatureEngineeringFeatureFunctionAggregationFunctionApproxCountDistinct;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#approx_percentile FeatureEngineeringFeature#approx_percentile}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#approx_percentile FeatureEngineeringFeature#approx_percentile}
   */
   readonly approxPercentile?: FeatureEngineeringFeatureFunctionAggregationFunctionApproxPercentile;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#avg FeatureEngineeringFeature#avg}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#avg FeatureEngineeringFeature#avg}
   */
   readonly avg?: FeatureEngineeringFeatureFunctionAggregationFunctionAvg;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#count_function FeatureEngineeringFeature#count_function}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#count_function FeatureEngineeringFeature#count_function}
   */
   readonly countFunction?: FeatureEngineeringFeatureFunctionAggregationFunctionCountFunction;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#first FeatureEngineeringFeature#first}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#first FeatureEngineeringFeature#first}
   */
   readonly first?: FeatureEngineeringFeatureFunctionAggregationFunctionFirst;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#first_distinct FeatureEngineeringFeature#first_distinct}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#first_distinct FeatureEngineeringFeature#first_distinct}
   */
   readonly firstDistinct?: FeatureEngineeringFeatureFunctionAggregationFunctionFirstDistinct;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#first_n FeatureEngineeringFeature#first_n}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#first_n FeatureEngineeringFeature#first_n}
   */
   readonly firstN?: FeatureEngineeringFeatureFunctionAggregationFunctionFirstN;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#last FeatureEngineeringFeature#last}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#last FeatureEngineeringFeature#last}
   */
   readonly last?: FeatureEngineeringFeatureFunctionAggregationFunctionLast;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#last_distinct FeatureEngineeringFeature#last_distinct}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#last_distinct FeatureEngineeringFeature#last_distinct}
   */
   readonly lastDistinct?: FeatureEngineeringFeatureFunctionAggregationFunctionLastDistinct;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#last_n FeatureEngineeringFeature#last_n}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#last_n FeatureEngineeringFeature#last_n}
   */
   readonly lastN?: FeatureEngineeringFeatureFunctionAggregationFunctionLastN;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#max FeatureEngineeringFeature#max}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#max FeatureEngineeringFeature#max}
   */
   readonly max?: FeatureEngineeringFeatureFunctionAggregationFunctionMax;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#min FeatureEngineeringFeature#min}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#min FeatureEngineeringFeature#min}
   */
   readonly min?: FeatureEngineeringFeatureFunctionAggregationFunctionMin;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#stddev_pop FeatureEngineeringFeature#stddev_pop}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#stddev_pop FeatureEngineeringFeature#stddev_pop}
   */
   readonly stddevPop?: FeatureEngineeringFeatureFunctionAggregationFunctionStddevPop;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#stddev_samp FeatureEngineeringFeature#stddev_samp}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#stddev_samp FeatureEngineeringFeature#stddev_samp}
   */
   readonly stddevSamp?: FeatureEngineeringFeatureFunctionAggregationFunctionStddevSamp;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#sum FeatureEngineeringFeature#sum}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#sum FeatureEngineeringFeature#sum}
   */
   readonly sum?: FeatureEngineeringFeatureFunctionAggregationFunctionSum;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#time_window FeatureEngineeringFeature#time_window}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#time_window FeatureEngineeringFeature#time_window}
   */
   readonly timeWindow?: FeatureEngineeringFeatureFunctionAggregationFunctionTimeWindow;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#var_pop FeatureEngineeringFeature#var_pop}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#var_pop FeatureEngineeringFeature#var_pop}
   */
   readonly varPop?: FeatureEngineeringFeatureFunctionAggregationFunctionVarPop;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#var_samp FeatureEngineeringFeature#var_samp}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#var_samp FeatureEngineeringFeature#var_samp}
   */
   readonly varSamp?: FeatureEngineeringFeatureFunctionAggregationFunctionVarSamp;
 }
@@ -3640,7 +3838,7 @@ export class FeatureEngineeringFeatureFunctionAggregationFunctionOutputReference
 }
 export interface FeatureEngineeringFeatureFunctionColumnSelection {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#column FeatureEngineeringFeature#column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#column FeatureEngineeringFeature#column}
   */
   readonly column: string;
 }
@@ -3731,11 +3929,11 @@ export class FeatureEngineeringFeatureFunctionColumnSelectionOutputReference ext
 }
 export interface FeatureEngineeringFeatureFunctionCustomUdfInputBindings {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#column FeatureEngineeringFeature#column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#column FeatureEngineeringFeature#column}
   */
   readonly column: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#parameter FeatureEngineeringFeature#parameter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#parameter FeatureEngineeringFeature#parameter}
   */
   readonly parameter: string;
 }
@@ -3874,11 +4072,11 @@ export class FeatureEngineeringFeatureFunctionCustomUdfInputBindingsList extends
 }
 export interface FeatureEngineeringFeatureFunctionCustomUdf {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#function_path FeatureEngineeringFeature#function_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#function_path FeatureEngineeringFeature#function_path}
   */
   readonly functionPath: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#input_bindings FeatureEngineeringFeature#input_bindings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#input_bindings FeatureEngineeringFeature#input_bindings}
   */
   readonly inputBindings?: FeatureEngineeringFeatureFunctionCustomUdfInputBindings[] | cdktn.IResolvable;
 }
@@ -3998,11 +4196,11 @@ export class FeatureEngineeringFeatureFunctionCustomUdfOutputReference extends c
 }
 export interface FeatureEngineeringFeatureFunctionExtraParameters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#key FeatureEngineeringFeature#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#key FeatureEngineeringFeature#key}
   */
   readonly key: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#value FeatureEngineeringFeature#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#value FeatureEngineeringFeature#value}
   */
   readonly value: string;
 }
@@ -4139,27 +4337,817 @@ export class FeatureEngineeringFeatureFunctionExtraParametersList extends cdktn.
     return new FeatureEngineeringFeatureFunctionExtraParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
   }
 }
+export interface FeatureEngineeringFeatureFunctionLookupEntitiesInputFeature {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#feature FeatureEngineeringFeature#feature}
+  */
+  readonly feature: string;
+}
+
+export function featureEngineeringFeatureFunctionLookupEntitiesInputFeatureToTerraform(struct?: FeatureEngineeringFeatureFunctionLookupEntitiesInputFeature | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    feature: cdktn.stringToTerraform(struct!.feature),
+  }
+}
+
+
+export function featureEngineeringFeatureFunctionLookupEntitiesInputFeatureToHclTerraform(struct?: FeatureEngineeringFeatureFunctionLookupEntitiesInputFeature | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    feature: {
+      value: cdktn.stringToHclTerraform(struct!.feature),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class FeatureEngineeringFeatureFunctionLookupEntitiesInputFeatureOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): FeatureEngineeringFeatureFunctionLookupEntitiesInputFeature | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._feature !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.feature = this._feature;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: FeatureEngineeringFeatureFunctionLookupEntitiesInputFeature | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._feature = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._feature = value.feature;
+    }
+  }
+
+  // feature - computed: false, optional: false, required: true
+  private _feature?: string; 
+  public get feature() {
+    return this.getStringAttribute('feature');
+  }
+  public set feature(value: string) {
+    this._feature = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get featureInput() {
+    return this._feature;
+  }
+}
+export interface FeatureEngineeringFeatureFunctionLookupEntitiesInput {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#feature FeatureEngineeringFeature#feature}
+  */
+  readonly feature?: FeatureEngineeringFeatureFunctionLookupEntitiesInputFeature;
+}
+
+export function featureEngineeringFeatureFunctionLookupEntitiesInputToTerraform(struct?: FeatureEngineeringFeatureFunctionLookupEntitiesInput | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    feature: featureEngineeringFeatureFunctionLookupEntitiesInputFeatureToTerraform(struct!.feature),
+  }
+}
+
+
+export function featureEngineeringFeatureFunctionLookupEntitiesInputToHclTerraform(struct?: FeatureEngineeringFeatureFunctionLookupEntitiesInput | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    feature: {
+      value: featureEngineeringFeatureFunctionLookupEntitiesInputFeatureToHclTerraform(struct!.feature),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "FeatureEngineeringFeatureFunctionLookupEntitiesInputFeature",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class FeatureEngineeringFeatureFunctionLookupEntitiesInputOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): FeatureEngineeringFeatureFunctionLookupEntitiesInput | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._feature?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.feature = this._feature?.internalValue;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: FeatureEngineeringFeatureFunctionLookupEntitiesInput | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._feature.internalValue = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._feature.internalValue = value.feature;
+    }
+  }
+
+  // feature - computed: false, optional: true, required: false
+  private _feature = new FeatureEngineeringFeatureFunctionLookupEntitiesInputFeatureOutputReference(this, "feature");
+  public get feature() {
+    return this._feature;
+  }
+  public putFeature(value: FeatureEngineeringFeatureFunctionLookupEntitiesInputFeature) {
+    this._feature.internalValue = value;
+  }
+  public resetFeature() {
+    this._feature.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get featureInput() {
+    return this._feature.internalValue;
+  }
+}
+export interface FeatureEngineeringFeatureFunctionLookupEntities {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#entity FeatureEngineeringFeature#entity}
+  */
+  readonly entity: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#input FeatureEngineeringFeature#input}
+  */
+  readonly input: FeatureEngineeringFeatureFunctionLookupEntitiesInput;
+}
+
+export function featureEngineeringFeatureFunctionLookupEntitiesToTerraform(struct?: FeatureEngineeringFeatureFunctionLookupEntities | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    entity: cdktn.stringToTerraform(struct!.entity),
+    input: featureEngineeringFeatureFunctionLookupEntitiesInputToTerraform(struct!.input),
+  }
+}
+
+
+export function featureEngineeringFeatureFunctionLookupEntitiesToHclTerraform(struct?: FeatureEngineeringFeatureFunctionLookupEntities | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    entity: {
+      value: cdktn.stringToHclTerraform(struct!.entity),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    input: {
+      value: featureEngineeringFeatureFunctionLookupEntitiesInputToHclTerraform(struct!.input),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "FeatureEngineeringFeatureFunctionLookupEntitiesInput",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class FeatureEngineeringFeatureFunctionLookupEntitiesOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): FeatureEngineeringFeatureFunctionLookupEntities | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._entity !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.entity = this._entity;
+    }
+    if (this._input?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.input = this._input?.internalValue;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: FeatureEngineeringFeatureFunctionLookupEntities | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._entity = undefined;
+      this._input.internalValue = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._entity = value.entity;
+      this._input.internalValue = value.input;
+    }
+  }
+
+  // entity - computed: false, optional: false, required: true
+  private _entity?: string; 
+  public get entity() {
+    return this.getStringAttribute('entity');
+  }
+  public set entity(value: string) {
+    this._entity = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get entityInput() {
+    return this._entity;
+  }
+
+  // input - computed: false, optional: false, required: true
+  private _input = new FeatureEngineeringFeatureFunctionLookupEntitiesInputOutputReference(this, "input");
+  public get input() {
+    return this._input;
+  }
+  public putInput(value: FeatureEngineeringFeatureFunctionLookupEntitiesInput) {
+    this._input.internalValue = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get inputInput() {
+    return this._input.internalValue;
+  }
+}
+
+export class FeatureEngineeringFeatureFunctionLookupEntitiesList extends cdktn.ComplexList {
+  public internalValue? : FeatureEngineeringFeatureFunctionLookupEntities[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): FeatureEngineeringFeatureFunctionLookupEntitiesOutputReference {
+    return new FeatureEngineeringFeatureFunctionLookupEntitiesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface FeatureEngineeringFeatureFunctionLookupFeature {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#feature FeatureEngineeringFeature#feature}
+  */
+  readonly feature: string;
+}
+
+export function featureEngineeringFeatureFunctionLookupFeatureToTerraform(struct?: FeatureEngineeringFeatureFunctionLookupFeature | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    feature: cdktn.stringToTerraform(struct!.feature),
+  }
+}
+
+
+export function featureEngineeringFeatureFunctionLookupFeatureToHclTerraform(struct?: FeatureEngineeringFeatureFunctionLookupFeature | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    feature: {
+      value: cdktn.stringToHclTerraform(struct!.feature),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class FeatureEngineeringFeatureFunctionLookupFeatureOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): FeatureEngineeringFeatureFunctionLookupFeature | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._feature !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.feature = this._feature;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: FeatureEngineeringFeatureFunctionLookupFeature | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._feature = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._feature = value.feature;
+    }
+  }
+
+  // feature - computed: false, optional: false, required: true
+  private _feature?: string; 
+  public get feature() {
+    return this.getStringAttribute('feature');
+  }
+  public set feature(value: string) {
+    this._feature = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get featureInput() {
+    return this._feature;
+  }
+}
+export interface FeatureEngineeringFeatureFunctionLookup {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#entities FeatureEngineeringFeature#entities}
+  */
+  readonly entities: FeatureEngineeringFeatureFunctionLookupEntities[] | cdktn.IResolvable;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#feature FeatureEngineeringFeature#feature}
+  */
+  readonly feature: FeatureEngineeringFeatureFunctionLookupFeature;
+}
+
+export function featureEngineeringFeatureFunctionLookupToTerraform(struct?: FeatureEngineeringFeatureFunctionLookup | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    entities: cdktn.listMapper(featureEngineeringFeatureFunctionLookupEntitiesToTerraform, false)(struct!.entities),
+    feature: featureEngineeringFeatureFunctionLookupFeatureToTerraform(struct!.feature),
+  }
+}
+
+
+export function featureEngineeringFeatureFunctionLookupToHclTerraform(struct?: FeatureEngineeringFeatureFunctionLookup | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    entities: {
+      value: cdktn.listMapperHcl(featureEngineeringFeatureFunctionLookupEntitiesToHclTerraform, false)(struct!.entities),
+      isBlock: true,
+      type: "list",
+      storageClassType: "FeatureEngineeringFeatureFunctionLookupEntitiesList",
+    },
+    feature: {
+      value: featureEngineeringFeatureFunctionLookupFeatureToHclTerraform(struct!.feature),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "FeatureEngineeringFeatureFunctionLookupFeature",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class FeatureEngineeringFeatureFunctionLookupOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): FeatureEngineeringFeatureFunctionLookup | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._entities?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.entities = this._entities?.internalValue;
+    }
+    if (this._feature?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.feature = this._feature?.internalValue;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: FeatureEngineeringFeatureFunctionLookup | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._entities.internalValue = undefined;
+      this._feature.internalValue = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._entities.internalValue = value.entities;
+      this._feature.internalValue = value.feature;
+    }
+  }
+
+  // entities - computed: false, optional: false, required: true
+  private _entities = new FeatureEngineeringFeatureFunctionLookupEntitiesList(this, "entities", false);
+  public get entities() {
+    return this._entities;
+  }
+  public putEntities(value: FeatureEngineeringFeatureFunctionLookupEntities[] | cdktn.IResolvable) {
+    this._entities.internalValue = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get entitiesInput() {
+    return this._entities.internalValue;
+  }
+
+  // feature - computed: false, optional: false, required: true
+  private _feature = new FeatureEngineeringFeatureFunctionLookupFeatureOutputReference(this, "feature");
+  public get feature() {
+    return this._feature;
+  }
+  public putFeature(value: FeatureEngineeringFeatureFunctionLookupFeature) {
+    this._feature.internalValue = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get featureInput() {
+    return this._feature.internalValue;
+  }
+}
+export interface FeatureEngineeringFeatureFunctionSecondaryKeysFeature {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#feature FeatureEngineeringFeature#feature}
+  */
+  readonly feature: string;
+}
+
+export function featureEngineeringFeatureFunctionSecondaryKeysFeatureToTerraform(struct?: FeatureEngineeringFeatureFunctionSecondaryKeysFeature | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    feature: cdktn.stringToTerraform(struct!.feature),
+  }
+}
+
+
+export function featureEngineeringFeatureFunctionSecondaryKeysFeatureToHclTerraform(struct?: FeatureEngineeringFeatureFunctionSecondaryKeysFeature | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    feature: {
+      value: cdktn.stringToHclTerraform(struct!.feature),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class FeatureEngineeringFeatureFunctionSecondaryKeysFeatureOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): FeatureEngineeringFeatureFunctionSecondaryKeysFeature | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._feature !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.feature = this._feature;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: FeatureEngineeringFeatureFunctionSecondaryKeysFeature | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._feature = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._feature = value.feature;
+    }
+  }
+
+  // feature - computed: false, optional: false, required: true
+  private _feature?: string; 
+  public get feature() {
+    return this.getStringAttribute('feature');
+  }
+  public set feature(value: string) {
+    this._feature = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get featureInput() {
+    return this._feature;
+  }
+}
+export interface FeatureEngineeringFeatureFunctionSecondaryKeys {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#feature FeatureEngineeringFeature#feature}
+  */
+  readonly feature: FeatureEngineeringFeatureFunctionSecondaryKeysFeature;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#key FeatureEngineeringFeature#key}
+  */
+  readonly key: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#max_keys FeatureEngineeringFeature#max_keys}
+  */
+  readonly maxKeys: number;
+}
+
+export function featureEngineeringFeatureFunctionSecondaryKeysToTerraform(struct?: FeatureEngineeringFeatureFunctionSecondaryKeys | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    feature: featureEngineeringFeatureFunctionSecondaryKeysFeatureToTerraform(struct!.feature),
+    key: cdktn.stringToTerraform(struct!.key),
+    max_keys: cdktn.numberToTerraform(struct!.maxKeys),
+  }
+}
+
+
+export function featureEngineeringFeatureFunctionSecondaryKeysToHclTerraform(struct?: FeatureEngineeringFeatureFunctionSecondaryKeys | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    feature: {
+      value: featureEngineeringFeatureFunctionSecondaryKeysFeatureToHclTerraform(struct!.feature),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "FeatureEngineeringFeatureFunctionSecondaryKeysFeature",
+    },
+    key: {
+      value: cdktn.stringToHclTerraform(struct!.key),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    max_keys: {
+      value: cdktn.numberToHclTerraform(struct!.maxKeys),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class FeatureEngineeringFeatureFunctionSecondaryKeysOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): FeatureEngineeringFeatureFunctionSecondaryKeys | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._feature?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.feature = this._feature?.internalValue;
+    }
+    if (this._key !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.key = this._key;
+    }
+    if (this._maxKeys !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.maxKeys = this._maxKeys;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: FeatureEngineeringFeatureFunctionSecondaryKeys | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._feature.internalValue = undefined;
+      this._key = undefined;
+      this._maxKeys = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._feature.internalValue = value.feature;
+      this._key = value.key;
+      this._maxKeys = value.maxKeys;
+    }
+  }
+
+  // feature - computed: false, optional: false, required: true
+  private _feature = new FeatureEngineeringFeatureFunctionSecondaryKeysFeatureOutputReference(this, "feature");
+  public get feature() {
+    return this._feature;
+  }
+  public putFeature(value: FeatureEngineeringFeatureFunctionSecondaryKeysFeature) {
+    this._feature.internalValue = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get featureInput() {
+    return this._feature.internalValue;
+  }
+
+  // key - computed: false, optional: false, required: true
+  private _key?: string; 
+  public get key() {
+    return this.getStringAttribute('key');
+  }
+  public set key(value: string) {
+    this._key = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get keyInput() {
+    return this._key;
+  }
+
+  // max_keys - computed: false, optional: false, required: true
+  private _maxKeys?: number; 
+  public get maxKeys() {
+    return this.getNumberAttribute('max_keys');
+  }
+  public set maxKeys(value: number) {
+    this._maxKeys = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get maxKeysInput() {
+    return this._maxKeys;
+  }
+}
 export interface FeatureEngineeringFeatureFunction {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#aggregation_function FeatureEngineeringFeature#aggregation_function}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#aggregation_function FeatureEngineeringFeature#aggregation_function}
   */
   readonly aggregationFunction?: FeatureEngineeringFeatureFunctionAggregationFunction;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#column_selection FeatureEngineeringFeature#column_selection}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#column_selection FeatureEngineeringFeature#column_selection}
   */
   readonly columnSelection?: FeatureEngineeringFeatureFunctionColumnSelection;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#custom_udf FeatureEngineeringFeature#custom_udf}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#custom_udf FeatureEngineeringFeature#custom_udf}
   */
   readonly customUdf?: FeatureEngineeringFeatureFunctionCustomUdf;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#extra_parameters FeatureEngineeringFeature#extra_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#extra_parameters FeatureEngineeringFeature#extra_parameters}
   */
   readonly extraParameters?: FeatureEngineeringFeatureFunctionExtraParameters[] | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#function_type FeatureEngineeringFeature#function_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#function_type FeatureEngineeringFeature#function_type}
   */
   readonly functionType?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#lookup FeatureEngineeringFeature#lookup}
+  */
+  readonly lookup?: FeatureEngineeringFeatureFunctionLookup;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#secondary_keys FeatureEngineeringFeature#secondary_keys}
+  */
+  readonly secondaryKeys?: FeatureEngineeringFeatureFunctionSecondaryKeys;
 }
 
 export function featureEngineeringFeatureFunctionToTerraform(struct?: FeatureEngineeringFeatureFunction | cdktn.IResolvable): any {
@@ -4173,6 +5161,8 @@ export function featureEngineeringFeatureFunctionToTerraform(struct?: FeatureEng
     custom_udf: featureEngineeringFeatureFunctionCustomUdfToTerraform(struct!.customUdf),
     extra_parameters: cdktn.listMapper(featureEngineeringFeatureFunctionExtraParametersToTerraform, false)(struct!.extraParameters),
     function_type: cdktn.stringToTerraform(struct!.functionType),
+    lookup: featureEngineeringFeatureFunctionLookupToTerraform(struct!.lookup),
+    secondary_keys: featureEngineeringFeatureFunctionSecondaryKeysToTerraform(struct!.secondaryKeys),
   }
 }
 
@@ -4212,6 +5202,18 @@ export function featureEngineeringFeatureFunctionToHclTerraform(struct?: Feature
       isBlock: false,
       type: "simple",
       storageClassType: "string",
+    },
+    lookup: {
+      value: featureEngineeringFeatureFunctionLookupToHclTerraform(struct!.lookup),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "FeatureEngineeringFeatureFunctionLookup",
+    },
+    secondary_keys: {
+      value: featureEngineeringFeatureFunctionSecondaryKeysToHclTerraform(struct!.secondaryKeys),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "FeatureEngineeringFeatureFunctionSecondaryKeys",
     },
   };
 
@@ -4257,6 +5259,14 @@ export class FeatureEngineeringFeatureFunctionOutputReference extends cdktn.Comp
       hasAnyValues = true;
       internalValueResult.functionType = this._functionType;
     }
+    if (this._lookup?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.lookup = this._lookup?.internalValue;
+    }
+    if (this._secondaryKeys?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.secondaryKeys = this._secondaryKeys?.internalValue;
+    }
     return hasAnyValues ? internalValueResult : undefined;
   }
 
@@ -4269,6 +5279,8 @@ export class FeatureEngineeringFeatureFunctionOutputReference extends cdktn.Comp
       this._customUdf.internalValue = undefined;
       this._extraParameters.internalValue = undefined;
       this._functionType = undefined;
+      this._lookup.internalValue = undefined;
+      this._secondaryKeys.internalValue = undefined;
     }
     else if (cdktn.Tokenization.isResolvable(value)) {
       this.isEmptyObject = false;
@@ -4282,6 +5294,8 @@ export class FeatureEngineeringFeatureFunctionOutputReference extends cdktn.Comp
       this._customUdf.internalValue = value.customUdf;
       this._extraParameters.internalValue = value.extraParameters;
       this._functionType = value.functionType;
+      this._lookup.internalValue = value.lookup;
+      this._secondaryKeys.internalValue = value.secondaryKeys;
     }
   }
 
@@ -4364,14 +5378,46 @@ export class FeatureEngineeringFeatureFunctionOutputReference extends cdktn.Comp
   public get functionTypeInput() {
     return this._functionType;
   }
+
+  // lookup - computed: false, optional: true, required: false
+  private _lookup = new FeatureEngineeringFeatureFunctionLookupOutputReference(this, "lookup");
+  public get lookup() {
+    return this._lookup;
+  }
+  public putLookup(value: FeatureEngineeringFeatureFunctionLookup) {
+    this._lookup.internalValue = value;
+  }
+  public resetLookup() {
+    this._lookup.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get lookupInput() {
+    return this._lookup.internalValue;
+  }
+
+  // secondary_keys - computed: false, optional: true, required: false
+  private _secondaryKeys = new FeatureEngineeringFeatureFunctionSecondaryKeysOutputReference(this, "secondary_keys");
+  public get secondaryKeys() {
+    return this._secondaryKeys;
+  }
+  public putSecondaryKeys(value: FeatureEngineeringFeatureFunctionSecondaryKeys) {
+    this._secondaryKeys.internalValue = value;
+  }
+  public resetSecondaryKeys() {
+    this._secondaryKeys.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get secondaryKeysInput() {
+    return this._secondaryKeys.internalValue;
+  }
 }
 export interface FeatureEngineeringFeatureLineageContextJobContext {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#job_id FeatureEngineeringFeature#job_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#job_id FeatureEngineeringFeature#job_id}
   */
   readonly jobId?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#job_run_id FeatureEngineeringFeature#job_run_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#job_run_id FeatureEngineeringFeature#job_run_id}
   */
   readonly jobRunId?: number;
 }
@@ -4494,11 +5540,11 @@ export class FeatureEngineeringFeatureLineageContextJobContextOutputReference ex
 }
 export interface FeatureEngineeringFeatureLineageContext {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#job_context FeatureEngineeringFeature#job_context}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#job_context FeatureEngineeringFeature#job_context}
   */
   readonly jobContext?: FeatureEngineeringFeatureLineageContextJobContext;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#notebook_id FeatureEngineeringFeature#notebook_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#notebook_id FeatureEngineeringFeature#notebook_id}
   */
   readonly notebookId?: number;
 }
@@ -4621,7 +5667,7 @@ export class FeatureEngineeringFeatureLineageContextOutputReference extends cdkt
 }
 export interface FeatureEngineeringFeatureProviderConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#workspace_id FeatureEngineeringFeature#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#workspace_id FeatureEngineeringFeature#workspace_id}
   */
   readonly workspaceId?: string;
 }
@@ -4713,29 +5759,157 @@ export class FeatureEngineeringFeatureProviderConfigOutputReference extends cdkt
     return this._workspaceId;
   }
 }
+export interface FeatureEngineeringFeatureSourceDeltaTableSourceDatePartition {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#column FeatureEngineeringFeature#column}
+  */
+  readonly column: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#spark_datetime_format FeatureEngineeringFeature#spark_datetime_format}
+  */
+  readonly sparkDatetimeFormat?: string;
+}
+
+export function featureEngineeringFeatureSourceDeltaTableSourceDatePartitionToTerraform(struct?: FeatureEngineeringFeatureSourceDeltaTableSourceDatePartition | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    column: cdktn.stringToTerraform(struct!.column),
+    spark_datetime_format: cdktn.stringToTerraform(struct!.sparkDatetimeFormat),
+  }
+}
+
+
+export function featureEngineeringFeatureSourceDeltaTableSourceDatePartitionToHclTerraform(struct?: FeatureEngineeringFeatureSourceDeltaTableSourceDatePartition | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    column: {
+      value: cdktn.stringToHclTerraform(struct!.column),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    spark_datetime_format: {
+      value: cdktn.stringToHclTerraform(struct!.sparkDatetimeFormat),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class FeatureEngineeringFeatureSourceDeltaTableSourceDatePartitionOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): FeatureEngineeringFeatureSourceDeltaTableSourceDatePartition | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._column !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.column = this._column;
+    }
+    if (this._sparkDatetimeFormat !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.sparkDatetimeFormat = this._sparkDatetimeFormat;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: FeatureEngineeringFeatureSourceDeltaTableSourceDatePartition | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._column = undefined;
+      this._sparkDatetimeFormat = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._column = value.column;
+      this._sparkDatetimeFormat = value.sparkDatetimeFormat;
+    }
+  }
+
+  // column - computed: false, optional: false, required: true
+  private _column?: string; 
+  public get column() {
+    return this.getStringAttribute('column');
+  }
+  public set column(value: string) {
+    this._column = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get columnInput() {
+    return this._column;
+  }
+
+  // spark_datetime_format - computed: false, optional: true, required: false
+  private _sparkDatetimeFormat?: string; 
+  public get sparkDatetimeFormat() {
+    return this.getStringAttribute('spark_datetime_format');
+  }
+  public set sparkDatetimeFormat(value: string) {
+    this._sparkDatetimeFormat = value;
+  }
+  public resetSparkDatetimeFormat() {
+    this._sparkDatetimeFormat = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get sparkDatetimeFormatInput() {
+    return this._sparkDatetimeFormat;
+  }
+}
 export interface FeatureEngineeringFeatureSourceDeltaTableSource {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#dataframe_schema FeatureEngineeringFeature#dataframe_schema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#dataframe_schema FeatureEngineeringFeature#dataframe_schema}
   */
   readonly dataframeSchema?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#entity_columns FeatureEngineeringFeature#entity_columns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#date_partition FeatureEngineeringFeature#date_partition}
+  */
+  readonly datePartition?: FeatureEngineeringFeatureSourceDeltaTableSourceDatePartition;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#entity_columns FeatureEngineeringFeature#entity_columns}
   */
   readonly entityColumns?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#filter_condition FeatureEngineeringFeature#filter_condition}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#filter_condition FeatureEngineeringFeature#filter_condition}
   */
   readonly filterCondition?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#full_name FeatureEngineeringFeature#full_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#full_name FeatureEngineeringFeature#full_name}
   */
   readonly fullName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#timeseries_column FeatureEngineeringFeature#timeseries_column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#timeseries_column FeatureEngineeringFeature#timeseries_column}
   */
   readonly timeseriesColumn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#transformation_sql FeatureEngineeringFeature#transformation_sql}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#transformation_sql FeatureEngineeringFeature#transformation_sql}
   */
   readonly transformationSql?: string;
 }
@@ -4747,6 +5921,7 @@ export function featureEngineeringFeatureSourceDeltaTableSourceToTerraform(struc
   }
   return {
     dataframe_schema: cdktn.stringToTerraform(struct!.dataframeSchema),
+    date_partition: featureEngineeringFeatureSourceDeltaTableSourceDatePartitionToTerraform(struct!.datePartition),
     entity_columns: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.entityColumns),
     filter_condition: cdktn.stringToTerraform(struct!.filterCondition),
     full_name: cdktn.stringToTerraform(struct!.fullName),
@@ -4767,6 +5942,12 @@ export function featureEngineeringFeatureSourceDeltaTableSourceToHclTerraform(st
       isBlock: false,
       type: "simple",
       storageClassType: "string",
+    },
+    date_partition: {
+      value: featureEngineeringFeatureSourceDeltaTableSourceDatePartitionToHclTerraform(struct!.datePartition),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "FeatureEngineeringFeatureSourceDeltaTableSourceDatePartition",
     },
     entity_columns: {
       value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.entityColumns),
@@ -4826,6 +6007,10 @@ export class FeatureEngineeringFeatureSourceDeltaTableSourceOutputReference exte
       hasAnyValues = true;
       internalValueResult.dataframeSchema = this._dataframeSchema;
     }
+    if (this._datePartition?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.datePartition = this._datePartition?.internalValue;
+    }
     if (this._entityColumns !== undefined) {
       hasAnyValues = true;
       internalValueResult.entityColumns = this._entityColumns;
@@ -4854,6 +6039,7 @@ export class FeatureEngineeringFeatureSourceDeltaTableSourceOutputReference exte
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
       this._dataframeSchema = undefined;
+      this._datePartition.internalValue = undefined;
       this._entityColumns = undefined;
       this._filterCondition = undefined;
       this._fullName = undefined;
@@ -4868,6 +6054,7 @@ export class FeatureEngineeringFeatureSourceDeltaTableSourceOutputReference exte
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
       this._dataframeSchema = value.dataframeSchema;
+      this._datePartition.internalValue = value.datePartition;
       this._entityColumns = value.entityColumns;
       this._filterCondition = value.filterCondition;
       this._fullName = value.fullName;
@@ -4890,6 +6077,22 @@ export class FeatureEngineeringFeatureSourceDeltaTableSourceOutputReference exte
   // Temporarily expose input value. Use with caution.
   public get dataframeSchemaInput() {
     return this._dataframeSchema;
+  }
+
+  // date_partition - computed: false, optional: true, required: false
+  private _datePartition = new FeatureEngineeringFeatureSourceDeltaTableSourceDatePartitionOutputReference(this, "date_partition");
+  public get datePartition() {
+    return this._datePartition;
+  }
+  public putDatePartition(value: FeatureEngineeringFeatureSourceDeltaTableSourceDatePartition) {
+    this._datePartition.internalValue = value;
+  }
+  public resetDatePartition() {
+    this._datePartition.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get datePartitionInput() {
+    return this._datePartition.internalValue;
   }
 
   // entity_columns - computed: false, optional: true, required: false
@@ -4971,7 +6174,7 @@ export class FeatureEngineeringFeatureSourceDeltaTableSourceOutputReference exte
 }
 export interface FeatureEngineeringFeatureSourceFeatureViewSourceFeatureReferences {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#feature FeatureEngineeringFeature#feature}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#feature FeatureEngineeringFeature#feature}
   */
   readonly feature: string;
 }
@@ -5084,7 +6287,7 @@ export class FeatureEngineeringFeatureSourceFeatureViewSourceFeatureReferencesLi
 }
 export interface FeatureEngineeringFeatureSourceFeatureViewSource {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#feature_references FeatureEngineeringFeature#feature_references}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#feature_references FeatureEngineeringFeature#feature_references}
   */
   readonly featureReferences?: FeatureEngineeringFeatureSourceFeatureViewSourceFeatureReferences[] | cdktn.IResolvable;
 }
@@ -5176,21 +6379,149 @@ export class FeatureEngineeringFeatureSourceFeatureViewSourceOutputReference ext
     return this._featureReferences.internalValue;
   }
 }
+export interface FeatureEngineeringFeatureSourceIcebergTableSourceDatePartition {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#column FeatureEngineeringFeature#column}
+  */
+  readonly column: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#spark_datetime_format FeatureEngineeringFeature#spark_datetime_format}
+  */
+  readonly sparkDatetimeFormat?: string;
+}
+
+export function featureEngineeringFeatureSourceIcebergTableSourceDatePartitionToTerraform(struct?: FeatureEngineeringFeatureSourceIcebergTableSourceDatePartition | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    column: cdktn.stringToTerraform(struct!.column),
+    spark_datetime_format: cdktn.stringToTerraform(struct!.sparkDatetimeFormat),
+  }
+}
+
+
+export function featureEngineeringFeatureSourceIcebergTableSourceDatePartitionToHclTerraform(struct?: FeatureEngineeringFeatureSourceIcebergTableSourceDatePartition | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    column: {
+      value: cdktn.stringToHclTerraform(struct!.column),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    spark_datetime_format: {
+      value: cdktn.stringToHclTerraform(struct!.sparkDatetimeFormat),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class FeatureEngineeringFeatureSourceIcebergTableSourceDatePartitionOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): FeatureEngineeringFeatureSourceIcebergTableSourceDatePartition | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._column !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.column = this._column;
+    }
+    if (this._sparkDatetimeFormat !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.sparkDatetimeFormat = this._sparkDatetimeFormat;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: FeatureEngineeringFeatureSourceIcebergTableSourceDatePartition | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._column = undefined;
+      this._sparkDatetimeFormat = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._column = value.column;
+      this._sparkDatetimeFormat = value.sparkDatetimeFormat;
+    }
+  }
+
+  // column - computed: false, optional: false, required: true
+  private _column?: string; 
+  public get column() {
+    return this.getStringAttribute('column');
+  }
+  public set column(value: string) {
+    this._column = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get columnInput() {
+    return this._column;
+  }
+
+  // spark_datetime_format - computed: false, optional: true, required: false
+  private _sparkDatetimeFormat?: string; 
+  public get sparkDatetimeFormat() {
+    return this.getStringAttribute('spark_datetime_format');
+  }
+  public set sparkDatetimeFormat(value: string) {
+    this._sparkDatetimeFormat = value;
+  }
+  public resetSparkDatetimeFormat() {
+    this._sparkDatetimeFormat = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get sparkDatetimeFormatInput() {
+    return this._sparkDatetimeFormat;
+  }
+}
 export interface FeatureEngineeringFeatureSourceIcebergTableSource {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#dataframe_schema FeatureEngineeringFeature#dataframe_schema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#dataframe_schema FeatureEngineeringFeature#dataframe_schema}
   */
   readonly dataframeSchema?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#filter_condition FeatureEngineeringFeature#filter_condition}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#date_partition FeatureEngineeringFeature#date_partition}
+  */
+  readonly datePartition?: FeatureEngineeringFeatureSourceIcebergTableSourceDatePartition;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#filter_condition FeatureEngineeringFeature#filter_condition}
   */
   readonly filterCondition?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#full_name FeatureEngineeringFeature#full_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#full_name FeatureEngineeringFeature#full_name}
   */
   readonly fullName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#transformation_sql FeatureEngineeringFeature#transformation_sql}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#transformation_sql FeatureEngineeringFeature#transformation_sql}
   */
   readonly transformationSql?: string;
 }
@@ -5202,6 +6533,7 @@ export function featureEngineeringFeatureSourceIcebergTableSourceToTerraform(str
   }
   return {
     dataframe_schema: cdktn.stringToTerraform(struct!.dataframeSchema),
+    date_partition: featureEngineeringFeatureSourceIcebergTableSourceDatePartitionToTerraform(struct!.datePartition),
     filter_condition: cdktn.stringToTerraform(struct!.filterCondition),
     full_name: cdktn.stringToTerraform(struct!.fullName),
     transformation_sql: cdktn.stringToTerraform(struct!.transformationSql),
@@ -5220,6 +6552,12 @@ export function featureEngineeringFeatureSourceIcebergTableSourceToHclTerraform(
       isBlock: false,
       type: "simple",
       storageClassType: "string",
+    },
+    date_partition: {
+      value: featureEngineeringFeatureSourceIcebergTableSourceDatePartitionToHclTerraform(struct!.datePartition),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "FeatureEngineeringFeatureSourceIcebergTableSourceDatePartition",
     },
     filter_condition: {
       value: cdktn.stringToHclTerraform(struct!.filterCondition),
@@ -5267,6 +6605,10 @@ export class FeatureEngineeringFeatureSourceIcebergTableSourceOutputReference ex
       hasAnyValues = true;
       internalValueResult.dataframeSchema = this._dataframeSchema;
     }
+    if (this._datePartition?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.datePartition = this._datePartition?.internalValue;
+    }
     if (this._filterCondition !== undefined) {
       hasAnyValues = true;
       internalValueResult.filterCondition = this._filterCondition;
@@ -5287,6 +6629,7 @@ export class FeatureEngineeringFeatureSourceIcebergTableSourceOutputReference ex
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
       this._dataframeSchema = undefined;
+      this._datePartition.internalValue = undefined;
       this._filterCondition = undefined;
       this._fullName = undefined;
       this._transformationSql = undefined;
@@ -5299,6 +6642,7 @@ export class FeatureEngineeringFeatureSourceIcebergTableSourceOutputReference ex
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
       this._dataframeSchema = value.dataframeSchema;
+      this._datePartition.internalValue = value.datePartition;
       this._filterCondition = value.filterCondition;
       this._fullName = value.fullName;
       this._transformationSql = value.transformationSql;
@@ -5319,6 +6663,22 @@ export class FeatureEngineeringFeatureSourceIcebergTableSourceOutputReference ex
   // Temporarily expose input value. Use with caution.
   public get dataframeSchemaInput() {
     return this._dataframeSchema;
+  }
+
+  // date_partition - computed: false, optional: true, required: false
+  private _datePartition = new FeatureEngineeringFeatureSourceIcebergTableSourceDatePartitionOutputReference(this, "date_partition");
+  public get datePartition() {
+    return this._datePartition;
+  }
+  public putDatePartition(value: FeatureEngineeringFeatureSourceIcebergTableSourceDatePartition) {
+    this._datePartition.internalValue = value;
+  }
+  public resetDatePartition() {
+    this._datePartition.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get datePartitionInput() {
+    return this._datePartition.internalValue;
   }
 
   // filter_condition - computed: false, optional: true, required: false
@@ -5368,7 +6728,7 @@ export class FeatureEngineeringFeatureSourceIcebergTableSourceOutputReference ex
 }
 export interface FeatureEngineeringFeatureSourceKafkaSourceEntityColumnIdentifiers {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#variant_expr_path FeatureEngineeringFeature#variant_expr_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#variant_expr_path FeatureEngineeringFeature#variant_expr_path}
   */
   readonly variantExprPath: string;
 }
@@ -5481,7 +6841,7 @@ export class FeatureEngineeringFeatureSourceKafkaSourceEntityColumnIdentifiersLi
 }
 export interface FeatureEngineeringFeatureSourceKafkaSourceTimeseriesColumnIdentifier {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#variant_expr_path FeatureEngineeringFeature#variant_expr_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#variant_expr_path FeatureEngineeringFeature#variant_expr_path}
   */
   readonly variantExprPath: string;
 }
@@ -5572,19 +6932,19 @@ export class FeatureEngineeringFeatureSourceKafkaSourceTimeseriesColumnIdentifie
 }
 export interface FeatureEngineeringFeatureSourceKafkaSource {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#entity_column_identifiers FeatureEngineeringFeature#entity_column_identifiers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#entity_column_identifiers FeatureEngineeringFeature#entity_column_identifiers}
   */
   readonly entityColumnIdentifiers?: FeatureEngineeringFeatureSourceKafkaSourceEntityColumnIdentifiers[] | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#filter_condition FeatureEngineeringFeature#filter_condition}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#filter_condition FeatureEngineeringFeature#filter_condition}
   */
   readonly filterCondition?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#name FeatureEngineeringFeature#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#name FeatureEngineeringFeature#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#timeseries_column_identifier FeatureEngineeringFeature#timeseries_column_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#timeseries_column_identifier FeatureEngineeringFeature#timeseries_column_identifier}
   */
   readonly timeseriesColumnIdentifier?: FeatureEngineeringFeatureSourceKafkaSourceTimeseriesColumnIdentifier;
 }
@@ -5762,7 +7122,7 @@ export class FeatureEngineeringFeatureSourceKafkaSourceOutputReference extends c
 }
 export interface FeatureEngineeringFeatureSourceLateness {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#settling_delay FeatureEngineeringFeature#settling_delay}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#settling_delay FeatureEngineeringFeature#settling_delay}
   */
   readonly settlingDelay?: string;
 }
@@ -5856,11 +7216,11 @@ export class FeatureEngineeringFeatureSourceLatenessOutputReference extends cdkt
 }
 export interface FeatureEngineeringFeatureSourceRequestSourceFlatSchemaFields {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#data_type FeatureEngineeringFeature#data_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#data_type FeatureEngineeringFeature#data_type}
   */
   readonly dataType: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#name FeatureEngineeringFeature#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#name FeatureEngineeringFeature#name}
   */
   readonly name: string;
 }
@@ -5999,7 +7359,7 @@ export class FeatureEngineeringFeatureSourceRequestSourceFlatSchemaFieldsList ex
 }
 export interface FeatureEngineeringFeatureSourceRequestSourceFlatSchema {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#fields FeatureEngineeringFeature#fields}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#fields FeatureEngineeringFeature#fields}
   */
   readonly fields: FeatureEngineeringFeatureSourceRequestSourceFlatSchemaFields[] | cdktn.IResolvable;
 }
@@ -6090,11 +7450,11 @@ export class FeatureEngineeringFeatureSourceRequestSourceFlatSchemaOutputReferen
 }
 export interface FeatureEngineeringFeatureSourceRequestSource {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#dataframe_schema FeatureEngineeringFeature#dataframe_schema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#dataframe_schema FeatureEngineeringFeature#dataframe_schema}
   */
   readonly dataframeSchema?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#flat_schema FeatureEngineeringFeature#flat_schema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#flat_schema FeatureEngineeringFeature#flat_schema}
   */
   readonly flatSchema?: FeatureEngineeringFeatureSourceRequestSourceFlatSchema;
 }
@@ -6215,29 +7575,157 @@ export class FeatureEngineeringFeatureSourceRequestSourceOutputReference extends
     return this._flatSchema.internalValue;
   }
 }
+export interface FeatureEngineeringFeatureSourceSdpSourceDatePartition {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#column FeatureEngineeringFeature#column}
+  */
+  readonly column: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#spark_datetime_format FeatureEngineeringFeature#spark_datetime_format}
+  */
+  readonly sparkDatetimeFormat?: string;
+}
+
+export function featureEngineeringFeatureSourceSdpSourceDatePartitionToTerraform(struct?: FeatureEngineeringFeatureSourceSdpSourceDatePartition | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    column: cdktn.stringToTerraform(struct!.column),
+    spark_datetime_format: cdktn.stringToTerraform(struct!.sparkDatetimeFormat),
+  }
+}
+
+
+export function featureEngineeringFeatureSourceSdpSourceDatePartitionToHclTerraform(struct?: FeatureEngineeringFeatureSourceSdpSourceDatePartition | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    column: {
+      value: cdktn.stringToHclTerraform(struct!.column),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    spark_datetime_format: {
+      value: cdktn.stringToHclTerraform(struct!.sparkDatetimeFormat),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class FeatureEngineeringFeatureSourceSdpSourceDatePartitionOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): FeatureEngineeringFeatureSourceSdpSourceDatePartition | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._column !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.column = this._column;
+    }
+    if (this._sparkDatetimeFormat !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.sparkDatetimeFormat = this._sparkDatetimeFormat;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: FeatureEngineeringFeatureSourceSdpSourceDatePartition | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._column = undefined;
+      this._sparkDatetimeFormat = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._column = value.column;
+      this._sparkDatetimeFormat = value.sparkDatetimeFormat;
+    }
+  }
+
+  // column - computed: false, optional: false, required: true
+  private _column?: string; 
+  public get column() {
+    return this.getStringAttribute('column');
+  }
+  public set column(value: string) {
+    this._column = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get columnInput() {
+    return this._column;
+  }
+
+  // spark_datetime_format - computed: false, optional: true, required: false
+  private _sparkDatetimeFormat?: string; 
+  public get sparkDatetimeFormat() {
+    return this.getStringAttribute('spark_datetime_format');
+  }
+  public set sparkDatetimeFormat(value: string) {
+    this._sparkDatetimeFormat = value;
+  }
+  public resetSparkDatetimeFormat() {
+    this._sparkDatetimeFormat = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get sparkDatetimeFormatInput() {
+    return this._sparkDatetimeFormat;
+  }
+}
 export interface FeatureEngineeringFeatureSourceSdpSource {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#dataframe_schema FeatureEngineeringFeature#dataframe_schema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#dataframe_schema FeatureEngineeringFeature#dataframe_schema}
   */
   readonly dataframeSchema?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#filter_condition FeatureEngineeringFeature#filter_condition}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#date_partition FeatureEngineeringFeature#date_partition}
+  */
+  readonly datePartition?: FeatureEngineeringFeatureSourceSdpSourceDatePartition;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#filter_condition FeatureEngineeringFeature#filter_condition}
   */
   readonly filterCondition?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#input_tables FeatureEngineeringFeature#input_tables}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#input_tables FeatureEngineeringFeature#input_tables}
   */
   readonly inputTables?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#output_table FeatureEngineeringFeature#output_table}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#output_table FeatureEngineeringFeature#output_table}
   */
   readonly outputTable?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#pipeline_id FeatureEngineeringFeature#pipeline_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#pipeline_id FeatureEngineeringFeature#pipeline_id}
   */
   readonly pipelineId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#transformation_sql FeatureEngineeringFeature#transformation_sql}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#transformation_sql FeatureEngineeringFeature#transformation_sql}
   */
   readonly transformationSql?: string;
 }
@@ -6249,6 +7737,7 @@ export function featureEngineeringFeatureSourceSdpSourceToTerraform(struct?: Fea
   }
   return {
     dataframe_schema: cdktn.stringToTerraform(struct!.dataframeSchema),
+    date_partition: featureEngineeringFeatureSourceSdpSourceDatePartitionToTerraform(struct!.datePartition),
     filter_condition: cdktn.stringToTerraform(struct!.filterCondition),
     input_tables: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.inputTables),
     output_table: cdktn.stringToTerraform(struct!.outputTable),
@@ -6269,6 +7758,12 @@ export function featureEngineeringFeatureSourceSdpSourceToHclTerraform(struct?: 
       isBlock: false,
       type: "simple",
       storageClassType: "string",
+    },
+    date_partition: {
+      value: featureEngineeringFeatureSourceSdpSourceDatePartitionToHclTerraform(struct!.datePartition),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "FeatureEngineeringFeatureSourceSdpSourceDatePartition",
     },
     filter_condition: {
       value: cdktn.stringToHclTerraform(struct!.filterCondition),
@@ -6328,6 +7823,10 @@ export class FeatureEngineeringFeatureSourceSdpSourceOutputReference extends cdk
       hasAnyValues = true;
       internalValueResult.dataframeSchema = this._dataframeSchema;
     }
+    if (this._datePartition?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.datePartition = this._datePartition?.internalValue;
+    }
     if (this._filterCondition !== undefined) {
       hasAnyValues = true;
       internalValueResult.filterCondition = this._filterCondition;
@@ -6356,6 +7855,7 @@ export class FeatureEngineeringFeatureSourceSdpSourceOutputReference extends cdk
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
       this._dataframeSchema = undefined;
+      this._datePartition.internalValue = undefined;
       this._filterCondition = undefined;
       this._inputTables = undefined;
       this._outputTable = undefined;
@@ -6370,6 +7870,7 @@ export class FeatureEngineeringFeatureSourceSdpSourceOutputReference extends cdk
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
       this._dataframeSchema = value.dataframeSchema;
+      this._datePartition.internalValue = value.datePartition;
       this._filterCondition = value.filterCondition;
       this._inputTables = value.inputTables;
       this._outputTable = value.outputTable;
@@ -6392,6 +7893,22 @@ export class FeatureEngineeringFeatureSourceSdpSourceOutputReference extends cdk
   // Temporarily expose input value. Use with caution.
   public get dataframeSchemaInput() {
     return this._dataframeSchema;
+  }
+
+  // date_partition - computed: false, optional: true, required: false
+  private _datePartition = new FeatureEngineeringFeatureSourceSdpSourceDatePartitionOutputReference(this, "date_partition");
+  public get datePartition() {
+    return this._datePartition;
+  }
+  public putDatePartition(value: FeatureEngineeringFeatureSourceSdpSourceDatePartition) {
+    this._datePartition.internalValue = value;
+  }
+  public resetDatePartition() {
+    this._datePartition.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get datePartitionInput() {
+    return this._datePartition.internalValue;
   }
 
   // filter_condition - computed: false, optional: true, required: false
@@ -6479,21 +7996,149 @@ export class FeatureEngineeringFeatureSourceSdpSourceOutputReference extends cdk
     return this._transformationSql;
   }
 }
+export interface FeatureEngineeringFeatureSourceStreamSourceDatePartition {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#column FeatureEngineeringFeature#column}
+  */
+  readonly column: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#spark_datetime_format FeatureEngineeringFeature#spark_datetime_format}
+  */
+  readonly sparkDatetimeFormat?: string;
+}
+
+export function featureEngineeringFeatureSourceStreamSourceDatePartitionToTerraform(struct?: FeatureEngineeringFeatureSourceStreamSourceDatePartition | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    column: cdktn.stringToTerraform(struct!.column),
+    spark_datetime_format: cdktn.stringToTerraform(struct!.sparkDatetimeFormat),
+  }
+}
+
+
+export function featureEngineeringFeatureSourceStreamSourceDatePartitionToHclTerraform(struct?: FeatureEngineeringFeatureSourceStreamSourceDatePartition | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    column: {
+      value: cdktn.stringToHclTerraform(struct!.column),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    spark_datetime_format: {
+      value: cdktn.stringToHclTerraform(struct!.sparkDatetimeFormat),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class FeatureEngineeringFeatureSourceStreamSourceDatePartitionOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): FeatureEngineeringFeatureSourceStreamSourceDatePartition | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._column !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.column = this._column;
+    }
+    if (this._sparkDatetimeFormat !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.sparkDatetimeFormat = this._sparkDatetimeFormat;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: FeatureEngineeringFeatureSourceStreamSourceDatePartition | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._column = undefined;
+      this._sparkDatetimeFormat = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._column = value.column;
+      this._sparkDatetimeFormat = value.sparkDatetimeFormat;
+    }
+  }
+
+  // column - computed: false, optional: false, required: true
+  private _column?: string; 
+  public get column() {
+    return this.getStringAttribute('column');
+  }
+  public set column(value: string) {
+    this._column = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get columnInput() {
+    return this._column;
+  }
+
+  // spark_datetime_format - computed: false, optional: true, required: false
+  private _sparkDatetimeFormat?: string; 
+  public get sparkDatetimeFormat() {
+    return this.getStringAttribute('spark_datetime_format');
+  }
+  public set sparkDatetimeFormat(value: string) {
+    this._sparkDatetimeFormat = value;
+  }
+  public resetSparkDatetimeFormat() {
+    this._sparkDatetimeFormat = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get sparkDatetimeFormatInput() {
+    return this._sparkDatetimeFormat;
+  }
+}
 export interface FeatureEngineeringFeatureSourceStreamSource {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#dataframe_schema FeatureEngineeringFeature#dataframe_schema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#dataframe_schema FeatureEngineeringFeature#dataframe_schema}
   */
   readonly dataframeSchema?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#filter_condition FeatureEngineeringFeature#filter_condition}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#date_partition FeatureEngineeringFeature#date_partition}
+  */
+  readonly datePartition?: FeatureEngineeringFeatureSourceStreamSourceDatePartition;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#filter_condition FeatureEngineeringFeature#filter_condition}
   */
   readonly filterCondition?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#full_name FeatureEngineeringFeature#full_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#full_name FeatureEngineeringFeature#full_name}
   */
   readonly fullName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#transformation_sql FeatureEngineeringFeature#transformation_sql}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#transformation_sql FeatureEngineeringFeature#transformation_sql}
   */
   readonly transformationSql?: string;
 }
@@ -6505,6 +8150,7 @@ export function featureEngineeringFeatureSourceStreamSourceToTerraform(struct?: 
   }
   return {
     dataframe_schema: cdktn.stringToTerraform(struct!.dataframeSchema),
+    date_partition: featureEngineeringFeatureSourceStreamSourceDatePartitionToTerraform(struct!.datePartition),
     filter_condition: cdktn.stringToTerraform(struct!.filterCondition),
     full_name: cdktn.stringToTerraform(struct!.fullName),
     transformation_sql: cdktn.stringToTerraform(struct!.transformationSql),
@@ -6523,6 +8169,12 @@ export function featureEngineeringFeatureSourceStreamSourceToHclTerraform(struct
       isBlock: false,
       type: "simple",
       storageClassType: "string",
+    },
+    date_partition: {
+      value: featureEngineeringFeatureSourceStreamSourceDatePartitionToHclTerraform(struct!.datePartition),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "FeatureEngineeringFeatureSourceStreamSourceDatePartition",
     },
     filter_condition: {
       value: cdktn.stringToHclTerraform(struct!.filterCondition),
@@ -6570,6 +8222,10 @@ export class FeatureEngineeringFeatureSourceStreamSourceOutputReference extends 
       hasAnyValues = true;
       internalValueResult.dataframeSchema = this._dataframeSchema;
     }
+    if (this._datePartition?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.datePartition = this._datePartition?.internalValue;
+    }
     if (this._filterCondition !== undefined) {
       hasAnyValues = true;
       internalValueResult.filterCondition = this._filterCondition;
@@ -6590,6 +8246,7 @@ export class FeatureEngineeringFeatureSourceStreamSourceOutputReference extends 
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
       this._dataframeSchema = undefined;
+      this._datePartition.internalValue = undefined;
       this._filterCondition = undefined;
       this._fullName = undefined;
       this._transformationSql = undefined;
@@ -6602,6 +8259,7 @@ export class FeatureEngineeringFeatureSourceStreamSourceOutputReference extends 
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
       this._dataframeSchema = value.dataframeSchema;
+      this._datePartition.internalValue = value.datePartition;
       this._filterCondition = value.filterCondition;
       this._fullName = value.fullName;
       this._transformationSql = value.transformationSql;
@@ -6622,6 +8280,22 @@ export class FeatureEngineeringFeatureSourceStreamSourceOutputReference extends 
   // Temporarily expose input value. Use with caution.
   public get dataframeSchemaInput() {
     return this._dataframeSchema;
+  }
+
+  // date_partition - computed: false, optional: true, required: false
+  private _datePartition = new FeatureEngineeringFeatureSourceStreamSourceDatePartitionOutputReference(this, "date_partition");
+  public get datePartition() {
+    return this._datePartition;
+  }
+  public putDatePartition(value: FeatureEngineeringFeatureSourceStreamSourceDatePartition) {
+    this._datePartition.internalValue = value;
+  }
+  public resetDatePartition() {
+    this._datePartition.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get datePartitionInput() {
+    return this._datePartition.internalValue;
   }
 
   // filter_condition - computed: false, optional: true, required: false
@@ -6671,35 +8345,35 @@ export class FeatureEngineeringFeatureSourceStreamSourceOutputReference extends 
 }
 export interface FeatureEngineeringFeatureSource {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#delta_table_source FeatureEngineeringFeature#delta_table_source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#delta_table_source FeatureEngineeringFeature#delta_table_source}
   */
   readonly deltaTableSource?: FeatureEngineeringFeatureSourceDeltaTableSource;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#feature_view_source FeatureEngineeringFeature#feature_view_source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#feature_view_source FeatureEngineeringFeature#feature_view_source}
   */
   readonly featureViewSource?: FeatureEngineeringFeatureSourceFeatureViewSource;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#iceberg_table_source FeatureEngineeringFeature#iceberg_table_source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#iceberg_table_source FeatureEngineeringFeature#iceberg_table_source}
   */
   readonly icebergTableSource?: FeatureEngineeringFeatureSourceIcebergTableSource;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#kafka_source FeatureEngineeringFeature#kafka_source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#kafka_source FeatureEngineeringFeature#kafka_source}
   */
   readonly kafkaSource?: FeatureEngineeringFeatureSourceKafkaSource;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#lateness FeatureEngineeringFeature#lateness}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#lateness FeatureEngineeringFeature#lateness}
   */
   readonly lateness?: FeatureEngineeringFeatureSourceLateness;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#request_source FeatureEngineeringFeature#request_source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#request_source FeatureEngineeringFeature#request_source}
   */
   readonly requestSource?: FeatureEngineeringFeatureSourceRequestSource;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#sdp_source FeatureEngineeringFeature#sdp_source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#sdp_source FeatureEngineeringFeature#sdp_source}
   */
   readonly sdpSource?: FeatureEngineeringFeatureSourceSdpSource;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#stream_source FeatureEngineeringFeature#stream_source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#stream_source FeatureEngineeringFeature#stream_source}
   */
   readonly streamSource?: FeatureEngineeringFeatureSourceStreamSource;
 }
@@ -6996,11 +8670,11 @@ export class FeatureEngineeringFeatureSourceOutputReference extends cdktn.Comple
 }
 export interface FeatureEngineeringFeatureTimeWindowContinuous {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#offset FeatureEngineeringFeature#offset}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#offset FeatureEngineeringFeature#offset}
   */
   readonly offset?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#window_duration FeatureEngineeringFeature#window_duration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#window_duration FeatureEngineeringFeature#window_duration}
   */
   readonly windowDuration: string;
 }
@@ -7120,11 +8794,11 @@ export class FeatureEngineeringFeatureTimeWindowContinuousOutputReference extend
 }
 export interface FeatureEngineeringFeatureTimeWindowRolling {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#delay FeatureEngineeringFeature#delay}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#delay FeatureEngineeringFeature#delay}
   */
   readonly delay?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#window_duration FeatureEngineeringFeature#window_duration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#window_duration FeatureEngineeringFeature#window_duration}
   */
   readonly windowDuration?: string;
 }
@@ -7247,11 +8921,11 @@ export class FeatureEngineeringFeatureTimeWindowRollingOutputReference extends c
 }
 export interface FeatureEngineeringFeatureTimeWindowSawtooth {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#delay FeatureEngineeringFeature#delay}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#delay FeatureEngineeringFeature#delay}
   */
   readonly delay?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#window_duration FeatureEngineeringFeature#window_duration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#window_duration FeatureEngineeringFeature#window_duration}
   */
   readonly windowDuration?: string;
 }
@@ -7374,19 +9048,19 @@ export class FeatureEngineeringFeatureTimeWindowSawtoothOutputReference extends 
 }
 export interface FeatureEngineeringFeatureTimeWindowSliding {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#delay FeatureEngineeringFeature#delay}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#delay FeatureEngineeringFeature#delay}
   */
   readonly delay?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#offset FeatureEngineeringFeature#offset}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#offset FeatureEngineeringFeature#offset}
   */
   readonly offset?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#slide_duration FeatureEngineeringFeature#slide_duration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#slide_duration FeatureEngineeringFeature#slide_duration}
   */
   readonly slideDuration: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#window_duration FeatureEngineeringFeature#window_duration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#window_duration FeatureEngineeringFeature#window_duration}
   */
   readonly windowDuration?: string;
 }
@@ -7564,15 +9238,15 @@ export class FeatureEngineeringFeatureTimeWindowSlidingOutputReference extends c
 }
 export interface FeatureEngineeringFeatureTimeWindowTumbling {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#delay FeatureEngineeringFeature#delay}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#delay FeatureEngineeringFeature#delay}
   */
   readonly delay?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#offset FeatureEngineeringFeature#offset}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#offset FeatureEngineeringFeature#offset}
   */
   readonly offset?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#window_duration FeatureEngineeringFeature#window_duration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#window_duration FeatureEngineeringFeature#window_duration}
   */
   readonly windowDuration: string;
 }
@@ -7721,27 +9395,27 @@ export class FeatureEngineeringFeatureTimeWindowTumblingOutputReference extends 
 }
 export interface FeatureEngineeringFeatureTimeWindow {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#continuous FeatureEngineeringFeature#continuous}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#continuous FeatureEngineeringFeature#continuous}
   */
   readonly continuous?: FeatureEngineeringFeatureTimeWindowContinuous;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#rolling FeatureEngineeringFeature#rolling}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#rolling FeatureEngineeringFeature#rolling}
   */
   readonly rolling?: FeatureEngineeringFeatureTimeWindowRolling;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#sawtooth FeatureEngineeringFeature#sawtooth}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#sawtooth FeatureEngineeringFeature#sawtooth}
   */
   readonly sawtooth?: FeatureEngineeringFeatureTimeWindowSawtooth;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#sliding FeatureEngineeringFeature#sliding}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#sliding FeatureEngineeringFeature#sliding}
   */
   readonly sliding?: FeatureEngineeringFeatureTimeWindowSliding;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#start_time FeatureEngineeringFeature#start_time}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#start_time FeatureEngineeringFeature#start_time}
   */
   readonly startTime?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#tumbling FeatureEngineeringFeature#tumbling}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#tumbling FeatureEngineeringFeature#tumbling}
   */
   readonly tumbling?: FeatureEngineeringFeatureTimeWindowTumbling;
 }
@@ -7980,7 +9654,7 @@ export class FeatureEngineeringFeatureTimeWindowOutputReference extends cdktn.Co
 }
 export interface FeatureEngineeringFeatureTimeseriesColumn {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#name FeatureEngineeringFeature#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#name FeatureEngineeringFeature#name}
   */
   readonly name: string;
 }
@@ -8071,7 +9745,7 @@ export class FeatureEngineeringFeatureTimeseriesColumnOutputReference extends cd
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature databricks_feature_engineering_feature}
+* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature databricks_feature_engineering_feature}
 */
 export class FeatureEngineeringFeature extends cdktn.TerraformResource {
 
@@ -8087,7 +9761,7 @@ export class FeatureEngineeringFeature extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a FeatureEngineeringFeature resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the FeatureEngineeringFeature to import
-  * @param importFromId The id of the existing FeatureEngineeringFeature that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing FeatureEngineeringFeature that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the FeatureEngineeringFeature to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -8099,7 +9773,7 @@ export class FeatureEngineeringFeature extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/feature_engineering_feature databricks_feature_engineering_feature} Resource
+  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature databricks_feature_engineering_feature} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -8110,7 +9784,7 @@ export class FeatureEngineeringFeature extends cdktn.TerraformResource {
       terraformResourceType: 'databricks_feature_engineering_feature',
       terraformGeneratorMetadata: {
         providerName: 'databricks',
-        providerVersion: '1.145.0',
+        providerVersion: '1.147.1',
         providerVersionConstraint: '~> 1.0'
       },
       provider: config.provider,

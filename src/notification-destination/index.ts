@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination
+// https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,15 +13,21 @@ import * as cdktn from 'cdktn';
 
 export interface NotificationDestinationConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#destination_type NotificationDestination#destination_type}
+  * Increment to apply a change to the write-only `*_wo` config fields.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#config_wo_version NotificationDestination#config_wo_version}
+  */
+  readonly configWoVersion?: number;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#destination_type NotificationDestination#destination_type}
   */
   readonly destinationType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#display_name NotificationDestination#display_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#display_name NotificationDestination#display_name}
   */
   readonly displayName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#id NotificationDestination#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#id NotificationDestination#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -30,31 +36,419 @@ export interface NotificationDestinationConfig extends cdktn.TerraformMetaArgume
   /**
   * config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#config NotificationDestination#config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#config NotificationDestination#config}
   */
   readonly config?: NotificationDestinationConfigA;
   /**
   * provider_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#provider_config NotificationDestination#provider_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#provider_config NotificationDestination#provider_config}
   */
   readonly providerConfig?: NotificationDestinationProviderConfig;
 }
+export interface NotificationDestinationConfigAsanaRuleTrigger {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#anchor_task_gid NotificationDestination#anchor_task_gid}
+  */
+  readonly anchorTaskGid?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#rule_trigger_gid NotificationDestination#rule_trigger_gid}
+  */
+  readonly ruleTriggerGid?: string;
+}
+
+export function notificationDestinationConfigAsanaRuleTriggerToTerraform(struct?: NotificationDestinationConfigAsanaRuleTriggerOutputReference | NotificationDestinationConfigAsanaRuleTrigger): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    anchor_task_gid: cdktn.stringToTerraform(struct!.anchorTaskGid),
+    rule_trigger_gid: cdktn.stringToTerraform(struct!.ruleTriggerGid),
+  }
+}
+
+
+export function notificationDestinationConfigAsanaRuleTriggerToHclTerraform(struct?: NotificationDestinationConfigAsanaRuleTriggerOutputReference | NotificationDestinationConfigAsanaRuleTrigger): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    anchor_task_gid: {
+      value: cdktn.stringToHclTerraform(struct!.anchorTaskGid),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    rule_trigger_gid: {
+      value: cdktn.stringToHclTerraform(struct!.ruleTriggerGid),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class NotificationDestinationConfigAsanaRuleTriggerOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false, 0);
+  }
+
+  public get internalValue(): NotificationDestinationConfigAsanaRuleTrigger | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._anchorTaskGid !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.anchorTaskGid = this._anchorTaskGid;
+    }
+    if (this._ruleTriggerGid !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.ruleTriggerGid = this._ruleTriggerGid;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: NotificationDestinationConfigAsanaRuleTrigger | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this._anchorTaskGid = undefined;
+      this._ruleTriggerGid = undefined;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this._anchorTaskGid = value.anchorTaskGid;
+      this._ruleTriggerGid = value.ruleTriggerGid;
+    }
+  }
+
+  // anchor_task_gid - computed: false, optional: true, required: false
+  private _anchorTaskGid?: string; 
+  public get anchorTaskGid() {
+    return this.getStringAttribute('anchor_task_gid');
+  }
+  public set anchorTaskGid(value: string) {
+    this._anchorTaskGid = value;
+  }
+  public resetAnchorTaskGid() {
+    this._anchorTaskGid = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get anchorTaskGidInput() {
+    return this._anchorTaskGid;
+  }
+
+  // rule_trigger_gid - computed: false, optional: true, required: false
+  private _ruleTriggerGid?: string; 
+  public get ruleTriggerGid() {
+    return this.getStringAttribute('rule_trigger_gid');
+  }
+  public set ruleTriggerGid(value: string) {
+    this._ruleTriggerGid = value;
+  }
+  public resetRuleTriggerGid() {
+    this._ruleTriggerGid = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get ruleTriggerGidInput() {
+    return this._ruleTriggerGid;
+  }
+}
+export interface NotificationDestinationConfigAsanaTaskCreation {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#project_gid NotificationDestination#project_gid}
+  */
+  readonly projectGid?: string;
+}
+
+export function notificationDestinationConfigAsanaTaskCreationToTerraform(struct?: NotificationDestinationConfigAsanaTaskCreationOutputReference | NotificationDestinationConfigAsanaTaskCreation): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    project_gid: cdktn.stringToTerraform(struct!.projectGid),
+  }
+}
+
+
+export function notificationDestinationConfigAsanaTaskCreationToHclTerraform(struct?: NotificationDestinationConfigAsanaTaskCreationOutputReference | NotificationDestinationConfigAsanaTaskCreation): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    project_gid: {
+      value: cdktn.stringToHclTerraform(struct!.projectGid),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class NotificationDestinationConfigAsanaTaskCreationOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false, 0);
+  }
+
+  public get internalValue(): NotificationDestinationConfigAsanaTaskCreation | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._projectGid !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.projectGid = this._projectGid;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: NotificationDestinationConfigAsanaTaskCreation | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this._projectGid = undefined;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this._projectGid = value.projectGid;
+    }
+  }
+
+  // project_gid - computed: false, optional: true, required: false
+  private _projectGid?: string; 
+  public get projectGid() {
+    return this.getStringAttribute('project_gid');
+  }
+  public set projectGid(value: string) {
+    this._projectGid = value;
+  }
+  public resetProjectGid() {
+    this._projectGid = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get projectGidInput() {
+    return this._projectGid;
+  }
+}
+export interface NotificationDestinationConfigAsana {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#personal_access_token NotificationDestination#personal_access_token}
+  */
+  readonly personalAccessToken?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#personal_access_token_set NotificationDestination#personal_access_token_set}
+  */
+  readonly personalAccessTokenSet?: boolean | cdktn.IResolvable;
+  /**
+  * rule_trigger block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#rule_trigger NotificationDestination#rule_trigger}
+  */
+  readonly ruleTrigger?: NotificationDestinationConfigAsanaRuleTrigger;
+  /**
+  * task_creation block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#task_creation NotificationDestination#task_creation}
+  */
+  readonly taskCreation?: NotificationDestinationConfigAsanaTaskCreation;
+}
+
+export function notificationDestinationConfigAsanaToTerraform(struct?: NotificationDestinationConfigAsanaOutputReference | NotificationDestinationConfigAsana): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    personal_access_token: cdktn.stringToTerraform(struct!.personalAccessToken),
+    personal_access_token_set: cdktn.booleanToTerraform(struct!.personalAccessTokenSet),
+    rule_trigger: notificationDestinationConfigAsanaRuleTriggerToTerraform(struct!.ruleTrigger),
+    task_creation: notificationDestinationConfigAsanaTaskCreationToTerraform(struct!.taskCreation),
+  }
+}
+
+
+export function notificationDestinationConfigAsanaToHclTerraform(struct?: NotificationDestinationConfigAsanaOutputReference | NotificationDestinationConfigAsana): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    personal_access_token: {
+      value: cdktn.stringToHclTerraform(struct!.personalAccessToken),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    personal_access_token_set: {
+      value: cdktn.booleanToHclTerraform(struct!.personalAccessTokenSet),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+    rule_trigger: {
+      value: notificationDestinationConfigAsanaRuleTriggerToHclTerraform(struct!.ruleTrigger),
+      isBlock: true,
+      type: "list",
+      storageClassType: "NotificationDestinationConfigAsanaRuleTriggerList",
+    },
+    task_creation: {
+      value: notificationDestinationConfigAsanaTaskCreationToHclTerraform(struct!.taskCreation),
+      isBlock: true,
+      type: "list",
+      storageClassType: "NotificationDestinationConfigAsanaTaskCreationList",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class NotificationDestinationConfigAsanaOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false, 0);
+  }
+
+  public get internalValue(): NotificationDestinationConfigAsana | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._personalAccessToken !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.personalAccessToken = this._personalAccessToken;
+    }
+    if (this._personalAccessTokenSet !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.personalAccessTokenSet = this._personalAccessTokenSet;
+    }
+    if (this._ruleTrigger?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.ruleTrigger = this._ruleTrigger?.internalValue;
+    }
+    if (this._taskCreation?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.taskCreation = this._taskCreation?.internalValue;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: NotificationDestinationConfigAsana | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this._personalAccessToken = undefined;
+      this._personalAccessTokenSet = undefined;
+      this._ruleTrigger.internalValue = undefined;
+      this._taskCreation.internalValue = undefined;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this._personalAccessToken = value.personalAccessToken;
+      this._personalAccessTokenSet = value.personalAccessTokenSet;
+      this._ruleTrigger.internalValue = value.ruleTrigger;
+      this._taskCreation.internalValue = value.taskCreation;
+    }
+  }
+
+  // personal_access_token - computed: false, optional: true, required: false
+  private _personalAccessToken?: string; 
+  public get personalAccessToken() {
+    return this.getStringAttribute('personal_access_token');
+  }
+  public set personalAccessToken(value: string) {
+    this._personalAccessToken = value;
+  }
+  public resetPersonalAccessToken() {
+    this._personalAccessToken = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get personalAccessTokenInput() {
+    return this._personalAccessToken;
+  }
+
+  // personal_access_token_set - computed: false, optional: true, required: false
+  private _personalAccessTokenSet?: boolean | cdktn.IResolvable; 
+  public get personalAccessTokenSet() {
+    return this.getBooleanAttribute('personal_access_token_set');
+  }
+  public set personalAccessTokenSet(value: boolean | cdktn.IResolvable) {
+    this._personalAccessTokenSet = value;
+  }
+  public resetPersonalAccessTokenSet() {
+    this._personalAccessTokenSet = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get personalAccessTokenSetInput() {
+    return this._personalAccessTokenSet;
+  }
+
+  // rule_trigger - computed: false, optional: true, required: false
+  private _ruleTrigger = new NotificationDestinationConfigAsanaRuleTriggerOutputReference(this, "rule_trigger");
+  public get ruleTrigger() {
+    return this._ruleTrigger;
+  }
+  public putRuleTrigger(value: NotificationDestinationConfigAsanaRuleTrigger) {
+    this._ruleTrigger.internalValue = value;
+  }
+  public resetRuleTrigger() {
+    this._ruleTrigger.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get ruleTriggerInput() {
+    return this._ruleTrigger.internalValue;
+  }
+
+  // task_creation - computed: false, optional: true, required: false
+  private _taskCreation = new NotificationDestinationConfigAsanaTaskCreationOutputReference(this, "task_creation");
+  public get taskCreation() {
+    return this._taskCreation;
+  }
+  public putTaskCreation(value: NotificationDestinationConfigAsanaTaskCreation) {
+    this._taskCreation.internalValue = value;
+  }
+  public resetTaskCreation() {
+    this._taskCreation.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get taskCreationInput() {
+    return this._taskCreation.internalValue;
+  }
+}
 export interface NotificationDestinationConfigDatabricksAppSlack {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#channel_id NotificationDestination#channel_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#channel_id NotificationDestination#channel_id}
   */
   readonly channelId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#channel_id_set NotificationDestination#channel_id_set}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#channel_id_set NotificationDestination#channel_id_set}
   */
   readonly channelIdSet?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#team_id NotificationDestination#team_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#team_id NotificationDestination#team_id}
   */
   readonly teamId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#team_id_set NotificationDestination#team_id_set}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#team_id_set NotificationDestination#team_id_set}
   */
   readonly teamIdSet?: boolean | cdktn.IResolvable;
 }
@@ -225,27 +619,27 @@ export class NotificationDestinationConfigDatabricksAppSlackOutputReference exte
 }
 export interface NotificationDestinationConfigDatabricksAppTeams {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#channel_id NotificationDestination#channel_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#channel_id NotificationDestination#channel_id}
   */
   readonly channelId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#channel_id_set NotificationDestination#channel_id_set}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#channel_id_set NotificationDestination#channel_id_set}
   */
   readonly channelIdSet?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#team_id NotificationDestination#team_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#team_id NotificationDestination#team_id}
   */
   readonly teamId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#team_id_set NotificationDestination#team_id_set}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#team_id_set NotificationDestination#team_id_set}
   */
   readonly teamIdSet?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#tenant_id NotificationDestination#tenant_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#tenant_id NotificationDestination#tenant_id}
   */
   readonly tenantId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#tenant_id_set NotificationDestination#tenant_id_set}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#tenant_id_set NotificationDestination#tenant_id_set}
   */
   readonly tenantIdSet?: boolean | cdktn.IResolvable;
 }
@@ -474,7 +868,7 @@ export class NotificationDestinationConfigDatabricksAppTeamsOutputReference exte
 }
 export interface NotificationDestinationConfigEmail {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#addresses NotificationDestination#addresses}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#addresses NotificationDestination#addresses}
   */
   readonly addresses?: string[];
 }
@@ -556,31 +950,160 @@ export class NotificationDestinationConfigEmailOutputReference extends cdktn.Com
     return this._addresses;
   }
 }
+export interface NotificationDestinationConfigEventBridge {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#event_bus_arn NotificationDestination#event_bus_arn}
+  */
+  readonly eventBusArn?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#role_arn NotificationDestination#role_arn}
+  */
+  readonly roleArn?: string;
+}
+
+export function notificationDestinationConfigEventBridgeToTerraform(struct?: NotificationDestinationConfigEventBridgeOutputReference | NotificationDestinationConfigEventBridge): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    event_bus_arn: cdktn.stringToTerraform(struct!.eventBusArn),
+    role_arn: cdktn.stringToTerraform(struct!.roleArn),
+  }
+}
+
+
+export function notificationDestinationConfigEventBridgeToHclTerraform(struct?: NotificationDestinationConfigEventBridgeOutputReference | NotificationDestinationConfigEventBridge): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    event_bus_arn: {
+      value: cdktn.stringToHclTerraform(struct!.eventBusArn),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    role_arn: {
+      value: cdktn.stringToHclTerraform(struct!.roleArn),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class NotificationDestinationConfigEventBridgeOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false, 0);
+  }
+
+  public get internalValue(): NotificationDestinationConfigEventBridge | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._eventBusArn !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.eventBusArn = this._eventBusArn;
+    }
+    if (this._roleArn !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.roleArn = this._roleArn;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: NotificationDestinationConfigEventBridge | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this._eventBusArn = undefined;
+      this._roleArn = undefined;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this._eventBusArn = value.eventBusArn;
+      this._roleArn = value.roleArn;
+    }
+  }
+
+  // event_bus_arn - computed: false, optional: true, required: false
+  private _eventBusArn?: string; 
+  public get eventBusArn() {
+    return this.getStringAttribute('event_bus_arn');
+  }
+  public set eventBusArn(value: string) {
+    this._eventBusArn = value;
+  }
+  public resetEventBusArn() {
+    this._eventBusArn = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get eventBusArnInput() {
+    return this._eventBusArn;
+  }
+
+  // role_arn - computed: false, optional: true, required: false
+  private _roleArn?: string; 
+  public get roleArn() {
+    return this.getStringAttribute('role_arn');
+  }
+  public set roleArn(value: string) {
+    this._roleArn = value;
+  }
+  public resetRoleArn() {
+    this._roleArn = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get roleArnInput() {
+    return this._roleArn;
+  }
+}
 export interface NotificationDestinationConfigGenericWebhook {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#password NotificationDestination#password}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#password NotificationDestination#password}
   */
   readonly password?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#password_set NotificationDestination#password_set}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#password_set NotificationDestination#password_set}
   */
   readonly passwordSet?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#url NotificationDestination#url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#password_wo NotificationDestination#password_wo}
+  */
+  readonly passwordWo?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#url NotificationDestination#url}
   */
   readonly url?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#url_set NotificationDestination#url_set}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#url_set NotificationDestination#url_set}
   */
   readonly urlSet?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#username NotificationDestination#username}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#url_wo NotificationDestination#url_wo}
+  */
+  readonly urlWo?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#username NotificationDestination#username}
   */
   readonly username?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#username_set NotificationDestination#username_set}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#username_set NotificationDestination#username_set}
   */
   readonly usernameSet?: boolean | cdktn.IResolvable;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#username_wo NotificationDestination#username_wo}
+  */
+  readonly usernameWo?: string;
 }
 
 export function notificationDestinationConfigGenericWebhookToTerraform(struct?: NotificationDestinationConfigGenericWebhookOutputReference | NotificationDestinationConfigGenericWebhook): any {
@@ -591,10 +1114,13 @@ export function notificationDestinationConfigGenericWebhookToTerraform(struct?: 
   return {
     password: cdktn.stringToTerraform(struct!.password),
     password_set: cdktn.booleanToTerraform(struct!.passwordSet),
+    password_wo: cdktn.stringToTerraform(struct!.passwordWo),
     url: cdktn.stringToTerraform(struct!.url),
     url_set: cdktn.booleanToTerraform(struct!.urlSet),
+    url_wo: cdktn.stringToTerraform(struct!.urlWo),
     username: cdktn.stringToTerraform(struct!.username),
     username_set: cdktn.booleanToTerraform(struct!.usernameSet),
+    username_wo: cdktn.stringToTerraform(struct!.usernameWo),
   }
 }
 
@@ -617,6 +1143,12 @@ export function notificationDestinationConfigGenericWebhookToHclTerraform(struct
       type: "simple",
       storageClassType: "boolean",
     },
+    password_wo: {
+      value: cdktn.stringToHclTerraform(struct!.passwordWo),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
     url: {
       value: cdktn.stringToHclTerraform(struct!.url),
       isBlock: false,
@@ -629,6 +1161,12 @@ export function notificationDestinationConfigGenericWebhookToHclTerraform(struct
       type: "simple",
       storageClassType: "boolean",
     },
+    url_wo: {
+      value: cdktn.stringToHclTerraform(struct!.urlWo),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
     username: {
       value: cdktn.stringToHclTerraform(struct!.username),
       isBlock: false,
@@ -640,6 +1178,12 @@ export function notificationDestinationConfigGenericWebhookToHclTerraform(struct
       isBlock: false,
       type: "simple",
       storageClassType: "boolean",
+    },
+    username_wo: {
+      value: cdktn.stringToHclTerraform(struct!.usernameWo),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
     },
   };
 
@@ -669,6 +1213,10 @@ export class NotificationDestinationConfigGenericWebhookOutputReference extends 
       hasAnyValues = true;
       internalValueResult.passwordSet = this._passwordSet;
     }
+    if (this._passwordWo !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.passwordWo = this._passwordWo;
+    }
     if (this._url !== undefined) {
       hasAnyValues = true;
       internalValueResult.url = this._url;
@@ -676,6 +1224,10 @@ export class NotificationDestinationConfigGenericWebhookOutputReference extends 
     if (this._urlSet !== undefined) {
       hasAnyValues = true;
       internalValueResult.urlSet = this._urlSet;
+    }
+    if (this._urlWo !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.urlWo = this._urlWo;
     }
     if (this._username !== undefined) {
       hasAnyValues = true;
@@ -685,6 +1237,10 @@ export class NotificationDestinationConfigGenericWebhookOutputReference extends 
       hasAnyValues = true;
       internalValueResult.usernameSet = this._usernameSet;
     }
+    if (this._usernameWo !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.usernameWo = this._usernameWo;
+    }
     return hasAnyValues ? internalValueResult : undefined;
   }
 
@@ -693,19 +1249,25 @@ export class NotificationDestinationConfigGenericWebhookOutputReference extends 
       this.isEmptyObject = false;
       this._password = undefined;
       this._passwordSet = undefined;
+      this._passwordWo = undefined;
       this._url = undefined;
       this._urlSet = undefined;
+      this._urlWo = undefined;
       this._username = undefined;
       this._usernameSet = undefined;
+      this._usernameWo = undefined;
     }
     else {
       this.isEmptyObject = Object.keys(value).length === 0;
       this._password = value.password;
       this._passwordSet = value.passwordSet;
+      this._passwordWo = value.passwordWo;
       this._url = value.url;
       this._urlSet = value.urlSet;
+      this._urlWo = value.urlWo;
       this._username = value.username;
       this._usernameSet = value.usernameSet;
+      this._usernameWo = value.usernameWo;
     }
   }
 
@@ -741,6 +1303,25 @@ export class NotificationDestinationConfigGenericWebhookOutputReference extends 
     return this._passwordSet;
   }
 
+  // password_wo - computed: false, optional: true, required: false
+  private _passwordWo?: string; 
+  /**
+  * @deprecated Write-only: the provider never returns this value; reading it always yields null by protocol contract. The getter remains for compatibility and will be removed in a future prebuilt-provider major.
+  */
+  public get passwordWo() {
+    return this.getStringAttribute('password_wo');
+  }
+  public set passwordWo(value: string) {
+    this._passwordWo = value;
+  }
+  public resetPasswordWo() {
+    this._passwordWo = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get passwordWoInput() {
+    return this._passwordWo;
+  }
+
   // url - computed: false, optional: true, required: false
   private _url?: string; 
   public get url() {
@@ -771,6 +1352,25 @@ export class NotificationDestinationConfigGenericWebhookOutputReference extends 
   // Temporarily expose input value. Use with caution.
   public get urlSetInput() {
     return this._urlSet;
+  }
+
+  // url_wo - computed: false, optional: true, required: false
+  private _urlWo?: string; 
+  /**
+  * @deprecated Write-only: the provider never returns this value; reading it always yields null by protocol contract. The getter remains for compatibility and will be removed in a future prebuilt-provider major.
+  */
+  public get urlWo() {
+    return this.getStringAttribute('url_wo');
+  }
+  public set urlWo(value: string) {
+    this._urlWo = value;
+  }
+  public resetUrlWo() {
+    this._urlWo = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get urlWoInput() {
+    return this._urlWo;
   }
 
   // username - computed: false, optional: true, required: false
@@ -804,48 +1404,75 @@ export class NotificationDestinationConfigGenericWebhookOutputReference extends 
   public get usernameSetInput() {
     return this._usernameSet;
   }
+
+  // username_wo - computed: false, optional: true, required: false
+  private _usernameWo?: string; 
+  /**
+  * @deprecated Write-only: the provider never returns this value; reading it always yields null by protocol contract. The getter remains for compatibility and will be removed in a future prebuilt-provider major.
+  */
+  public get usernameWo() {
+    return this.getStringAttribute('username_wo');
+  }
+  public set usernameWo(value: string) {
+    this._usernameWo = value;
+  }
+  public resetUsernameWo() {
+    this._usernameWo = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get usernameWoInput() {
+    return this._usernameWo;
+  }
 }
 export interface NotificationDestinationConfigMicrosoftTeams {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#app_id NotificationDestination#app_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#app_id NotificationDestination#app_id}
   */
   readonly appId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#app_id_set NotificationDestination#app_id_set}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#app_id_set NotificationDestination#app_id_set}
   */
   readonly appIdSet?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#auth_secret NotificationDestination#auth_secret}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#auth_secret NotificationDestination#auth_secret}
   */
   readonly authSecret?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#auth_secret_set NotificationDestination#auth_secret_set}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#auth_secret_set NotificationDestination#auth_secret_set}
   */
   readonly authSecretSet?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#channel_url NotificationDestination#channel_url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#auth_secret_wo NotificationDestination#auth_secret_wo}
+  */
+  readonly authSecretWo?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#channel_url NotificationDestination#channel_url}
   */
   readonly channelUrl?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#channel_url_set NotificationDestination#channel_url_set}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#channel_url_set NotificationDestination#channel_url_set}
   */
   readonly channelUrlSet?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#tenant_id NotificationDestination#tenant_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#tenant_id NotificationDestination#tenant_id}
   */
   readonly tenantId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#tenant_id_set NotificationDestination#tenant_id_set}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#tenant_id_set NotificationDestination#tenant_id_set}
   */
   readonly tenantIdSet?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#url NotificationDestination#url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#url NotificationDestination#url}
   */
   readonly url?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#url_set NotificationDestination#url_set}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#url_set NotificationDestination#url_set}
   */
   readonly urlSet?: boolean | cdktn.IResolvable;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#url_wo NotificationDestination#url_wo}
+  */
+  readonly urlWo?: string;
 }
 
 export function notificationDestinationConfigMicrosoftTeamsToTerraform(struct?: NotificationDestinationConfigMicrosoftTeamsOutputReference | NotificationDestinationConfigMicrosoftTeams): any {
@@ -858,12 +1485,14 @@ export function notificationDestinationConfigMicrosoftTeamsToTerraform(struct?: 
     app_id_set: cdktn.booleanToTerraform(struct!.appIdSet),
     auth_secret: cdktn.stringToTerraform(struct!.authSecret),
     auth_secret_set: cdktn.booleanToTerraform(struct!.authSecretSet),
+    auth_secret_wo: cdktn.stringToTerraform(struct!.authSecretWo),
     channel_url: cdktn.stringToTerraform(struct!.channelUrl),
     channel_url_set: cdktn.booleanToTerraform(struct!.channelUrlSet),
     tenant_id: cdktn.stringToTerraform(struct!.tenantId),
     tenant_id_set: cdktn.booleanToTerraform(struct!.tenantIdSet),
     url: cdktn.stringToTerraform(struct!.url),
     url_set: cdktn.booleanToTerraform(struct!.urlSet),
+    url_wo: cdktn.stringToTerraform(struct!.urlWo),
   }
 }
 
@@ -897,6 +1526,12 @@ export function notificationDestinationConfigMicrosoftTeamsToHclTerraform(struct
       isBlock: false,
       type: "simple",
       storageClassType: "boolean",
+    },
+    auth_secret_wo: {
+      value: cdktn.stringToHclTerraform(struct!.authSecretWo),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
     },
     channel_url: {
       value: cdktn.stringToHclTerraform(struct!.channelUrl),
@@ -934,6 +1569,12 @@ export function notificationDestinationConfigMicrosoftTeamsToHclTerraform(struct
       type: "simple",
       storageClassType: "boolean",
     },
+    url_wo: {
+      value: cdktn.stringToHclTerraform(struct!.urlWo),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
   };
 
   // remove undefined attributes
@@ -970,6 +1611,10 @@ export class NotificationDestinationConfigMicrosoftTeamsOutputReference extends 
       hasAnyValues = true;
       internalValueResult.authSecretSet = this._authSecretSet;
     }
+    if (this._authSecretWo !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.authSecretWo = this._authSecretWo;
+    }
     if (this._channelUrl !== undefined) {
       hasAnyValues = true;
       internalValueResult.channelUrl = this._channelUrl;
@@ -994,6 +1639,10 @@ export class NotificationDestinationConfigMicrosoftTeamsOutputReference extends 
       hasAnyValues = true;
       internalValueResult.urlSet = this._urlSet;
     }
+    if (this._urlWo !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.urlWo = this._urlWo;
+    }
     return hasAnyValues ? internalValueResult : undefined;
   }
 
@@ -1004,12 +1653,14 @@ export class NotificationDestinationConfigMicrosoftTeamsOutputReference extends 
       this._appIdSet = undefined;
       this._authSecret = undefined;
       this._authSecretSet = undefined;
+      this._authSecretWo = undefined;
       this._channelUrl = undefined;
       this._channelUrlSet = undefined;
       this._tenantId = undefined;
       this._tenantIdSet = undefined;
       this._url = undefined;
       this._urlSet = undefined;
+      this._urlWo = undefined;
     }
     else {
       this.isEmptyObject = Object.keys(value).length === 0;
@@ -1017,12 +1668,14 @@ export class NotificationDestinationConfigMicrosoftTeamsOutputReference extends 
       this._appIdSet = value.appIdSet;
       this._authSecret = value.authSecret;
       this._authSecretSet = value.authSecretSet;
+      this._authSecretWo = value.authSecretWo;
       this._channelUrl = value.channelUrl;
       this._channelUrlSet = value.channelUrlSet;
       this._tenantId = value.tenantId;
       this._tenantIdSet = value.tenantIdSet;
       this._url = value.url;
       this._urlSet = value.urlSet;
+      this._urlWo = value.urlWo;
     }
   }
 
@@ -1042,7 +1695,7 @@ export class NotificationDestinationConfigMicrosoftTeamsOutputReference extends 
     return this._appId;
   }
 
-  // app_id_set - computed: false, optional: true, required: false
+  // app_id_set - computed: true, optional: true, required: false
   private _appIdSet?: boolean | cdktn.IResolvable; 
   public get appIdSet() {
     return this.getBooleanAttribute('app_id_set');
@@ -1074,7 +1727,7 @@ export class NotificationDestinationConfigMicrosoftTeamsOutputReference extends 
     return this._authSecret;
   }
 
-  // auth_secret_set - computed: false, optional: true, required: false
+  // auth_secret_set - computed: true, optional: true, required: false
   private _authSecretSet?: boolean | cdktn.IResolvable; 
   public get authSecretSet() {
     return this.getBooleanAttribute('auth_secret_set');
@@ -1088,6 +1741,25 @@ export class NotificationDestinationConfigMicrosoftTeamsOutputReference extends 
   // Temporarily expose input value. Use with caution.
   public get authSecretSetInput() {
     return this._authSecretSet;
+  }
+
+  // auth_secret_wo - computed: false, optional: true, required: false
+  private _authSecretWo?: string; 
+  /**
+  * @deprecated Write-only: the provider never returns this value; reading it always yields null by protocol contract. The getter remains for compatibility and will be removed in a future prebuilt-provider major.
+  */
+  public get authSecretWo() {
+    return this.getStringAttribute('auth_secret_wo');
+  }
+  public set authSecretWo(value: string) {
+    this._authSecretWo = value;
+  }
+  public resetAuthSecretWo() {
+    this._authSecretWo = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get authSecretWoInput() {
+    return this._authSecretWo;
   }
 
   // channel_url - computed: false, optional: true, required: false
@@ -1106,7 +1778,7 @@ export class NotificationDestinationConfigMicrosoftTeamsOutputReference extends 
     return this._channelUrl;
   }
 
-  // channel_url_set - computed: false, optional: true, required: false
+  // channel_url_set - computed: true, optional: true, required: false
   private _channelUrlSet?: boolean | cdktn.IResolvable; 
   public get channelUrlSet() {
     return this.getBooleanAttribute('channel_url_set');
@@ -1138,7 +1810,7 @@ export class NotificationDestinationConfigMicrosoftTeamsOutputReference extends 
     return this._tenantId;
   }
 
-  // tenant_id_set - computed: false, optional: true, required: false
+  // tenant_id_set - computed: true, optional: true, required: false
   private _tenantIdSet?: boolean | cdktn.IResolvable; 
   public get tenantIdSet() {
     return this.getBooleanAttribute('tenant_id_set');
@@ -1185,16 +1857,39 @@ export class NotificationDestinationConfigMicrosoftTeamsOutputReference extends 
   public get urlSetInput() {
     return this._urlSet;
   }
+
+  // url_wo - computed: false, optional: true, required: false
+  private _urlWo?: string; 
+  /**
+  * @deprecated Write-only: the provider never returns this value; reading it always yields null by protocol contract. The getter remains for compatibility and will be removed in a future prebuilt-provider major.
+  */
+  public get urlWo() {
+    return this.getStringAttribute('url_wo');
+  }
+  public set urlWo(value: string) {
+    this._urlWo = value;
+  }
+  public resetUrlWo() {
+    this._urlWo = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get urlWoInput() {
+    return this._urlWo;
+  }
 }
 export interface NotificationDestinationConfigPagerduty {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#integration_key NotificationDestination#integration_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#integration_key NotificationDestination#integration_key}
   */
   readonly integrationKey?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#integration_key_set NotificationDestination#integration_key_set}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#integration_key_set NotificationDestination#integration_key_set}
   */
   readonly integrationKeySet?: boolean | cdktn.IResolvable;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#integration_key_wo NotificationDestination#integration_key_wo}
+  */
+  readonly integrationKeyWo?: string;
 }
 
 export function notificationDestinationConfigPagerdutyToTerraform(struct?: NotificationDestinationConfigPagerdutyOutputReference | NotificationDestinationConfigPagerduty): any {
@@ -1205,6 +1900,7 @@ export function notificationDestinationConfigPagerdutyToTerraform(struct?: Notif
   return {
     integration_key: cdktn.stringToTerraform(struct!.integrationKey),
     integration_key_set: cdktn.booleanToTerraform(struct!.integrationKeySet),
+    integration_key_wo: cdktn.stringToTerraform(struct!.integrationKeyWo),
   }
 }
 
@@ -1226,6 +1922,12 @@ export function notificationDestinationConfigPagerdutyToHclTerraform(struct?: No
       isBlock: false,
       type: "simple",
       storageClassType: "boolean",
+    },
+    integration_key_wo: {
+      value: cdktn.stringToHclTerraform(struct!.integrationKeyWo),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
     },
   };
 
@@ -1255,6 +1957,10 @@ export class NotificationDestinationConfigPagerdutyOutputReference extends cdktn
       hasAnyValues = true;
       internalValueResult.integrationKeySet = this._integrationKeySet;
     }
+    if (this._integrationKeyWo !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.integrationKeyWo = this._integrationKeyWo;
+    }
     return hasAnyValues ? internalValueResult : undefined;
   }
 
@@ -1263,11 +1969,13 @@ export class NotificationDestinationConfigPagerdutyOutputReference extends cdktn
       this.isEmptyObject = false;
       this._integrationKey = undefined;
       this._integrationKeySet = undefined;
+      this._integrationKeyWo = undefined;
     }
     else {
       this.isEmptyObject = Object.keys(value).length === 0;
       this._integrationKey = value.integrationKey;
       this._integrationKeySet = value.integrationKeySet;
+      this._integrationKeyWo = value.integrationKeyWo;
     }
   }
 
@@ -1302,32 +2010,407 @@ export class NotificationDestinationConfigPagerdutyOutputReference extends cdktn
   public get integrationKeySetInput() {
     return this._integrationKeySet;
   }
+
+  // integration_key_wo - computed: false, optional: true, required: false
+  private _integrationKeyWo?: string; 
+  /**
+  * @deprecated Write-only: the provider never returns this value; reading it always yields null by protocol contract. The getter remains for compatibility and will be removed in a future prebuilt-provider major.
+  */
+  public get integrationKeyWo() {
+    return this.getStringAttribute('integration_key_wo');
+  }
+  public set integrationKeyWo(value: string) {
+    this._integrationKeyWo = value;
+  }
+  public resetIntegrationKeyWo() {
+    this._integrationKeyWo = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get integrationKeyWoInput() {
+    return this._integrationKeyWo;
+  }
 }
-export interface NotificationDestinationConfigSlack {
+export interface NotificationDestinationConfigServiceNow {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#channel_id NotificationDestination#channel_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#oauth_client_id NotificationDestination#oauth_client_id}
   */
-  readonly channelId?: string;
+  readonly oauthClientId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#channel_id_set NotificationDestination#channel_id_set}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#oauth_client_id_set NotificationDestination#oauth_client_id_set}
   */
-  readonly channelIdSet?: boolean | cdktn.IResolvable;
+  readonly oauthClientIdSet?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#oauth_token NotificationDestination#oauth_token}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#oauth_client_secret NotificationDestination#oauth_client_secret}
   */
-  readonly oauthToken?: string;
+  readonly oauthClientSecret?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#oauth_token_set NotificationDestination#oauth_token_set}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#oauth_client_secret_set NotificationDestination#oauth_client_secret_set}
   */
-  readonly oauthTokenSet?: boolean | cdktn.IResolvable;
+  readonly oauthClientSecretSet?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#url NotificationDestination#url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#oauth_token_url NotificationDestination#oauth_token_url}
+  */
+  readonly oauthTokenUrl?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#oauth_token_url_set NotificationDestination#oauth_token_url_set}
+  */
+  readonly oauthTokenUrlSet?: boolean | cdktn.IResolvable;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#table_scope NotificationDestination#table_scope}
+  */
+  readonly tableScope?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#url NotificationDestination#url}
   */
   readonly url?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#url_set NotificationDestination#url_set}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#url_set NotificationDestination#url_set}
   */
   readonly urlSet?: boolean | cdktn.IResolvable;
+}
+
+export function notificationDestinationConfigServiceNowToTerraform(struct?: NotificationDestinationConfigServiceNowOutputReference | NotificationDestinationConfigServiceNow): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    oauth_client_id: cdktn.stringToTerraform(struct!.oauthClientId),
+    oauth_client_id_set: cdktn.booleanToTerraform(struct!.oauthClientIdSet),
+    oauth_client_secret: cdktn.stringToTerraform(struct!.oauthClientSecret),
+    oauth_client_secret_set: cdktn.booleanToTerraform(struct!.oauthClientSecretSet),
+    oauth_token_url: cdktn.stringToTerraform(struct!.oauthTokenUrl),
+    oauth_token_url_set: cdktn.booleanToTerraform(struct!.oauthTokenUrlSet),
+    table_scope: cdktn.stringToTerraform(struct!.tableScope),
+    url: cdktn.stringToTerraform(struct!.url),
+    url_set: cdktn.booleanToTerraform(struct!.urlSet),
+  }
+}
+
+
+export function notificationDestinationConfigServiceNowToHclTerraform(struct?: NotificationDestinationConfigServiceNowOutputReference | NotificationDestinationConfigServiceNow): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    oauth_client_id: {
+      value: cdktn.stringToHclTerraform(struct!.oauthClientId),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    oauth_client_id_set: {
+      value: cdktn.booleanToHclTerraform(struct!.oauthClientIdSet),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+    oauth_client_secret: {
+      value: cdktn.stringToHclTerraform(struct!.oauthClientSecret),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    oauth_client_secret_set: {
+      value: cdktn.booleanToHclTerraform(struct!.oauthClientSecretSet),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+    oauth_token_url: {
+      value: cdktn.stringToHclTerraform(struct!.oauthTokenUrl),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    oauth_token_url_set: {
+      value: cdktn.booleanToHclTerraform(struct!.oauthTokenUrlSet),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+    table_scope: {
+      value: cdktn.stringToHclTerraform(struct!.tableScope),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    url: {
+      value: cdktn.stringToHclTerraform(struct!.url),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    url_set: {
+      value: cdktn.booleanToHclTerraform(struct!.urlSet),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class NotificationDestinationConfigServiceNowOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false, 0);
+  }
+
+  public get internalValue(): NotificationDestinationConfigServiceNow | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._oauthClientId !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.oauthClientId = this._oauthClientId;
+    }
+    if (this._oauthClientIdSet !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.oauthClientIdSet = this._oauthClientIdSet;
+    }
+    if (this._oauthClientSecret !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.oauthClientSecret = this._oauthClientSecret;
+    }
+    if (this._oauthClientSecretSet !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.oauthClientSecretSet = this._oauthClientSecretSet;
+    }
+    if (this._oauthTokenUrl !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.oauthTokenUrl = this._oauthTokenUrl;
+    }
+    if (this._oauthTokenUrlSet !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.oauthTokenUrlSet = this._oauthTokenUrlSet;
+    }
+    if (this._tableScope !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.tableScope = this._tableScope;
+    }
+    if (this._url !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.url = this._url;
+    }
+    if (this._urlSet !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.urlSet = this._urlSet;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: NotificationDestinationConfigServiceNow | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this._oauthClientId = undefined;
+      this._oauthClientIdSet = undefined;
+      this._oauthClientSecret = undefined;
+      this._oauthClientSecretSet = undefined;
+      this._oauthTokenUrl = undefined;
+      this._oauthTokenUrlSet = undefined;
+      this._tableScope = undefined;
+      this._url = undefined;
+      this._urlSet = undefined;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this._oauthClientId = value.oauthClientId;
+      this._oauthClientIdSet = value.oauthClientIdSet;
+      this._oauthClientSecret = value.oauthClientSecret;
+      this._oauthClientSecretSet = value.oauthClientSecretSet;
+      this._oauthTokenUrl = value.oauthTokenUrl;
+      this._oauthTokenUrlSet = value.oauthTokenUrlSet;
+      this._tableScope = value.tableScope;
+      this._url = value.url;
+      this._urlSet = value.urlSet;
+    }
+  }
+
+  // oauth_client_id - computed: false, optional: true, required: false
+  private _oauthClientId?: string; 
+  public get oauthClientId() {
+    return this.getStringAttribute('oauth_client_id');
+  }
+  public set oauthClientId(value: string) {
+    this._oauthClientId = value;
+  }
+  public resetOauthClientId() {
+    this._oauthClientId = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get oauthClientIdInput() {
+    return this._oauthClientId;
+  }
+
+  // oauth_client_id_set - computed: false, optional: true, required: false
+  private _oauthClientIdSet?: boolean | cdktn.IResolvable; 
+  public get oauthClientIdSet() {
+    return this.getBooleanAttribute('oauth_client_id_set');
+  }
+  public set oauthClientIdSet(value: boolean | cdktn.IResolvable) {
+    this._oauthClientIdSet = value;
+  }
+  public resetOauthClientIdSet() {
+    this._oauthClientIdSet = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get oauthClientIdSetInput() {
+    return this._oauthClientIdSet;
+  }
+
+  // oauth_client_secret - computed: false, optional: true, required: false
+  private _oauthClientSecret?: string; 
+  public get oauthClientSecret() {
+    return this.getStringAttribute('oauth_client_secret');
+  }
+  public set oauthClientSecret(value: string) {
+    this._oauthClientSecret = value;
+  }
+  public resetOauthClientSecret() {
+    this._oauthClientSecret = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get oauthClientSecretInput() {
+    return this._oauthClientSecret;
+  }
+
+  // oauth_client_secret_set - computed: false, optional: true, required: false
+  private _oauthClientSecretSet?: boolean | cdktn.IResolvable; 
+  public get oauthClientSecretSet() {
+    return this.getBooleanAttribute('oauth_client_secret_set');
+  }
+  public set oauthClientSecretSet(value: boolean | cdktn.IResolvable) {
+    this._oauthClientSecretSet = value;
+  }
+  public resetOauthClientSecretSet() {
+    this._oauthClientSecretSet = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get oauthClientSecretSetInput() {
+    return this._oauthClientSecretSet;
+  }
+
+  // oauth_token_url - computed: false, optional: true, required: false
+  private _oauthTokenUrl?: string; 
+  public get oauthTokenUrl() {
+    return this.getStringAttribute('oauth_token_url');
+  }
+  public set oauthTokenUrl(value: string) {
+    this._oauthTokenUrl = value;
+  }
+  public resetOauthTokenUrl() {
+    this._oauthTokenUrl = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get oauthTokenUrlInput() {
+    return this._oauthTokenUrl;
+  }
+
+  // oauth_token_url_set - computed: false, optional: true, required: false
+  private _oauthTokenUrlSet?: boolean | cdktn.IResolvable; 
+  public get oauthTokenUrlSet() {
+    return this.getBooleanAttribute('oauth_token_url_set');
+  }
+  public set oauthTokenUrlSet(value: boolean | cdktn.IResolvable) {
+    this._oauthTokenUrlSet = value;
+  }
+  public resetOauthTokenUrlSet() {
+    this._oauthTokenUrlSet = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get oauthTokenUrlSetInput() {
+    return this._oauthTokenUrlSet;
+  }
+
+  // table_scope - computed: false, optional: true, required: false
+  private _tableScope?: string; 
+  public get tableScope() {
+    return this.getStringAttribute('table_scope');
+  }
+  public set tableScope(value: string) {
+    this._tableScope = value;
+  }
+  public resetTableScope() {
+    this._tableScope = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get tableScopeInput() {
+    return this._tableScope;
+  }
+
+  // url - computed: false, optional: true, required: false
+  private _url?: string; 
+  public get url() {
+    return this.getStringAttribute('url');
+  }
+  public set url(value: string) {
+    this._url = value;
+  }
+  public resetUrl() {
+    this._url = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get urlInput() {
+    return this._url;
+  }
+
+  // url_set - computed: false, optional: true, required: false
+  private _urlSet?: boolean | cdktn.IResolvable; 
+  public get urlSet() {
+    return this.getBooleanAttribute('url_set');
+  }
+  public set urlSet(value: boolean | cdktn.IResolvable) {
+    this._urlSet = value;
+  }
+  public resetUrlSet() {
+    this._urlSet = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get urlSetInput() {
+    return this._urlSet;
+  }
+}
+export interface NotificationDestinationConfigSlack {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#channel_id NotificationDestination#channel_id}
+  */
+  readonly channelId?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#channel_id_set NotificationDestination#channel_id_set}
+  */
+  readonly channelIdSet?: boolean | cdktn.IResolvable;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#oauth_token NotificationDestination#oauth_token}
+  */
+  readonly oauthToken?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#oauth_token_set NotificationDestination#oauth_token_set}
+  */
+  readonly oauthTokenSet?: boolean | cdktn.IResolvable;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#oauth_token_wo NotificationDestination#oauth_token_wo}
+  */
+  readonly oauthTokenWo?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#url NotificationDestination#url}
+  */
+  readonly url?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#url_set NotificationDestination#url_set}
+  */
+  readonly urlSet?: boolean | cdktn.IResolvable;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#url_wo NotificationDestination#url_wo}
+  */
+  readonly urlWo?: string;
 }
 
 export function notificationDestinationConfigSlackToTerraform(struct?: NotificationDestinationConfigSlackOutputReference | NotificationDestinationConfigSlack): any {
@@ -1340,8 +2423,10 @@ export function notificationDestinationConfigSlackToTerraform(struct?: Notificat
     channel_id_set: cdktn.booleanToTerraform(struct!.channelIdSet),
     oauth_token: cdktn.stringToTerraform(struct!.oauthToken),
     oauth_token_set: cdktn.booleanToTerraform(struct!.oauthTokenSet),
+    oauth_token_wo: cdktn.stringToTerraform(struct!.oauthTokenWo),
     url: cdktn.stringToTerraform(struct!.url),
     url_set: cdktn.booleanToTerraform(struct!.urlSet),
+    url_wo: cdktn.stringToTerraform(struct!.urlWo),
   }
 }
 
@@ -1376,6 +2461,12 @@ export function notificationDestinationConfigSlackToHclTerraform(struct?: Notifi
       type: "simple",
       storageClassType: "boolean",
     },
+    oauth_token_wo: {
+      value: cdktn.stringToHclTerraform(struct!.oauthTokenWo),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
     url: {
       value: cdktn.stringToHclTerraform(struct!.url),
       isBlock: false,
@@ -1387,6 +2478,12 @@ export function notificationDestinationConfigSlackToHclTerraform(struct?: Notifi
       isBlock: false,
       type: "simple",
       storageClassType: "boolean",
+    },
+    url_wo: {
+      value: cdktn.stringToHclTerraform(struct!.urlWo),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
     },
   };
 
@@ -1424,6 +2521,10 @@ export class NotificationDestinationConfigSlackOutputReference extends cdktn.Com
       hasAnyValues = true;
       internalValueResult.oauthTokenSet = this._oauthTokenSet;
     }
+    if (this._oauthTokenWo !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.oauthTokenWo = this._oauthTokenWo;
+    }
     if (this._url !== undefined) {
       hasAnyValues = true;
       internalValueResult.url = this._url;
@@ -1431,6 +2532,10 @@ export class NotificationDestinationConfigSlackOutputReference extends cdktn.Com
     if (this._urlSet !== undefined) {
       hasAnyValues = true;
       internalValueResult.urlSet = this._urlSet;
+    }
+    if (this._urlWo !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.urlWo = this._urlWo;
     }
     return hasAnyValues ? internalValueResult : undefined;
   }
@@ -1442,8 +2547,10 @@ export class NotificationDestinationConfigSlackOutputReference extends cdktn.Com
       this._channelIdSet = undefined;
       this._oauthToken = undefined;
       this._oauthTokenSet = undefined;
+      this._oauthTokenWo = undefined;
       this._url = undefined;
       this._urlSet = undefined;
+      this._urlWo = undefined;
     }
     else {
       this.isEmptyObject = Object.keys(value).length === 0;
@@ -1451,8 +2558,10 @@ export class NotificationDestinationConfigSlackOutputReference extends cdktn.Com
       this._channelIdSet = value.channelIdSet;
       this._oauthToken = value.oauthToken;
       this._oauthTokenSet = value.oauthTokenSet;
+      this._oauthTokenWo = value.oauthTokenWo;
       this._url = value.url;
       this._urlSet = value.urlSet;
+      this._urlWo = value.urlWo;
     }
   }
 
@@ -1520,6 +2629,25 @@ export class NotificationDestinationConfigSlackOutputReference extends cdktn.Com
     return this._oauthTokenSet;
   }
 
+  // oauth_token_wo - computed: false, optional: true, required: false
+  private _oauthTokenWo?: string; 
+  /**
+  * @deprecated Write-only: the provider never returns this value; reading it always yields null by protocol contract. The getter remains for compatibility and will be removed in a future prebuilt-provider major.
+  */
+  public get oauthTokenWo() {
+    return this.getStringAttribute('oauth_token_wo');
+  }
+  public set oauthTokenWo(value: string) {
+    this._oauthTokenWo = value;
+  }
+  public resetOauthTokenWo() {
+    this._oauthTokenWo = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get oauthTokenWoInput() {
+    return this._oauthTokenWo;
+  }
+
   // url - computed: false, optional: true, required: false
   private _url?: string; 
   public get url() {
@@ -1551,48 +2679,85 @@ export class NotificationDestinationConfigSlackOutputReference extends cdktn.Com
   public get urlSetInput() {
     return this._urlSet;
   }
+
+  // url_wo - computed: false, optional: true, required: false
+  private _urlWo?: string; 
+  /**
+  * @deprecated Write-only: the provider never returns this value; reading it always yields null by protocol contract. The getter remains for compatibility and will be removed in a future prebuilt-provider major.
+  */
+  public get urlWo() {
+    return this.getStringAttribute('url_wo');
+  }
+  public set urlWo(value: string) {
+    this._urlWo = value;
+  }
+  public resetUrlWo() {
+    this._urlWo = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get urlWoInput() {
+    return this._urlWo;
+  }
 }
 export interface NotificationDestinationConfigA {
   /**
+  * asana block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#asana NotificationDestination#asana}
+  */
+  readonly asana?: NotificationDestinationConfigAsana;
+  /**
   * databricks_app_slack block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#databricks_app_slack NotificationDestination#databricks_app_slack}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#databricks_app_slack NotificationDestination#databricks_app_slack}
   */
   readonly databricksAppSlack?: NotificationDestinationConfigDatabricksAppSlack;
   /**
   * databricks_app_teams block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#databricks_app_teams NotificationDestination#databricks_app_teams}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#databricks_app_teams NotificationDestination#databricks_app_teams}
   */
   readonly databricksAppTeams?: NotificationDestinationConfigDatabricksAppTeams;
   /**
   * email block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#email NotificationDestination#email}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#email NotificationDestination#email}
   */
   readonly email?: NotificationDestinationConfigEmail;
   /**
+  * event_bridge block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#event_bridge NotificationDestination#event_bridge}
+  */
+  readonly eventBridge?: NotificationDestinationConfigEventBridge;
+  /**
   * generic_webhook block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#generic_webhook NotificationDestination#generic_webhook}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#generic_webhook NotificationDestination#generic_webhook}
   */
   readonly genericWebhook?: NotificationDestinationConfigGenericWebhook;
   /**
   * microsoft_teams block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#microsoft_teams NotificationDestination#microsoft_teams}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#microsoft_teams NotificationDestination#microsoft_teams}
   */
   readonly microsoftTeams?: NotificationDestinationConfigMicrosoftTeams;
   /**
   * pagerduty block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#pagerduty NotificationDestination#pagerduty}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#pagerduty NotificationDestination#pagerduty}
   */
   readonly pagerduty?: NotificationDestinationConfigPagerduty;
   /**
+  * service_now block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#service_now NotificationDestination#service_now}
+  */
+  readonly serviceNow?: NotificationDestinationConfigServiceNow;
+  /**
   * slack block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#slack NotificationDestination#slack}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#slack NotificationDestination#slack}
   */
   readonly slack?: NotificationDestinationConfigSlack;
 }
@@ -1603,12 +2768,15 @@ export function notificationDestinationConfigAToTerraform(struct?: NotificationD
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
+    asana: notificationDestinationConfigAsanaToTerraform(struct!.asana),
     databricks_app_slack: notificationDestinationConfigDatabricksAppSlackToTerraform(struct!.databricksAppSlack),
     databricks_app_teams: notificationDestinationConfigDatabricksAppTeamsToTerraform(struct!.databricksAppTeams),
     email: notificationDestinationConfigEmailToTerraform(struct!.email),
+    event_bridge: notificationDestinationConfigEventBridgeToTerraform(struct!.eventBridge),
     generic_webhook: notificationDestinationConfigGenericWebhookToTerraform(struct!.genericWebhook),
     microsoft_teams: notificationDestinationConfigMicrosoftTeamsToTerraform(struct!.microsoftTeams),
     pagerduty: notificationDestinationConfigPagerdutyToTerraform(struct!.pagerduty),
+    service_now: notificationDestinationConfigServiceNowToTerraform(struct!.serviceNow),
     slack: notificationDestinationConfigSlackToTerraform(struct!.slack),
   }
 }
@@ -1620,6 +2788,12 @@ export function notificationDestinationConfigAToHclTerraform(struct?: Notificati
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   const attrs = {
+    asana: {
+      value: notificationDestinationConfigAsanaToHclTerraform(struct!.asana),
+      isBlock: true,
+      type: "list",
+      storageClassType: "NotificationDestinationConfigAsanaList",
+    },
     databricks_app_slack: {
       value: notificationDestinationConfigDatabricksAppSlackToHclTerraform(struct!.databricksAppSlack),
       isBlock: true,
@@ -1638,6 +2812,12 @@ export function notificationDestinationConfigAToHclTerraform(struct?: Notificati
       type: "list",
       storageClassType: "NotificationDestinationConfigEmailList",
     },
+    event_bridge: {
+      value: notificationDestinationConfigEventBridgeToHclTerraform(struct!.eventBridge),
+      isBlock: true,
+      type: "list",
+      storageClassType: "NotificationDestinationConfigEventBridgeList",
+    },
     generic_webhook: {
       value: notificationDestinationConfigGenericWebhookToHclTerraform(struct!.genericWebhook),
       isBlock: true,
@@ -1655,6 +2835,12 @@ export function notificationDestinationConfigAToHclTerraform(struct?: Notificati
       isBlock: true,
       type: "list",
       storageClassType: "NotificationDestinationConfigPagerdutyList",
+    },
+    service_now: {
+      value: notificationDestinationConfigServiceNowToHclTerraform(struct!.serviceNow),
+      isBlock: true,
+      type: "list",
+      storageClassType: "NotificationDestinationConfigServiceNowList",
     },
     slack: {
       value: notificationDestinationConfigSlackToHclTerraform(struct!.slack),
@@ -1682,6 +2868,10 @@ export class NotificationDestinationConfigAOutputReference extends cdktn.Complex
   public get internalValue(): NotificationDestinationConfigA | undefined {
     let hasAnyValues = this.isEmptyObject;
     const internalValueResult: any = {};
+    if (this._asana?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.asana = this._asana?.internalValue;
+    }
     if (this._databricksAppSlack?.internalValue !== undefined) {
       hasAnyValues = true;
       internalValueResult.databricksAppSlack = this._databricksAppSlack?.internalValue;
@@ -1693,6 +2883,10 @@ export class NotificationDestinationConfigAOutputReference extends cdktn.Complex
     if (this._email?.internalValue !== undefined) {
       hasAnyValues = true;
       internalValueResult.email = this._email?.internalValue;
+    }
+    if (this._eventBridge?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.eventBridge = this._eventBridge?.internalValue;
     }
     if (this._genericWebhook?.internalValue !== undefined) {
       hasAnyValues = true;
@@ -1706,6 +2900,10 @@ export class NotificationDestinationConfigAOutputReference extends cdktn.Complex
       hasAnyValues = true;
       internalValueResult.pagerduty = this._pagerduty?.internalValue;
     }
+    if (this._serviceNow?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.serviceNow = this._serviceNow?.internalValue;
+    }
     if (this._slack?.internalValue !== undefined) {
       hasAnyValues = true;
       internalValueResult.slack = this._slack?.internalValue;
@@ -1716,24 +2914,46 @@ export class NotificationDestinationConfigAOutputReference extends cdktn.Complex
   public set internalValue(value: NotificationDestinationConfigA | undefined) {
     if (value === undefined) {
       this.isEmptyObject = false;
+      this._asana.internalValue = undefined;
       this._databricksAppSlack.internalValue = undefined;
       this._databricksAppTeams.internalValue = undefined;
       this._email.internalValue = undefined;
+      this._eventBridge.internalValue = undefined;
       this._genericWebhook.internalValue = undefined;
       this._microsoftTeams.internalValue = undefined;
       this._pagerduty.internalValue = undefined;
+      this._serviceNow.internalValue = undefined;
       this._slack.internalValue = undefined;
     }
     else {
       this.isEmptyObject = Object.keys(value).length === 0;
+      this._asana.internalValue = value.asana;
       this._databricksAppSlack.internalValue = value.databricksAppSlack;
       this._databricksAppTeams.internalValue = value.databricksAppTeams;
       this._email.internalValue = value.email;
+      this._eventBridge.internalValue = value.eventBridge;
       this._genericWebhook.internalValue = value.genericWebhook;
       this._microsoftTeams.internalValue = value.microsoftTeams;
       this._pagerduty.internalValue = value.pagerduty;
+      this._serviceNow.internalValue = value.serviceNow;
       this._slack.internalValue = value.slack;
     }
+  }
+
+  // asana - computed: false, optional: true, required: false
+  private _asana = new NotificationDestinationConfigAsanaOutputReference(this, "asana");
+  public get asana() {
+    return this._asana;
+  }
+  public putAsana(value: NotificationDestinationConfigAsana) {
+    this._asana.internalValue = value;
+  }
+  public resetAsana() {
+    this._asana.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get asanaInput() {
+    return this._asana.internalValue;
   }
 
   // databricks_app_slack - computed: false, optional: true, required: false
@@ -1784,6 +3004,22 @@ export class NotificationDestinationConfigAOutputReference extends cdktn.Complex
     return this._email.internalValue;
   }
 
+  // event_bridge - computed: false, optional: true, required: false
+  private _eventBridge = new NotificationDestinationConfigEventBridgeOutputReference(this, "event_bridge");
+  public get eventBridge() {
+    return this._eventBridge;
+  }
+  public putEventBridge(value: NotificationDestinationConfigEventBridge) {
+    this._eventBridge.internalValue = value;
+  }
+  public resetEventBridge() {
+    this._eventBridge.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get eventBridgeInput() {
+    return this._eventBridge.internalValue;
+  }
+
   // generic_webhook - computed: false, optional: true, required: false
   private _genericWebhook = new NotificationDestinationConfigGenericWebhookOutputReference(this, "generic_webhook");
   public get genericWebhook() {
@@ -1832,6 +3068,22 @@ export class NotificationDestinationConfigAOutputReference extends cdktn.Complex
     return this._pagerduty.internalValue;
   }
 
+  // service_now - computed: false, optional: true, required: false
+  private _serviceNow = new NotificationDestinationConfigServiceNowOutputReference(this, "service_now");
+  public get serviceNow() {
+    return this._serviceNow;
+  }
+  public putServiceNow(value: NotificationDestinationConfigServiceNow) {
+    this._serviceNow.internalValue = value;
+  }
+  public resetServiceNow() {
+    this._serviceNow.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get serviceNowInput() {
+    return this._serviceNow.internalValue;
+  }
+
   // slack - computed: false, optional: true, required: false
   private _slack = new NotificationDestinationConfigSlackOutputReference(this, "slack");
   public get slack() {
@@ -1850,7 +3102,7 @@ export class NotificationDestinationConfigAOutputReference extends cdktn.Complex
 }
 export interface NotificationDestinationProviderConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#workspace_id NotificationDestination#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#workspace_id NotificationDestination#workspace_id}
   */
   readonly workspaceId?: string;
 }
@@ -1934,7 +3186,7 @@ export class NotificationDestinationProviderConfigOutputReference extends cdktn.
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination databricks_notification_destination}
+* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination databricks_notification_destination}
 */
 export class NotificationDestination extends cdktn.TerraformResource {
 
@@ -1950,7 +3202,7 @@ export class NotificationDestination extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a NotificationDestination resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the NotificationDestination to import
-  * @param importFromId The id of the existing NotificationDestination that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing NotificationDestination that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the NotificationDestination to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -1962,7 +3214,7 @@ export class NotificationDestination extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination databricks_notification_destination} Resource
+  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination databricks_notification_destination} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -1973,7 +3225,7 @@ export class NotificationDestination extends cdktn.TerraformResource {
       terraformResourceType: 'databricks_notification_destination',
       terraformGeneratorMetadata: {
         providerName: 'databricks',
-        providerVersion: '1.145.0',
+        providerVersion: '1.147.1',
         providerVersionConstraint: '~> 1.0'
       },
       provider: config.provider,
@@ -1984,6 +3236,7 @@ export class NotificationDestination extends cdktn.TerraformResource {
       connection: config.connection,
       forEach: config.forEach
     });
+    this._configWoVersion = config.configWoVersion;
     this._destinationType = config.destinationType;
     this._displayName = config.displayName;
     this._id = config.id;
@@ -1994,6 +3247,22 @@ export class NotificationDestination extends cdktn.TerraformResource {
   // ==========
   // ATTRIBUTES
   // ==========
+
+  // config_wo_version - computed: false, optional: true, required: false
+  private _configWoVersion?: number; 
+  public get configWoVersion() {
+    return this.getNumberAttribute('config_wo_version');
+  }
+  public set configWoVersion(value: number) {
+    this._configWoVersion = value;
+  }
+  public resetConfigWoVersion() {
+    this._configWoVersion = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get configWoVersionInput() {
+    return this._configWoVersion;
+  }
 
   // destination_type - computed: true, optional: true, required: false
   private _destinationType?: string; 
@@ -2078,6 +3347,7 @@ export class NotificationDestination extends cdktn.TerraformResource {
 
   protected synthesizeAttributes(): { [name: string]: any } {
     return {
+      config_wo_version: cdktn.numberToTerraform(this._configWoVersion),
       destination_type: cdktn.stringToTerraform(this._destinationType),
       display_name: cdktn.stringToTerraform(this._displayName),
       id: cdktn.stringToTerraform(this._id),
@@ -2088,6 +3358,12 @@ export class NotificationDestination extends cdktn.TerraformResource {
 
   protected synthesizeHclAttributes(): { [name: string]: any } {
     const attrs = {
+      config_wo_version: {
+        value: cdktn.numberToHclTerraform(this._configWoVersion),
+        isBlock: false,
+        type: "simple",
+        storageClassType: "number",
+      },
       destination_type: {
         value: cdktn.stringToHclTerraform(this._destinationType),
         isBlock: false,

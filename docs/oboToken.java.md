@@ -4,7 +4,7 @@
 
 ### OboToken <a name="OboToken" id="@cdktn/provider-databricks.oboToken.OboToken"></a>
 
-Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token databricks_obo_token}.
+Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token databricks_obo_token}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.oboToken.OboToken.Initializer"></a>
 
@@ -21,9 +21,11 @@ OboToken.Builder.create(Construct scope, java.lang.String id)
 //  .provisioners(java.util.List<FileProvisioner|LocalExecProvisioner|RemoteExecProvisioner>)
     .applicationId(java.lang.String)
 //  .comment(java.lang.String)
+//  .disableAutoscoping(java.lang.Boolean|IResolvable)
 //  .id(java.lang.String)
 //  .lifetimeSeconds(java.lang.Number)
 //  .providerConfig(OboTokenProviderConfig)
+//  .scopes(java.util.List<java.lang.String>)
     .build();
 ```
 
@@ -38,11 +40,13 @@ OboToken.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.Initializer.parameter.lifecycle">lifecycle</a></code> | <code>io.cdktn.cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.Initializer.parameter.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.Initializer.parameter.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
-| <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.Initializer.parameter.applicationId">applicationId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#application_id OboToken#application_id}. |
-| <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.Initializer.parameter.comment">comment</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#comment OboToken#comment}. |
-| <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#id OboToken#id}. |
-| <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.Initializer.parameter.lifetimeSeconds">lifetimeSeconds</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#lifetime_seconds OboToken#lifetime_seconds}. |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.Initializer.parameter.applicationId">applicationId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#application_id OboToken#application_id}. |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.Initializer.parameter.comment">comment</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#comment OboToken#comment}. |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.Initializer.parameter.disableAutoscoping">disableAutoscoping</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#disable_autoscoping OboToken#disable_autoscoping}. |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#id OboToken#id}. |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.Initializer.parameter.lifetimeSeconds">lifetimeSeconds</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#lifetime_seconds OboToken#lifetime_seconds}. |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.Initializer.parameter.providerConfig">providerConfig</a></code> | <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenProviderConfig">OboTokenProviderConfig</a></code> | provider_config block. |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.Initializer.parameter.scopes">scopes</a></code> | <code>java.util.List<java.lang.String></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#scopes OboToken#scopes}. |
 
 ---
 
@@ -110,7 +114,7 @@ Must be unique amongst siblings in the same scope
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#application_id OboToken#application_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#application_id OboToken#application_id}.
 
 ---
 
@@ -118,7 +122,15 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#comment OboToken#comment}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#comment OboToken#comment}.
+
+---
+
+##### `disableAutoscoping`<sup>Optional</sup> <a name="disableAutoscoping" id="@cdktn/provider-databricks.oboToken.OboToken.Initializer.parameter.disableAutoscoping"></a>
+
+- *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#disable_autoscoping OboToken#disable_autoscoping}.
 
 ---
 
@@ -126,7 +138,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#id OboToken#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#id OboToken#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -137,7 +149,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#lifetime_seconds OboToken#lifetime_seconds}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#lifetime_seconds OboToken#lifetime_seconds}.
 
 ---
 
@@ -147,7 +159,15 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 provider_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#provider_config OboToken#provider_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#provider_config OboToken#provider_config}
+
+---
+
+##### `scopes`<sup>Optional</sup> <a name="scopes" id="@cdktn/provider-databricks.oboToken.OboToken.Initializer.parameter.scopes"></a>
+
+- *Type:* java.util.List<java.lang.String>
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#scopes OboToken#scopes}.
 
 ---
 
@@ -181,9 +201,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.moveToId">moveToId</a></code> | Moves this resource to the resource corresponding to "id". |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.putProviderConfig">putProviderConfig</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.resetComment">resetComment</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.resetDisableAutoscoping">resetDisableAutoscoping</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.resetId">resetId</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.resetLifetimeSeconds">resetLifetimeSeconds</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.resetProviderConfig">resetProviderConfig</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.resetScopes">resetScopes</a></code> | *No description.* |
 
 ---
 
@@ -516,6 +538,12 @@ public void putProviderConfig(OboTokenProviderConfig value)
 public void resetComment()
 ```
 
+##### `resetDisableAutoscoping` <a name="resetDisableAutoscoping" id="@cdktn/provider-databricks.oboToken.OboToken.resetDisableAutoscoping"></a>
+
+```java
+public void resetDisableAutoscoping()
+```
+
 ##### `resetId` <a name="resetId" id="@cdktn/provider-databricks.oboToken.OboToken.resetId"></a>
 
 ```java
@@ -532,6 +560,12 @@ public void resetLifetimeSeconds()
 
 ```java
 public void resetProviderConfig()
+```
+
+##### `resetScopes` <a name="resetScopes" id="@cdktn/provider-databricks.oboToken.OboToken.resetScopes"></a>
+
+```java
+public void resetScopes()
 ```
 
 #### Static Functions <a name="Static Functions" id="Static Functions"></a>
@@ -637,7 +671,7 @@ The construct id used in the generated config for the OboToken to import.
 
 The id of the existing OboToken that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -667,17 +701,22 @@ Refer to the {@link https://registry.terraform.io/providers/databricks/databrick
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.lifecycle">lifecycle</a></code> | <code>io.cdktn.cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.effectiveScopes">effectiveScopes</a></code> | <code>java.util.List<java.lang.String></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.providerConfig">providerConfig</a></code> | <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenProviderConfigOutputReference">OboTokenProviderConfigOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.tokenValue">tokenValue</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.applicationIdInput">applicationIdInput</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.commentInput">commentInput</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.disableAutoscopingInput">disableAutoscopingInput</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.idInput">idInput</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.lifetimeSecondsInput">lifetimeSecondsInput</a></code> | <code>java.lang.Number</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.providerConfigInput">providerConfigInput</a></code> | <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenProviderConfig">OboTokenProviderConfig</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.scopesInput">scopesInput</a></code> | <code>java.util.List<java.lang.String></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.applicationId">applicationId</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.comment">comment</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.disableAutoscoping">disableAutoscoping</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.id">id</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.lifetimeSeconds">lifetimeSeconds</a></code> | <code>java.lang.Number</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.scopes">scopes</a></code> | <code>java.util.List<java.lang.String></code> | *No description.* |
 
 ---
 
@@ -823,6 +862,16 @@ public java.util.List<FileProvisioner|LocalExecProvisioner|RemoteExecProvisioner
 
 ---
 
+##### `effectiveScopes`<sup>Required</sup> <a name="effectiveScopes" id="@cdktn/provider-databricks.oboToken.OboToken.property.effectiveScopes"></a>
+
+```java
+public java.util.List<java.lang.String> getEffectiveScopes();
+```
+
+- *Type:* java.util.List<java.lang.String>
+
+---
+
 ##### `providerConfig`<sup>Required</sup> <a name="providerConfig" id="@cdktn/provider-databricks.oboToken.OboToken.property.providerConfig"></a>
 
 ```java
@@ -863,6 +912,16 @@ public java.lang.String getCommentInput();
 
 ---
 
+##### `disableAutoscopingInput`<sup>Optional</sup> <a name="disableAutoscopingInput" id="@cdktn/provider-databricks.oboToken.OboToken.property.disableAutoscopingInput"></a>
+
+```java
+public java.lang.Boolean|IResolvable getDisableAutoscopingInput();
+```
+
+- *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
+
+---
+
 ##### `idInput`<sup>Optional</sup> <a name="idInput" id="@cdktn/provider-databricks.oboToken.OboToken.property.idInput"></a>
 
 ```java
@@ -893,6 +952,16 @@ public OboTokenProviderConfig getProviderConfigInput();
 
 ---
 
+##### `scopesInput`<sup>Optional</sup> <a name="scopesInput" id="@cdktn/provider-databricks.oboToken.OboToken.property.scopesInput"></a>
+
+```java
+public java.util.List<java.lang.String> getScopesInput();
+```
+
+- *Type:* java.util.List<java.lang.String>
+
+---
+
 ##### `applicationId`<sup>Required</sup> <a name="applicationId" id="@cdktn/provider-databricks.oboToken.OboToken.property.applicationId"></a>
 
 ```java
@@ -913,6 +982,16 @@ public java.lang.String getComment();
 
 ---
 
+##### `disableAutoscoping`<sup>Required</sup> <a name="disableAutoscoping" id="@cdktn/provider-databricks.oboToken.OboToken.property.disableAutoscoping"></a>
+
+```java
+public java.lang.Boolean|IResolvable getDisableAutoscoping();
+```
+
+- *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
+
+---
+
 ##### `id`<sup>Required</sup> <a name="id" id="@cdktn/provider-databricks.oboToken.OboToken.property.id"></a>
 
 ```java
@@ -930,6 +1009,16 @@ public java.lang.Number getLifetimeSeconds();
 ```
 
 - *Type:* java.lang.Number
+
+---
+
+##### `scopes`<sup>Required</sup> <a name="scopes" id="@cdktn/provider-databricks.oboToken.OboToken.property.scopes"></a>
+
+```java
+public java.util.List<java.lang.String> getScopes();
+```
+
+- *Type:* java.util.List<java.lang.String>
 
 ---
 
@@ -970,9 +1059,11 @@ OboTokenConfig.builder()
 //  .provisioners(java.util.List<FileProvisioner|LocalExecProvisioner|RemoteExecProvisioner>)
     .applicationId(java.lang.String)
 //  .comment(java.lang.String)
+//  .disableAutoscoping(java.lang.Boolean|IResolvable)
 //  .id(java.lang.String)
 //  .lifetimeSeconds(java.lang.Number)
 //  .providerConfig(OboTokenProviderConfig)
+//  .scopes(java.util.List<java.lang.String>)
     .build();
 ```
 
@@ -987,11 +1078,13 @@ OboTokenConfig.builder()
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenConfig.property.lifecycle">lifecycle</a></code> | <code>io.cdktn.cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenConfig.property.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenConfig.property.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
-| <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenConfig.property.applicationId">applicationId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#application_id OboToken#application_id}. |
-| <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenConfig.property.comment">comment</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#comment OboToken#comment}. |
-| <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#id OboToken#id}. |
-| <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenConfig.property.lifetimeSeconds">lifetimeSeconds</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#lifetime_seconds OboToken#lifetime_seconds}. |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenConfig.property.applicationId">applicationId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#application_id OboToken#application_id}. |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenConfig.property.comment">comment</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#comment OboToken#comment}. |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenConfig.property.disableAutoscoping">disableAutoscoping</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#disable_autoscoping OboToken#disable_autoscoping}. |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#id OboToken#id}. |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenConfig.property.lifetimeSeconds">lifetimeSeconds</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#lifetime_seconds OboToken#lifetime_seconds}. |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenConfig.property.providerConfig">providerConfig</a></code> | <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenProviderConfig">OboTokenProviderConfig</a></code> | provider_config block. |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenConfig.property.scopes">scopes</a></code> | <code>java.util.List<java.lang.String></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#scopes OboToken#scopes}. |
 
 ---
 
@@ -1073,7 +1166,7 @@ public java.lang.String getApplicationId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#application_id OboToken#application_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#application_id OboToken#application_id}.
 
 ---
 
@@ -1085,7 +1178,19 @@ public java.lang.String getComment();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#comment OboToken#comment}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#comment OboToken#comment}.
+
+---
+
+##### `disableAutoscoping`<sup>Optional</sup> <a name="disableAutoscoping" id="@cdktn/provider-databricks.oboToken.OboTokenConfig.property.disableAutoscoping"></a>
+
+```java
+public java.lang.Boolean|IResolvable getDisableAutoscoping();
+```
+
+- *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#disable_autoscoping OboToken#disable_autoscoping}.
 
 ---
 
@@ -1097,7 +1202,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#id OboToken#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#id OboToken#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1112,7 +1217,7 @@ public java.lang.Number getLifetimeSeconds();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#lifetime_seconds OboToken#lifetime_seconds}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#lifetime_seconds OboToken#lifetime_seconds}.
 
 ---
 
@@ -1126,7 +1231,19 @@ public OboTokenProviderConfig getProviderConfig();
 
 provider_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#provider_config OboToken#provider_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#provider_config OboToken#provider_config}
+
+---
+
+##### `scopes`<sup>Optional</sup> <a name="scopes" id="@cdktn/provider-databricks.oboToken.OboTokenConfig.property.scopes"></a>
+
+```java
+public java.util.List<java.lang.String> getScopes();
+```
+
+- *Type:* java.util.List<java.lang.String>
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#scopes OboToken#scopes}.
 
 ---
 
@@ -1146,7 +1263,7 @@ OboTokenProviderConfig.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenProviderConfig.property.workspaceId">workspaceId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#workspace_id OboToken#workspace_id}. |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenProviderConfig.property.workspaceId">workspaceId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#workspace_id OboToken#workspace_id}. |
 
 ---
 
@@ -1158,7 +1275,7 @@ public java.lang.String getWorkspaceId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#workspace_id OboToken#workspace_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#workspace_id OboToken#workspace_id}.
 
 ---
 

@@ -4,7 +4,7 @@
 
 ### OboToken <a name="OboToken" id="@cdktn/provider-databricks.oboToken.OboToken"></a>
 
-Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token databricks_obo_token}.
+Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token databricks_obo_token}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.oboToken.OboToken.Initializer"></a>
 
@@ -23,9 +23,11 @@ oboToken.OboToken(
   provisioners: typing.List[FileProvisioner | LocalExecProvisioner | RemoteExecProvisioner] = None,
   application_id: str,
   comment: str = None,
+  disable_autoscoping: bool | IResolvable = None,
   id: str = None,
   lifetime_seconds: typing.Union[int, float] = None,
-  provider_config: OboTokenProviderConfig = None
+  provider_config: OboTokenProviderConfig = None,
+  scopes: typing.List[str] = None
 )
 ```
 
@@ -40,11 +42,13 @@ oboToken.OboToken(
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.Initializer.parameter.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.Initializer.parameter.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.Initializer.parameter.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.Initializer.parameter.applicationId">application_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#application_id OboToken#application_id}. |
-| <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.Initializer.parameter.comment">comment</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#comment OboToken#comment}. |
-| <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#id OboToken#id}. |
-| <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.Initializer.parameter.lifetimeSeconds">lifetime_seconds</a></code> | <code>typing.Union[int, float]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#lifetime_seconds OboToken#lifetime_seconds}. |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.Initializer.parameter.applicationId">application_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#application_id OboToken#application_id}. |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.Initializer.parameter.comment">comment</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#comment OboToken#comment}. |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.Initializer.parameter.disableAutoscoping">disable_autoscoping</a></code> | <code>bool \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#disable_autoscoping OboToken#disable_autoscoping}. |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#id OboToken#id}. |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.Initializer.parameter.lifetimeSeconds">lifetime_seconds</a></code> | <code>typing.Union[int, float]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#lifetime_seconds OboToken#lifetime_seconds}. |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.Initializer.parameter.providerConfig">provider_config</a></code> | <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenProviderConfig">OboTokenProviderConfig</a></code> | provider_config block. |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.Initializer.parameter.scopes">scopes</a></code> | <code>typing.List[str]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#scopes OboToken#scopes}. |
 
 ---
 
@@ -112,7 +116,7 @@ Must be unique amongst siblings in the same scope
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#application_id OboToken#application_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#application_id OboToken#application_id}.
 
 ---
 
@@ -120,7 +124,15 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#comment OboToken#comment}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#comment OboToken#comment}.
+
+---
+
+##### `disable_autoscoping`<sup>Optional</sup> <a name="disable_autoscoping" id="@cdktn/provider-databricks.oboToken.OboToken.Initializer.parameter.disableAutoscoping"></a>
+
+- *Type:* bool | cdktn.IResolvable
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#disable_autoscoping OboToken#disable_autoscoping}.
 
 ---
 
@@ -128,7 +140,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#id OboToken#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#id OboToken#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -139,7 +151,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 - *Type:* typing.Union[int, float]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#lifetime_seconds OboToken#lifetime_seconds}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#lifetime_seconds OboToken#lifetime_seconds}.
 
 ---
 
@@ -149,7 +161,15 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 provider_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#provider_config OboToken#provider_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#provider_config OboToken#provider_config}
+
+---
+
+##### `scopes`<sup>Optional</sup> <a name="scopes" id="@cdktn/provider-databricks.oboToken.OboToken.Initializer.parameter.scopes"></a>
+
+- *Type:* typing.List[str]
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#scopes OboToken#scopes}.
 
 ---
 
@@ -183,9 +203,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.moveToId">move_to_id</a></code> | Moves this resource to the resource corresponding to "id". |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.putProviderConfig">put_provider_config</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.resetComment">reset_comment</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.resetDisableAutoscoping">reset_disable_autoscoping</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.resetId">reset_id</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.resetLifetimeSeconds">reset_lifetime_seconds</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.resetProviderConfig">reset_provider_config</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.resetScopes">reset_scopes</a></code> | *No description.* |
 
 ---
 
@@ -549,7 +571,7 @@ def put_provider_config(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#workspace_id OboToken#workspace_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#workspace_id OboToken#workspace_id}.
 
 ---
 
@@ -557,6 +579,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 ```python
 def reset_comment() -> None
+```
+
+##### `reset_disable_autoscoping` <a name="reset_disable_autoscoping" id="@cdktn/provider-databricks.oboToken.OboToken.resetDisableAutoscoping"></a>
+
+```python
+def reset_disable_autoscoping() -> None
 ```
 
 ##### `reset_id` <a name="reset_id" id="@cdktn/provider-databricks.oboToken.OboToken.resetId"></a>
@@ -575,6 +603,12 @@ def reset_lifetime_seconds() -> None
 
 ```python
 def reset_provider_config() -> None
+```
+
+##### `reset_scopes` <a name="reset_scopes" id="@cdktn/provider-databricks.oboToken.OboToken.resetScopes"></a>
+
+```python
+def reset_scopes() -> None
 ```
 
 #### Static Functions <a name="Static Functions" id="Static Functions"></a>
@@ -691,7 +725,7 @@ The construct id used in the generated config for the OboToken to import.
 
 The id of the existing OboToken that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -721,17 +755,22 @@ Refer to the {@link https://registry.terraform.io/providers/databricks/databrick
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.effectiveScopes">effective_scopes</a></code> | <code>typing.List[str]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.providerConfig">provider_config</a></code> | <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenProviderConfigOutputReference">OboTokenProviderConfigOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.tokenValue">token_value</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.applicationIdInput">application_id_input</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.commentInput">comment_input</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.disableAutoscopingInput">disable_autoscoping_input</a></code> | <code>bool \| cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.idInput">id_input</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.lifetimeSecondsInput">lifetime_seconds_input</a></code> | <code>typing.Union[int, float]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.providerConfigInput">provider_config_input</a></code> | <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenProviderConfig">OboTokenProviderConfig</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.scopesInput">scopes_input</a></code> | <code>typing.List[str]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.applicationId">application_id</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.comment">comment</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.disableAutoscoping">disable_autoscoping</a></code> | <code>bool \| cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.id">id</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.lifetimeSeconds">lifetime_seconds</a></code> | <code>typing.Union[int, float]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboToken.property.scopes">scopes</a></code> | <code>typing.List[str]</code> | *No description.* |
 
 ---
 
@@ -877,6 +916,16 @@ provisioners: typing.List[FileProvisioner | LocalExecProvisioner | RemoteExecPro
 
 ---
 
+##### `effective_scopes`<sup>Required</sup> <a name="effective_scopes" id="@cdktn/provider-databricks.oboToken.OboToken.property.effectiveScopes"></a>
+
+```python
+effective_scopes: typing.List[str]
+```
+
+- *Type:* typing.List[str]
+
+---
+
 ##### `provider_config`<sup>Required</sup> <a name="provider_config" id="@cdktn/provider-databricks.oboToken.OboToken.property.providerConfig"></a>
 
 ```python
@@ -917,6 +966,16 @@ comment_input: str
 
 ---
 
+##### `disable_autoscoping_input`<sup>Optional</sup> <a name="disable_autoscoping_input" id="@cdktn/provider-databricks.oboToken.OboToken.property.disableAutoscopingInput"></a>
+
+```python
+disable_autoscoping_input: bool | IResolvable
+```
+
+- *Type:* bool | cdktn.IResolvable
+
+---
+
 ##### `id_input`<sup>Optional</sup> <a name="id_input" id="@cdktn/provider-databricks.oboToken.OboToken.property.idInput"></a>
 
 ```python
@@ -947,6 +1006,16 @@ provider_config_input: OboTokenProviderConfig
 
 ---
 
+##### `scopes_input`<sup>Optional</sup> <a name="scopes_input" id="@cdktn/provider-databricks.oboToken.OboToken.property.scopesInput"></a>
+
+```python
+scopes_input: typing.List[str]
+```
+
+- *Type:* typing.List[str]
+
+---
+
 ##### `application_id`<sup>Required</sup> <a name="application_id" id="@cdktn/provider-databricks.oboToken.OboToken.property.applicationId"></a>
 
 ```python
@@ -967,6 +1036,16 @@ comment: str
 
 ---
 
+##### `disable_autoscoping`<sup>Required</sup> <a name="disable_autoscoping" id="@cdktn/provider-databricks.oboToken.OboToken.property.disableAutoscoping"></a>
+
+```python
+disable_autoscoping: bool | IResolvable
+```
+
+- *Type:* bool | cdktn.IResolvable
+
+---
+
 ##### `id`<sup>Required</sup> <a name="id" id="@cdktn/provider-databricks.oboToken.OboToken.property.id"></a>
 
 ```python
@@ -984,6 +1063,16 @@ lifetime_seconds: typing.Union[int, float]
 ```
 
 - *Type:* typing.Union[int, float]
+
+---
+
+##### `scopes`<sup>Required</sup> <a name="scopes" id="@cdktn/provider-databricks.oboToken.OboToken.property.scopes"></a>
+
+```python
+scopes: typing.List[str]
+```
+
+- *Type:* typing.List[str]
 
 ---
 
@@ -1024,9 +1113,11 @@ oboToken.OboTokenConfig(
   provisioners: typing.List[FileProvisioner | LocalExecProvisioner | RemoteExecProvisioner] = None,
   application_id: str,
   comment: str = None,
+  disable_autoscoping: bool | IResolvable = None,
   id: str = None,
   lifetime_seconds: typing.Union[int, float] = None,
-  provider_config: OboTokenProviderConfig = None
+  provider_config: OboTokenProviderConfig = None,
+  scopes: typing.List[str] = None
 )
 ```
 
@@ -1041,11 +1132,13 @@ oboToken.OboTokenConfig(
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenConfig.property.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenConfig.property.applicationId">application_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#application_id OboToken#application_id}. |
-| <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenConfig.property.comment">comment</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#comment OboToken#comment}. |
-| <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#id OboToken#id}. |
-| <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenConfig.property.lifetimeSeconds">lifetime_seconds</a></code> | <code>typing.Union[int, float]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#lifetime_seconds OboToken#lifetime_seconds}. |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenConfig.property.applicationId">application_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#application_id OboToken#application_id}. |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenConfig.property.comment">comment</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#comment OboToken#comment}. |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenConfig.property.disableAutoscoping">disable_autoscoping</a></code> | <code>bool \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#disable_autoscoping OboToken#disable_autoscoping}. |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#id OboToken#id}. |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenConfig.property.lifetimeSeconds">lifetime_seconds</a></code> | <code>typing.Union[int, float]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#lifetime_seconds OboToken#lifetime_seconds}. |
 | <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenConfig.property.providerConfig">provider_config</a></code> | <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenProviderConfig">OboTokenProviderConfig</a></code> | provider_config block. |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenConfig.property.scopes">scopes</a></code> | <code>typing.List[str]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#scopes OboToken#scopes}. |
 
 ---
 
@@ -1127,7 +1220,7 @@ application_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#application_id OboToken#application_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#application_id OboToken#application_id}.
 
 ---
 
@@ -1139,7 +1232,19 @@ comment: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#comment OboToken#comment}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#comment OboToken#comment}.
+
+---
+
+##### `disable_autoscoping`<sup>Optional</sup> <a name="disable_autoscoping" id="@cdktn/provider-databricks.oboToken.OboTokenConfig.property.disableAutoscoping"></a>
+
+```python
+disable_autoscoping: bool | IResolvable
+```
+
+- *Type:* bool | cdktn.IResolvable
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#disable_autoscoping OboToken#disable_autoscoping}.
 
 ---
 
@@ -1151,7 +1256,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#id OboToken#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#id OboToken#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1166,7 +1271,7 @@ lifetime_seconds: typing.Union[int, float]
 
 - *Type:* typing.Union[int, float]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#lifetime_seconds OboToken#lifetime_seconds}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#lifetime_seconds OboToken#lifetime_seconds}.
 
 ---
 
@@ -1180,7 +1285,19 @@ provider_config: OboTokenProviderConfig
 
 provider_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#provider_config OboToken#provider_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#provider_config OboToken#provider_config}
+
+---
+
+##### `scopes`<sup>Optional</sup> <a name="scopes" id="@cdktn/provider-databricks.oboToken.OboTokenConfig.property.scopes"></a>
+
+```python
+scopes: typing.List[str]
+```
+
+- *Type:* typing.List[str]
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#scopes OboToken#scopes}.
 
 ---
 
@@ -1200,7 +1317,7 @@ oboToken.OboTokenProviderConfig(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenProviderConfig.property.workspaceId">workspace_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#workspace_id OboToken#workspace_id}. |
+| <code><a href="#@cdktn/provider-databricks.oboToken.OboTokenProviderConfig.property.workspaceId">workspace_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#workspace_id OboToken#workspace_id}. |
 
 ---
 
@@ -1212,7 +1329,7 @@ workspace_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token#workspace_id OboToken#workspace_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token#workspace_id OboToken#workspace_id}.
 
 ---
 

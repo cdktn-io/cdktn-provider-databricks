@@ -4,7 +4,7 @@
 
 ### Schema <a name="Schema" id="@cdktn/provider-databricks.schema.Schema"></a>
 
-Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/schema databricks_schema}.
+Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/schema databricks_schema}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.schema.Schema.Initializer"></a>
 
@@ -75,6 +75,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-databricks.schema.Schema.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
 | <code><a href="#@cdktn/provider-databricks.schema.Schema.moveToId">MoveToId</a></code> | Moves this resource to the resource corresponding to "id". |
 | <code><a href="#@cdktn/provider-databricks.schema.Schema.putProviderConfig">PutProviderConfig</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.schema.Schema.putSecretStorage">PutSecretStorage</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.schema.Schema.resetComment">ResetComment</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.schema.Schema.resetEnablePredictiveOptimization">ResetEnablePredictiveOptimization</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.schema.Schema.resetForceDestroy">ResetForceDestroy</a></code> | *No description.* |
@@ -83,6 +84,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-databricks.schema.Schema.resetOwner">ResetOwner</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.schema.Schema.resetProperties">ResetProperties</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.schema.Schema.resetProviderConfig">ResetProviderConfig</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.schema.Schema.resetSecretStorage">ResetSecretStorage</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.schema.Schema.resetStorageRoot">ResetStorageRoot</a></code> | *No description.* |
 
 ---
@@ -408,6 +410,18 @@ private void PutProviderConfig(SchemaProviderConfig Value)
 
 ---
 
+##### `PutSecretStorage` <a name="PutSecretStorage" id="@cdktn/provider-databricks.schema.Schema.putSecretStorage"></a>
+
+```csharp
+private void PutSecretStorage(SchemaSecretStorage Value)
+```
+
+###### `Value`<sup>Required</sup> <a name="Value" id="@cdktn/provider-databricks.schema.Schema.putSecretStorage.parameter.value"></a>
+
+- *Type:* <a href="#@cdktn/provider-databricks.schema.SchemaSecretStorage">SchemaSecretStorage</a>
+
+---
+
 ##### `ResetComment` <a name="ResetComment" id="@cdktn/provider-databricks.schema.Schema.resetComment"></a>
 
 ```csharp
@@ -454,6 +468,12 @@ private void ResetProperties()
 
 ```csharp
 private void ResetProviderConfig()
+```
+
+##### `ResetSecretStorage` <a name="ResetSecretStorage" id="@cdktn/provider-databricks.schema.Schema.resetSecretStorage"></a>
+
+```csharp
+private void ResetSecretStorage()
 ```
 
 ##### `ResetStorageRoot` <a name="ResetStorageRoot" id="@cdktn/provider-databricks.schema.Schema.resetStorageRoot"></a>
@@ -565,7 +585,7 @@ The construct id used in the generated config for the Schema to import.
 
 The id of the existing Schema that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/schema#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/schema#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -597,6 +617,7 @@ Refer to the {@link https://registry.terraform.io/providers/databricks/databrick
 | <code><a href="#@cdktn/provider-databricks.schema.Schema.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.schema.Schema.property.providerConfig">ProviderConfig</a></code> | <code><a href="#@cdktn/provider-databricks.schema.SchemaProviderConfigOutputReference">SchemaProviderConfigOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.schema.Schema.property.schemaId">SchemaId</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.schema.Schema.property.secretStorage">SecretStorage</a></code> | <code><a href="#@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference">SchemaSecretStorageOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.schema.Schema.property.catalogNameInput">CatalogNameInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.schema.Schema.property.commentInput">CommentInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.schema.Schema.property.enablePredictiveOptimizationInput">EnablePredictiveOptimizationInput</a></code> | <code>string</code> | *No description.* |
@@ -607,6 +628,7 @@ Refer to the {@link https://registry.terraform.io/providers/databricks/databrick
 | <code><a href="#@cdktn/provider-databricks.schema.Schema.property.ownerInput">OwnerInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.schema.Schema.property.propertiesInput">PropertiesInput</a></code> | <code>System.Collections.Generic.IDictionary<string, string></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.schema.Schema.property.providerConfigInput">ProviderConfigInput</a></code> | <code><a href="#@cdktn/provider-databricks.schema.SchemaProviderConfig">SchemaProviderConfig</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.schema.Schema.property.secretStorageInput">SecretStorageInput</a></code> | <code><a href="#@cdktn/provider-databricks.schema.SchemaSecretStorage">SchemaSecretStorage</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.schema.Schema.property.storageRootInput">StorageRootInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.schema.Schema.property.catalogName">CatalogName</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.schema.Schema.property.comment">Comment</a></code> | <code>string</code> | *No description.* |
@@ -783,6 +805,16 @@ public string SchemaId { get; }
 
 ---
 
+##### `SecretStorage`<sup>Required</sup> <a name="SecretStorage" id="@cdktn/provider-databricks.schema.Schema.property.secretStorage"></a>
+
+```csharp
+public SchemaSecretStorageOutputReference SecretStorage { get; }
+```
+
+- *Type:* <a href="#@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference">SchemaSecretStorageOutputReference</a>
+
+---
+
 ##### `CatalogNameInput`<sup>Optional</sup> <a name="CatalogNameInput" id="@cdktn/provider-databricks.schema.Schema.property.catalogNameInput"></a>
 
 ```csharp
@@ -880,6 +912,16 @@ public SchemaProviderConfig ProviderConfigInput { get; }
 ```
 
 - *Type:* <a href="#@cdktn/provider-databricks.schema.SchemaProviderConfig">SchemaProviderConfig</a>
+
+---
+
+##### `SecretStorageInput`<sup>Optional</sup> <a name="SecretStorageInput" id="@cdktn/provider-databricks.schema.Schema.property.secretStorageInput"></a>
+
+```csharp
+public SchemaSecretStorage SecretStorageInput { get; }
+```
+
+- *Type:* <a href="#@cdktn/provider-databricks.schema.SchemaSecretStorage">SchemaSecretStorage</a>
 
 ---
 
@@ -1038,6 +1080,7 @@ new SchemaConfig {
     string Owner = null,
     System.Collections.Generic.IDictionary<string, string> Properties = null,
     SchemaProviderConfig ProviderConfig = null,
+    SchemaSecretStorage SecretStorage = null,
     string StorageRoot = null
 };
 ```
@@ -1053,17 +1096,18 @@ new SchemaConfig {
 | <code><a href="#@cdktn/provider-databricks.schema.SchemaConfig.property.lifecycle">Lifecycle</a></code> | <code>Io.Cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.schema.SchemaConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.schema.SchemaConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-databricks.schema.SchemaConfig.property.catalogName">CatalogName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/schema#catalog_name Schema#catalog_name}. |
-| <code><a href="#@cdktn/provider-databricks.schema.SchemaConfig.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/schema#name Schema#name}. |
-| <code><a href="#@cdktn/provider-databricks.schema.SchemaConfig.property.comment">Comment</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/schema#comment Schema#comment}. |
-| <code><a href="#@cdktn/provider-databricks.schema.SchemaConfig.property.enablePredictiveOptimization">EnablePredictiveOptimization</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/schema#enable_predictive_optimization Schema#enable_predictive_optimization}. |
-| <code><a href="#@cdktn/provider-databricks.schema.SchemaConfig.property.forceDestroy">ForceDestroy</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/schema#force_destroy Schema#force_destroy}. |
-| <code><a href="#@cdktn/provider-databricks.schema.SchemaConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/schema#id Schema#id}. |
-| <code><a href="#@cdktn/provider-databricks.schema.SchemaConfig.property.metastoreId">MetastoreId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/schema#metastore_id Schema#metastore_id}. |
-| <code><a href="#@cdktn/provider-databricks.schema.SchemaConfig.property.owner">Owner</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/schema#owner Schema#owner}. |
-| <code><a href="#@cdktn/provider-databricks.schema.SchemaConfig.property.properties">Properties</a></code> | <code>System.Collections.Generic.IDictionary<string, string></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/schema#properties Schema#properties}. |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaConfig.property.catalogName">CatalogName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/schema#catalog_name Schema#catalog_name}. |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaConfig.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/schema#name Schema#name}. |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaConfig.property.comment">Comment</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/schema#comment Schema#comment}. |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaConfig.property.enablePredictiveOptimization">EnablePredictiveOptimization</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/schema#enable_predictive_optimization Schema#enable_predictive_optimization}. |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaConfig.property.forceDestroy">ForceDestroy</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/schema#force_destroy Schema#force_destroy}. |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/schema#id Schema#id}. |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaConfig.property.metastoreId">MetastoreId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/schema#metastore_id Schema#metastore_id}. |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaConfig.property.owner">Owner</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/schema#owner Schema#owner}. |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaConfig.property.properties">Properties</a></code> | <code>System.Collections.Generic.IDictionary<string, string></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/schema#properties Schema#properties}. |
 | <code><a href="#@cdktn/provider-databricks.schema.SchemaConfig.property.providerConfig">ProviderConfig</a></code> | <code><a href="#@cdktn/provider-databricks.schema.SchemaProviderConfig">SchemaProviderConfig</a></code> | provider_config block. |
-| <code><a href="#@cdktn/provider-databricks.schema.SchemaConfig.property.storageRoot">StorageRoot</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/schema#storage_root Schema#storage_root}. |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaConfig.property.secretStorage">SecretStorage</a></code> | <code><a href="#@cdktn/provider-databricks.schema.SchemaSecretStorage">SchemaSecretStorage</a></code> | secret_storage block. |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaConfig.property.storageRoot">StorageRoot</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/schema#storage_root Schema#storage_root}. |
 
 ---
 
@@ -1145,7 +1189,7 @@ public string CatalogName { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/schema#catalog_name Schema#catalog_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/schema#catalog_name Schema#catalog_name}.
 
 ---
 
@@ -1157,7 +1201,7 @@ public string Name { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/schema#name Schema#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/schema#name Schema#name}.
 
 ---
 
@@ -1169,7 +1213,7 @@ public string Comment { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/schema#comment Schema#comment}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/schema#comment Schema#comment}.
 
 ---
 
@@ -1181,7 +1225,7 @@ public string EnablePredictiveOptimization { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/schema#enable_predictive_optimization Schema#enable_predictive_optimization}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/schema#enable_predictive_optimization Schema#enable_predictive_optimization}.
 
 ---
 
@@ -1193,7 +1237,7 @@ public bool|IResolvable ForceDestroy { get; set; }
 
 - *Type:* bool|Io.Cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/schema#force_destroy Schema#force_destroy}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/schema#force_destroy Schema#force_destroy}.
 
 ---
 
@@ -1205,7 +1249,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/schema#id Schema#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/schema#id Schema#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1220,7 +1264,7 @@ public string MetastoreId { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/schema#metastore_id Schema#metastore_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/schema#metastore_id Schema#metastore_id}.
 
 ---
 
@@ -1232,7 +1276,7 @@ public string Owner { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/schema#owner Schema#owner}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/schema#owner Schema#owner}.
 
 ---
 
@@ -1244,7 +1288,7 @@ public System.Collections.Generic.IDictionary<string, string> Properties { get; 
 
 - *Type:* System.Collections.Generic.IDictionary<string, string>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/schema#properties Schema#properties}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/schema#properties Schema#properties}.
 
 ---
 
@@ -1258,7 +1302,21 @@ public SchemaProviderConfig ProviderConfig { get; set; }
 
 provider_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/schema#provider_config Schema#provider_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/schema#provider_config Schema#provider_config}
+
+---
+
+##### `SecretStorage`<sup>Optional</sup> <a name="SecretStorage" id="@cdktn/provider-databricks.schema.SchemaConfig.property.secretStorage"></a>
+
+```csharp
+public SchemaSecretStorage SecretStorage { get; set; }
+```
+
+- *Type:* <a href="#@cdktn/provider-databricks.schema.SchemaSecretStorage">SchemaSecretStorage</a>
+
+secret_storage block.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/schema#secret_storage Schema#secret_storage}
 
 ---
 
@@ -1270,7 +1328,7 @@ public string StorageRoot { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/schema#storage_root Schema#storage_root}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/schema#storage_root Schema#storage_root}.
 
 ---
 
@@ -1290,7 +1348,7 @@ new SchemaProviderConfig {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.schema.SchemaProviderConfig.property.workspaceId">WorkspaceId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/schema#workspace_id Schema#workspace_id}. |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaProviderConfig.property.workspaceId">WorkspaceId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/schema#workspace_id Schema#workspace_id}. |
 
 ---
 
@@ -1302,7 +1360,53 @@ public string WorkspaceId { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/schema#workspace_id Schema#workspace_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/schema#workspace_id Schema#workspace_id}.
+
+---
+
+### SchemaSecretStorage <a name="SchemaSecretStorage" id="@cdktn/provider-databricks.schema.SchemaSecretStorage"></a>
+
+#### Initializer <a name="Initializer" id="@cdktn/provider-databricks.schema.SchemaSecretStorage.Initializer"></a>
+
+```csharp
+using Io.Cdktn.Providers.Databricks;
+
+new SchemaSecretStorage {
+    string StorageType,
+    string ConnectionName = null
+};
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaSecretStorage.property.storageType">StorageType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/schema#storage_type Schema#storage_type}. |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaSecretStorage.property.connectionName">ConnectionName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/schema#connection_name Schema#connection_name}. |
+
+---
+
+##### `StorageType`<sup>Required</sup> <a name="StorageType" id="@cdktn/provider-databricks.schema.SchemaSecretStorage.property.storageType"></a>
+
+```csharp
+public string StorageType { get; set; }
+```
+
+- *Type:* string
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/schema#storage_type Schema#storage_type}.
+
+---
+
+##### `ConnectionName`<sup>Optional</sup> <a name="ConnectionName" id="@cdktn/provider-databricks.schema.SchemaSecretStorage.property.connectionName"></a>
+
+```csharp
+public string ConnectionName { get; set; }
+```
+
+- *Type:* string
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/schema#connection_name Schema#connection_name}.
 
 ---
 
@@ -1582,6 +1686,306 @@ public SchemaProviderConfig InternalValue { get; }
 ```
 
 - *Type:* <a href="#@cdktn/provider-databricks.schema.SchemaProviderConfig">SchemaProviderConfig</a>
+
+---
+
+
+### SchemaSecretStorageOutputReference <a name="SchemaSecretStorageOutputReference" id="@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.Initializer"></a>
+
+```csharp
+using Io.Cdktn.Providers.Databricks;
+
+new SchemaSecretStorageOutputReference(IInterpolatingParent TerraformResource, string TerraformAttribute);
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
+
+---
+
+##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.Initializer.parameter.terraformResource"></a>
+
+- *Type:* Io.Cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.resetConnectionName">ResetConnectionName</a></code> | *No description.* |
+
+---
+
+##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.computeFqn"></a>
+
+```csharp
+private string ComputeFqn()
+```
+
+##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.getAnyMapAttribute"></a>
+
+```csharp
+private System.Collections.Generic.IDictionary<string, object> GetAnyMapAttribute(string TerraformAttribute)
+```
+
+###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.getBooleanAttribute"></a>
+
+```csharp
+private IResolvable GetBooleanAttribute(string TerraformAttribute)
+```
+
+###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.getBooleanMapAttribute"></a>
+
+```csharp
+private System.Collections.Generic.IDictionary<string, bool> GetBooleanMapAttribute(string TerraformAttribute)
+```
+
+###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.getListAttribute"></a>
+
+```csharp
+private string[] GetListAttribute(string TerraformAttribute)
+```
+
+###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.getListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.getNumberAttribute"></a>
+
+```csharp
+private double GetNumberAttribute(string TerraformAttribute)
+```
+
+###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.getNumberListAttribute"></a>
+
+```csharp
+private double[] GetNumberListAttribute(string TerraformAttribute)
+```
+
+###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.getNumberMapAttribute"></a>
+
+```csharp
+private System.Collections.Generic.IDictionary<string, double> GetNumberMapAttribute(string TerraformAttribute)
+```
+
+###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.getStringAttribute"></a>
+
+```csharp
+private string GetStringAttribute(string TerraformAttribute)
+```
+
+###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.getStringMapAttribute"></a>
+
+```csharp
+private System.Collections.Generic.IDictionary<string, string> GetStringMapAttribute(string TerraformAttribute)
+```
+
+###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.interpolationForAttribute"></a>
+
+```csharp
+private IResolvable InterpolationForAttribute(string Property)
+```
+
+###### `Property`<sup>Required</sup> <a name="Property" id="@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.interpolationForAttribute.parameter.property"></a>
+
+- *Type:* string
+
+---
+
+##### `Resolve` <a name="Resolve" id="@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.resolve"></a>
+
+```csharp
+private object Resolve(IResolveContext Context)
+```
+
+Produce the Token's value at resolution time.
+
+###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.resolve.parameter._context"></a>
+
+- *Type:* Io.Cdktn.IResolveContext
+
+---
+
+##### `ToString` <a name="ToString" id="@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.toString"></a>
+
+```csharp
+private string ToString()
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+##### `ResetConnectionName` <a name="ResetConnectionName" id="@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.resetConnectionName"></a>
+
+```csharp
+private void ResetConnectionName()
+```
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.property.connectionNameInput">ConnectionNameInput</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.property.storageTypeInput">StorageTypeInput</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.property.connectionName">ConnectionName</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.property.storageType">StorageType</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.property.internalValue">InternalValue</a></code> | <code><a href="#@cdktn/provider-databricks.schema.SchemaSecretStorage">SchemaSecretStorage</a></code> | *No description.* |
+
+---
+
+##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.property.creationStack"></a>
+
+```csharp
+public string[] CreationStack { get; }
+```
+
+- *Type:* string[]
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.property.fqn"></a>
+
+```csharp
+public string Fqn { get; }
+```
+
+- *Type:* string
+
+---
+
+##### `ConnectionNameInput`<sup>Optional</sup> <a name="ConnectionNameInput" id="@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.property.connectionNameInput"></a>
+
+```csharp
+public string ConnectionNameInput { get; }
+```
+
+- *Type:* string
+
+---
+
+##### `StorageTypeInput`<sup>Optional</sup> <a name="StorageTypeInput" id="@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.property.storageTypeInput"></a>
+
+```csharp
+public string StorageTypeInput { get; }
+```
+
+- *Type:* string
+
+---
+
+##### `ConnectionName`<sup>Required</sup> <a name="ConnectionName" id="@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.property.connectionName"></a>
+
+```csharp
+public string ConnectionName { get; }
+```
+
+- *Type:* string
+
+---
+
+##### `StorageType`<sup>Required</sup> <a name="StorageType" id="@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.property.storageType"></a>
+
+```csharp
+public string StorageType { get; }
+```
+
+- *Type:* string
+
+---
+
+##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-databricks.schema.SchemaSecretStorageOutputReference.property.internalValue"></a>
+
+```csharp
+public SchemaSecretStorage InternalValue { get; }
+```
+
+- *Type:* <a href="#@cdktn/provider-databricks.schema.SchemaSecretStorage">SchemaSecretStorage</a>
 
 ---
 

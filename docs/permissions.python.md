@@ -4,7 +4,7 @@
 
 ### Permissions <a name="Permissions" id="@cdktn/provider-databricks.permissions.Permissions"></a>
 
-Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions databricks_permissions}.
+Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions databricks_permissions}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.permissions.Permissions.Initializer"></a>
 
@@ -27,9 +27,12 @@ permissions.Permissions(
   authorization: str = None,
   cluster_id: str = None,
   cluster_policy_id: str = None,
+  compute_policy_id: str = None,
   dashboard_id: str = None,
   database_instance_name: str = None,
   database_project_name: str = None,
+  default_compute_policy: str = None,
+  default_serverless_compute: str = None,
   directory_id: str = None,
   directory_path: str = None,
   experiment_id: str = None,
@@ -45,6 +48,7 @@ permissions.Permissions(
   registered_model_id: str = None,
   repo_id: str = None,
   repo_path: str = None,
+  serverless_compute_id: str = None,
   serving_endpoint_id: str = None,
   sql_alert_id: str = None,
   sql_dashboard_id: str = None,
@@ -69,38 +73,42 @@ permissions.Permissions(
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.accessControl">access_control</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-databricks.permissions.PermissionsAccessControl">PermissionsAccessControl</a>]</code> | access_control block. |
-| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.alertV2Id">alert_v2_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#alert_v2_id Permissions#alert_v2_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.appName">app_name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#app_name Permissions#app_name}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.authorization">authorization</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#authorization Permissions#authorization}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.clusterId">cluster_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#cluster_id Permissions#cluster_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.clusterPolicyId">cluster_policy_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#cluster_policy_id Permissions#cluster_policy_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.dashboardId">dashboard_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#dashboard_id Permissions#dashboard_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.databaseInstanceName">database_instance_name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#database_instance_name Permissions#database_instance_name}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.databaseProjectName">database_project_name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#database_project_name Permissions#database_project_name}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.directoryId">directory_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#directory_id Permissions#directory_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.directoryPath">directory_path</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#directory_path Permissions#directory_path}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.experimentId">experiment_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#experiment_id Permissions#experiment_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#id Permissions#id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.instancePoolId">instance_pool_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#instance_pool_id Permissions#instance_pool_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.jobId">job_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#job_id Permissions#job_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.knowledgeAssistantId">knowledge_assistant_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#knowledge_assistant_id Permissions#knowledge_assistant_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.notebookId">notebook_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#notebook_id Permissions#notebook_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.notebookPath">notebook_path</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#notebook_path Permissions#notebook_path}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.objectType">object_type</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#object_type Permissions#object_type}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.pipelineId">pipeline_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#pipeline_id Permissions#pipeline_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.alertV2Id">alert_v2_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#alert_v2_id Permissions#alert_v2_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.appName">app_name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#app_name Permissions#app_name}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.authorization">authorization</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#authorization Permissions#authorization}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.clusterId">cluster_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#cluster_id Permissions#cluster_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.clusterPolicyId">cluster_policy_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#cluster_policy_id Permissions#cluster_policy_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.computePolicyId">compute_policy_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#compute_policy_id Permissions#compute_policy_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.dashboardId">dashboard_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#dashboard_id Permissions#dashboard_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.databaseInstanceName">database_instance_name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#database_instance_name Permissions#database_instance_name}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.databaseProjectName">database_project_name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#database_project_name Permissions#database_project_name}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.defaultComputePolicy">default_compute_policy</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#default_compute_policy Permissions#default_compute_policy}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.defaultServerlessCompute">default_serverless_compute</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#default_serverless_compute Permissions#default_serverless_compute}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.directoryId">directory_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#directory_id Permissions#directory_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.directoryPath">directory_path</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#directory_path Permissions#directory_path}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.experimentId">experiment_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#experiment_id Permissions#experiment_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#id Permissions#id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.instancePoolId">instance_pool_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#instance_pool_id Permissions#instance_pool_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.jobId">job_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#job_id Permissions#job_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.knowledgeAssistantId">knowledge_assistant_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#knowledge_assistant_id Permissions#knowledge_assistant_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.notebookId">notebook_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#notebook_id Permissions#notebook_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.notebookPath">notebook_path</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#notebook_path Permissions#notebook_path}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.objectType">object_type</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#object_type Permissions#object_type}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.pipelineId">pipeline_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#pipeline_id Permissions#pipeline_id}. |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.providerConfig">provider_config</a></code> | <code><a href="#@cdktn/provider-databricks.permissions.PermissionsProviderConfig">PermissionsProviderConfig</a></code> | provider_config block. |
-| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.registeredModelId">registered_model_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#registered_model_id Permissions#registered_model_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.repoId">repo_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#repo_id Permissions#repo_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.repoPath">repo_path</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#repo_path Permissions#repo_path}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.servingEndpointId">serving_endpoint_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#serving_endpoint_id Permissions#serving_endpoint_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.sqlAlertId">sql_alert_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#sql_alert_id Permissions#sql_alert_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.sqlDashboardId">sql_dashboard_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#sql_dashboard_id Permissions#sql_dashboard_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.sqlEndpointId">sql_endpoint_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#sql_endpoint_id Permissions#sql_endpoint_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.sqlQueryId">sql_query_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#sql_query_id Permissions#sql_query_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.supervisorAgentId">supervisor_agent_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#supervisor_agent_id Permissions#supervisor_agent_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.vectorSearchEndpointId">vector_search_endpoint_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#vector_search_endpoint_id Permissions#vector_search_endpoint_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.workspaceFileId">workspace_file_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#workspace_file_id Permissions#workspace_file_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.workspaceFilePath">workspace_file_path</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#workspace_file_path Permissions#workspace_file_path}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.registeredModelId">registered_model_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#registered_model_id Permissions#registered_model_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.repoId">repo_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#repo_id Permissions#repo_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.repoPath">repo_path</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#repo_path Permissions#repo_path}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.serverlessComputeId">serverless_compute_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#serverless_compute_id Permissions#serverless_compute_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.servingEndpointId">serving_endpoint_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#serving_endpoint_id Permissions#serving_endpoint_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.sqlAlertId">sql_alert_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#sql_alert_id Permissions#sql_alert_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.sqlDashboardId">sql_dashboard_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#sql_dashboard_id Permissions#sql_dashboard_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.sqlEndpointId">sql_endpoint_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#sql_endpoint_id Permissions#sql_endpoint_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.sqlQueryId">sql_query_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#sql_query_id Permissions#sql_query_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.supervisorAgentId">supervisor_agent_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#supervisor_agent_id Permissions#supervisor_agent_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.vectorSearchEndpointId">vector_search_endpoint_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#vector_search_endpoint_id Permissions#vector_search_endpoint_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.workspaceFileId">workspace_file_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#workspace_file_id Permissions#workspace_file_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.workspaceFilePath">workspace_file_path</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#workspace_file_path Permissions#workspace_file_path}. |
 
 ---
 
@@ -170,7 +178,7 @@ Must be unique amongst siblings in the same scope
 
 access_control block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#access_control Permissions#access_control}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#access_control Permissions#access_control}
 
 ---
 
@@ -178,7 +186,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#alert_v2_id Permissions#alert_v2_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#alert_v2_id Permissions#alert_v2_id}.
 
 ---
 
@@ -186,7 +194,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#app_name Permissions#app_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#app_name Permissions#app_name}.
 
 ---
 
@@ -194,7 +202,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#authorization Permissions#authorization}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#authorization Permissions#authorization}.
 
 ---
 
@@ -202,7 +210,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#cluster_id Permissions#cluster_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#cluster_id Permissions#cluster_id}.
 
 ---
 
@@ -210,7 +218,15 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#cluster_policy_id Permissions#cluster_policy_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#cluster_policy_id Permissions#cluster_policy_id}.
+
+---
+
+##### `compute_policy_id`<sup>Optional</sup> <a name="compute_policy_id" id="@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.computePolicyId"></a>
+
+- *Type:* str
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#compute_policy_id Permissions#compute_policy_id}.
 
 ---
 
@@ -218,7 +234,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#dashboard_id Permissions#dashboard_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#dashboard_id Permissions#dashboard_id}.
 
 ---
 
@@ -226,7 +242,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#database_instance_name Permissions#database_instance_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#database_instance_name Permissions#database_instance_name}.
 
 ---
 
@@ -234,7 +250,23 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#database_project_name Permissions#database_project_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#database_project_name Permissions#database_project_name}.
+
+---
+
+##### `default_compute_policy`<sup>Optional</sup> <a name="default_compute_policy" id="@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.defaultComputePolicy"></a>
+
+- *Type:* str
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#default_compute_policy Permissions#default_compute_policy}.
+
+---
+
+##### `default_serverless_compute`<sup>Optional</sup> <a name="default_serverless_compute" id="@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.defaultServerlessCompute"></a>
+
+- *Type:* str
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#default_serverless_compute Permissions#default_serverless_compute}.
 
 ---
 
@@ -242,7 +274,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#directory_id Permissions#directory_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#directory_id Permissions#directory_id}.
 
 ---
 
@@ -250,7 +282,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#directory_path Permissions#directory_path}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#directory_path Permissions#directory_path}.
 
 ---
 
@@ -258,7 +290,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#experiment_id Permissions#experiment_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#experiment_id Permissions#experiment_id}.
 
 ---
 
@@ -266,7 +298,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#id Permissions#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#id Permissions#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -277,7 +309,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#instance_pool_id Permissions#instance_pool_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#instance_pool_id Permissions#instance_pool_id}.
 
 ---
 
@@ -285,7 +317,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#job_id Permissions#job_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#job_id Permissions#job_id}.
 
 ---
 
@@ -293,7 +325,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#knowledge_assistant_id Permissions#knowledge_assistant_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#knowledge_assistant_id Permissions#knowledge_assistant_id}.
 
 ---
 
@@ -301,7 +333,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#notebook_id Permissions#notebook_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#notebook_id Permissions#notebook_id}.
 
 ---
 
@@ -309,7 +341,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#notebook_path Permissions#notebook_path}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#notebook_path Permissions#notebook_path}.
 
 ---
 
@@ -317,7 +349,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#object_type Permissions#object_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#object_type Permissions#object_type}.
 
 ---
 
@@ -325,7 +357,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#pipeline_id Permissions#pipeline_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#pipeline_id Permissions#pipeline_id}.
 
 ---
 
@@ -335,7 +367,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 provider_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#provider_config Permissions#provider_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#provider_config Permissions#provider_config}
 
 ---
 
@@ -343,7 +375,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#registered_model_id Permissions#registered_model_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#registered_model_id Permissions#registered_model_id}.
 
 ---
 
@@ -351,7 +383,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#repo_id Permissions#repo_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#repo_id Permissions#repo_id}.
 
 ---
 
@@ -359,7 +391,15 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#repo_path Permissions#repo_path}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#repo_path Permissions#repo_path}.
+
+---
+
+##### `serverless_compute_id`<sup>Optional</sup> <a name="serverless_compute_id" id="@cdktn/provider-databricks.permissions.Permissions.Initializer.parameter.serverlessComputeId"></a>
+
+- *Type:* str
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#serverless_compute_id Permissions#serverless_compute_id}.
 
 ---
 
@@ -367,7 +407,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#serving_endpoint_id Permissions#serving_endpoint_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#serving_endpoint_id Permissions#serving_endpoint_id}.
 
 ---
 
@@ -375,7 +415,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#sql_alert_id Permissions#sql_alert_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#sql_alert_id Permissions#sql_alert_id}.
 
 ---
 
@@ -383,7 +423,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#sql_dashboard_id Permissions#sql_dashboard_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#sql_dashboard_id Permissions#sql_dashboard_id}.
 
 ---
 
@@ -391,7 +431,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#sql_endpoint_id Permissions#sql_endpoint_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#sql_endpoint_id Permissions#sql_endpoint_id}.
 
 ---
 
@@ -399,7 +439,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#sql_query_id Permissions#sql_query_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#sql_query_id Permissions#sql_query_id}.
 
 ---
 
@@ -407,7 +447,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#supervisor_agent_id Permissions#supervisor_agent_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#supervisor_agent_id Permissions#supervisor_agent_id}.
 
 ---
 
@@ -415,7 +455,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#vector_search_endpoint_id Permissions#vector_search_endpoint_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#vector_search_endpoint_id Permissions#vector_search_endpoint_id}.
 
 ---
 
@@ -423,7 +463,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#workspace_file_id Permissions#workspace_file_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#workspace_file_id Permissions#workspace_file_id}.
 
 ---
 
@@ -431,7 +471,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#workspace_file_path Permissions#workspace_file_path}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#workspace_file_path Permissions#workspace_file_path}.
 
 ---
 
@@ -470,9 +510,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.resetAuthorization">reset_authorization</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.resetClusterId">reset_cluster_id</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.resetClusterPolicyId">reset_cluster_policy_id</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.resetComputePolicyId">reset_compute_policy_id</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.resetDashboardId">reset_dashboard_id</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.resetDatabaseInstanceName">reset_database_instance_name</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.resetDatabaseProjectName">reset_database_project_name</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.resetDefaultComputePolicy">reset_default_compute_policy</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.resetDefaultServerlessCompute">reset_default_serverless_compute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.resetDirectoryId">reset_directory_id</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.resetDirectoryPath">reset_directory_path</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.resetExperimentId">reset_experiment_id</a></code> | *No description.* |
@@ -488,6 +531,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.resetRegisteredModelId">reset_registered_model_id</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.resetRepoId">reset_repo_id</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.resetRepoPath">reset_repo_path</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.resetServerlessComputeId">reset_serverless_compute_id</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.resetServingEndpointId">reset_serving_endpoint_id</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.resetSqlAlertId">reset_sql_alert_id</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.resetSqlDashboardId">reset_sql_dashboard_id</a></code> | *No description.* |
@@ -874,7 +918,7 @@ def put_provider_config(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#workspace_id Permissions#workspace_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#workspace_id Permissions#workspace_id}.
 
 ---
 
@@ -908,6 +952,12 @@ def reset_cluster_id() -> None
 def reset_cluster_policy_id() -> None
 ```
 
+##### `reset_compute_policy_id` <a name="reset_compute_policy_id" id="@cdktn/provider-databricks.permissions.Permissions.resetComputePolicyId"></a>
+
+```python
+def reset_compute_policy_id() -> None
+```
+
 ##### `reset_dashboard_id` <a name="reset_dashboard_id" id="@cdktn/provider-databricks.permissions.Permissions.resetDashboardId"></a>
 
 ```python
@@ -924,6 +974,18 @@ def reset_database_instance_name() -> None
 
 ```python
 def reset_database_project_name() -> None
+```
+
+##### `reset_default_compute_policy` <a name="reset_default_compute_policy" id="@cdktn/provider-databricks.permissions.Permissions.resetDefaultComputePolicy"></a>
+
+```python
+def reset_default_compute_policy() -> None
+```
+
+##### `reset_default_serverless_compute` <a name="reset_default_serverless_compute" id="@cdktn/provider-databricks.permissions.Permissions.resetDefaultServerlessCompute"></a>
+
+```python
+def reset_default_serverless_compute() -> None
 ```
 
 ##### `reset_directory_id` <a name="reset_directory_id" id="@cdktn/provider-databricks.permissions.Permissions.resetDirectoryId"></a>
@@ -1014,6 +1076,12 @@ def reset_repo_id() -> None
 
 ```python
 def reset_repo_path() -> None
+```
+
+##### `reset_serverless_compute_id` <a name="reset_serverless_compute_id" id="@cdktn/provider-databricks.permissions.Permissions.resetServerlessComputeId"></a>
+
+```python
+def reset_serverless_compute_id() -> None
 ```
 
 ##### `reset_serving_endpoint_id` <a name="reset_serving_endpoint_id" id="@cdktn/provider-databricks.permissions.Permissions.resetServingEndpointId"></a>
@@ -1184,7 +1252,7 @@ The construct id used in the generated config for the Permissions to import.
 
 The id of the existing Permissions that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1222,9 +1290,12 @@ Refer to the {@link https://registry.terraform.io/providers/databricks/databrick
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.authorizationInput">authorization_input</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.clusterIdInput">cluster_id_input</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.clusterPolicyIdInput">cluster_policy_id_input</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.computePolicyIdInput">compute_policy_id_input</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.dashboardIdInput">dashboard_id_input</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.databaseInstanceNameInput">database_instance_name_input</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.databaseProjectNameInput">database_project_name_input</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.defaultComputePolicyInput">default_compute_policy_input</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.defaultServerlessComputeInput">default_serverless_compute_input</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.directoryIdInput">directory_id_input</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.directoryPathInput">directory_path_input</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.experimentIdInput">experiment_id_input</a></code> | <code>str</code> | *No description.* |
@@ -1240,6 +1311,7 @@ Refer to the {@link https://registry.terraform.io/providers/databricks/databrick
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.registeredModelIdInput">registered_model_id_input</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.repoIdInput">repo_id_input</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.repoPathInput">repo_path_input</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.serverlessComputeIdInput">serverless_compute_id_input</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.servingEndpointIdInput">serving_endpoint_id_input</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.sqlAlertIdInput">sql_alert_id_input</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.sqlDashboardIdInput">sql_dashboard_id_input</a></code> | <code>str</code> | *No description.* |
@@ -1254,9 +1326,12 @@ Refer to the {@link https://registry.terraform.io/providers/databricks/databrick
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.authorization">authorization</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.clusterId">cluster_id</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.clusterPolicyId">cluster_policy_id</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.computePolicyId">compute_policy_id</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.dashboardId">dashboard_id</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.databaseInstanceName">database_instance_name</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.databaseProjectName">database_project_name</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.defaultComputePolicy">default_compute_policy</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.defaultServerlessCompute">default_serverless_compute</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.directoryId">directory_id</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.directoryPath">directory_path</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.experimentId">experiment_id</a></code> | <code>str</code> | *No description.* |
@@ -1271,6 +1346,7 @@ Refer to the {@link https://registry.terraform.io/providers/databricks/databrick
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.registeredModelId">registered_model_id</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.repoId">repo_id</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.repoPath">repo_path</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.serverlessComputeId">serverless_compute_id</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.servingEndpointId">serving_endpoint_id</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.sqlAlertId">sql_alert_id</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.Permissions.property.sqlDashboardId">sql_dashboard_id</a></code> | <code>str</code> | *No description.* |
@@ -1505,6 +1581,16 @@ cluster_policy_id_input: str
 
 ---
 
+##### `compute_policy_id_input`<sup>Optional</sup> <a name="compute_policy_id_input" id="@cdktn/provider-databricks.permissions.Permissions.property.computePolicyIdInput"></a>
+
+```python
+compute_policy_id_input: str
+```
+
+- *Type:* str
+
+---
+
 ##### `dashboard_id_input`<sup>Optional</sup> <a name="dashboard_id_input" id="@cdktn/provider-databricks.permissions.Permissions.property.dashboardIdInput"></a>
 
 ```python
@@ -1529,6 +1615,26 @@ database_instance_name_input: str
 
 ```python
 database_project_name_input: str
+```
+
+- *Type:* str
+
+---
+
+##### `default_compute_policy_input`<sup>Optional</sup> <a name="default_compute_policy_input" id="@cdktn/provider-databricks.permissions.Permissions.property.defaultComputePolicyInput"></a>
+
+```python
+default_compute_policy_input: str
+```
+
+- *Type:* str
+
+---
+
+##### `default_serverless_compute_input`<sup>Optional</sup> <a name="default_serverless_compute_input" id="@cdktn/provider-databricks.permissions.Permissions.property.defaultServerlessComputeInput"></a>
+
+```python
+default_serverless_compute_input: str
 ```
 
 - *Type:* str
@@ -1685,6 +1791,16 @@ repo_path_input: str
 
 ---
 
+##### `serverless_compute_id_input`<sup>Optional</sup> <a name="serverless_compute_id_input" id="@cdktn/provider-databricks.permissions.Permissions.property.serverlessComputeIdInput"></a>
+
+```python
+serverless_compute_id_input: str
+```
+
+- *Type:* str
+
+---
+
 ##### `serving_endpoint_id_input`<sup>Optional</sup> <a name="serving_endpoint_id_input" id="@cdktn/provider-databricks.permissions.Permissions.property.servingEndpointIdInput"></a>
 
 ```python
@@ -1825,6 +1941,16 @@ cluster_policy_id: str
 
 ---
 
+##### `compute_policy_id`<sup>Required</sup> <a name="compute_policy_id" id="@cdktn/provider-databricks.permissions.Permissions.property.computePolicyId"></a>
+
+```python
+compute_policy_id: str
+```
+
+- *Type:* str
+
+---
+
 ##### `dashboard_id`<sup>Required</sup> <a name="dashboard_id" id="@cdktn/provider-databricks.permissions.Permissions.property.dashboardId"></a>
 
 ```python
@@ -1849,6 +1975,26 @@ database_instance_name: str
 
 ```python
 database_project_name: str
+```
+
+- *Type:* str
+
+---
+
+##### `default_compute_policy`<sup>Required</sup> <a name="default_compute_policy" id="@cdktn/provider-databricks.permissions.Permissions.property.defaultComputePolicy"></a>
+
+```python
+default_compute_policy: str
+```
+
+- *Type:* str
+
+---
+
+##### `default_serverless_compute`<sup>Required</sup> <a name="default_serverless_compute" id="@cdktn/provider-databricks.permissions.Permissions.property.defaultServerlessCompute"></a>
+
+```python
+default_serverless_compute: str
 ```
 
 - *Type:* str
@@ -1995,6 +2141,16 @@ repo_path: str
 
 ---
 
+##### `serverless_compute_id`<sup>Required</sup> <a name="serverless_compute_id" id="@cdktn/provider-databricks.permissions.Permissions.property.serverlessComputeId"></a>
+
+```python
+serverless_compute_id: str
+```
+
+- *Type:* str
+
+---
+
 ##### `serving_endpoint_id`<sup>Required</sup> <a name="serving_endpoint_id" id="@cdktn/provider-databricks.permissions.Permissions.property.servingEndpointId"></a>
 
 ```python
@@ -2124,10 +2280,10 @@ permissions.PermissionsAccessControl(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsAccessControl.property.groupName">group_name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#group_name Permissions#group_name}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsAccessControl.property.permissionLevel">permission_level</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#permission_level Permissions#permission_level}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsAccessControl.property.servicePrincipalName">service_principal_name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#service_principal_name Permissions#service_principal_name}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsAccessControl.property.userName">user_name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#user_name Permissions#user_name}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsAccessControl.property.groupName">group_name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#group_name Permissions#group_name}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsAccessControl.property.permissionLevel">permission_level</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#permission_level Permissions#permission_level}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsAccessControl.property.servicePrincipalName">service_principal_name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#service_principal_name Permissions#service_principal_name}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsAccessControl.property.userName">user_name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#user_name Permissions#user_name}. |
 
 ---
 
@@ -2139,7 +2295,7 @@ group_name: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#group_name Permissions#group_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#group_name Permissions#group_name}.
 
 ---
 
@@ -2151,7 +2307,7 @@ permission_level: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#permission_level Permissions#permission_level}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#permission_level Permissions#permission_level}.
 
 ---
 
@@ -2163,7 +2319,7 @@ service_principal_name: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#service_principal_name Permissions#service_principal_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#service_principal_name Permissions#service_principal_name}.
 
 ---
 
@@ -2175,7 +2331,7 @@ user_name: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#user_name Permissions#user_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#user_name Permissions#user_name}.
 
 ---
 
@@ -2200,9 +2356,12 @@ permissions.PermissionsConfig(
   authorization: str = None,
   cluster_id: str = None,
   cluster_policy_id: str = None,
+  compute_policy_id: str = None,
   dashboard_id: str = None,
   database_instance_name: str = None,
   database_project_name: str = None,
+  default_compute_policy: str = None,
+  default_serverless_compute: str = None,
   directory_id: str = None,
   directory_path: str = None,
   experiment_id: str = None,
@@ -2218,6 +2377,7 @@ permissions.PermissionsConfig(
   registered_model_id: str = None,
   repo_id: str = None,
   repo_path: str = None,
+  serverless_compute_id: str = None,
   serving_endpoint_id: str = None,
   sql_alert_id: str = None,
   sql_dashboard_id: str = None,
@@ -2242,38 +2402,42 @@ permissions.PermissionsConfig(
 | <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.accessControl">access_control</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-databricks.permissions.PermissionsAccessControl">PermissionsAccessControl</a>]</code> | access_control block. |
-| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.alertV2Id">alert_v2_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#alert_v2_id Permissions#alert_v2_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.appName">app_name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#app_name Permissions#app_name}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.authorization">authorization</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#authorization Permissions#authorization}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.clusterId">cluster_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#cluster_id Permissions#cluster_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.clusterPolicyId">cluster_policy_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#cluster_policy_id Permissions#cluster_policy_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.dashboardId">dashboard_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#dashboard_id Permissions#dashboard_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.databaseInstanceName">database_instance_name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#database_instance_name Permissions#database_instance_name}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.databaseProjectName">database_project_name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#database_project_name Permissions#database_project_name}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.directoryId">directory_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#directory_id Permissions#directory_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.directoryPath">directory_path</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#directory_path Permissions#directory_path}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.experimentId">experiment_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#experiment_id Permissions#experiment_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#id Permissions#id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.instancePoolId">instance_pool_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#instance_pool_id Permissions#instance_pool_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.jobId">job_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#job_id Permissions#job_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.knowledgeAssistantId">knowledge_assistant_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#knowledge_assistant_id Permissions#knowledge_assistant_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.notebookId">notebook_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#notebook_id Permissions#notebook_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.notebookPath">notebook_path</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#notebook_path Permissions#notebook_path}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.objectType">object_type</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#object_type Permissions#object_type}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.pipelineId">pipeline_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#pipeline_id Permissions#pipeline_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.alertV2Id">alert_v2_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#alert_v2_id Permissions#alert_v2_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.appName">app_name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#app_name Permissions#app_name}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.authorization">authorization</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#authorization Permissions#authorization}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.clusterId">cluster_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#cluster_id Permissions#cluster_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.clusterPolicyId">cluster_policy_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#cluster_policy_id Permissions#cluster_policy_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.computePolicyId">compute_policy_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#compute_policy_id Permissions#compute_policy_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.dashboardId">dashboard_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#dashboard_id Permissions#dashboard_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.databaseInstanceName">database_instance_name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#database_instance_name Permissions#database_instance_name}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.databaseProjectName">database_project_name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#database_project_name Permissions#database_project_name}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.defaultComputePolicy">default_compute_policy</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#default_compute_policy Permissions#default_compute_policy}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.defaultServerlessCompute">default_serverless_compute</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#default_serverless_compute Permissions#default_serverless_compute}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.directoryId">directory_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#directory_id Permissions#directory_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.directoryPath">directory_path</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#directory_path Permissions#directory_path}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.experimentId">experiment_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#experiment_id Permissions#experiment_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#id Permissions#id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.instancePoolId">instance_pool_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#instance_pool_id Permissions#instance_pool_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.jobId">job_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#job_id Permissions#job_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.knowledgeAssistantId">knowledge_assistant_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#knowledge_assistant_id Permissions#knowledge_assistant_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.notebookId">notebook_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#notebook_id Permissions#notebook_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.notebookPath">notebook_path</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#notebook_path Permissions#notebook_path}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.objectType">object_type</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#object_type Permissions#object_type}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.pipelineId">pipeline_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#pipeline_id Permissions#pipeline_id}. |
 | <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.providerConfig">provider_config</a></code> | <code><a href="#@cdktn/provider-databricks.permissions.PermissionsProviderConfig">PermissionsProviderConfig</a></code> | provider_config block. |
-| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.registeredModelId">registered_model_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#registered_model_id Permissions#registered_model_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.repoId">repo_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#repo_id Permissions#repo_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.repoPath">repo_path</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#repo_path Permissions#repo_path}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.servingEndpointId">serving_endpoint_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#serving_endpoint_id Permissions#serving_endpoint_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.sqlAlertId">sql_alert_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#sql_alert_id Permissions#sql_alert_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.sqlDashboardId">sql_dashboard_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#sql_dashboard_id Permissions#sql_dashboard_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.sqlEndpointId">sql_endpoint_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#sql_endpoint_id Permissions#sql_endpoint_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.sqlQueryId">sql_query_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#sql_query_id Permissions#sql_query_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.supervisorAgentId">supervisor_agent_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#supervisor_agent_id Permissions#supervisor_agent_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.vectorSearchEndpointId">vector_search_endpoint_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#vector_search_endpoint_id Permissions#vector_search_endpoint_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.workspaceFileId">workspace_file_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#workspace_file_id Permissions#workspace_file_id}. |
-| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.workspaceFilePath">workspace_file_path</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#workspace_file_path Permissions#workspace_file_path}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.registeredModelId">registered_model_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#registered_model_id Permissions#registered_model_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.repoId">repo_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#repo_id Permissions#repo_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.repoPath">repo_path</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#repo_path Permissions#repo_path}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.serverlessComputeId">serverless_compute_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#serverless_compute_id Permissions#serverless_compute_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.servingEndpointId">serving_endpoint_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#serving_endpoint_id Permissions#serving_endpoint_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.sqlAlertId">sql_alert_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#sql_alert_id Permissions#sql_alert_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.sqlDashboardId">sql_dashboard_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#sql_dashboard_id Permissions#sql_dashboard_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.sqlEndpointId">sql_endpoint_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#sql_endpoint_id Permissions#sql_endpoint_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.sqlQueryId">sql_query_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#sql_query_id Permissions#sql_query_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.supervisorAgentId">supervisor_agent_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#supervisor_agent_id Permissions#supervisor_agent_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.vectorSearchEndpointId">vector_search_endpoint_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#vector_search_endpoint_id Permissions#vector_search_endpoint_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.workspaceFileId">workspace_file_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#workspace_file_id Permissions#workspace_file_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsConfig.property.workspaceFilePath">workspace_file_path</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#workspace_file_path Permissions#workspace_file_path}. |
 
 ---
 
@@ -2357,7 +2521,7 @@ access_control: IResolvable | typing.List[PermissionsAccessControl]
 
 access_control block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#access_control Permissions#access_control}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#access_control Permissions#access_control}
 
 ---
 
@@ -2369,7 +2533,7 @@ alert_v2_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#alert_v2_id Permissions#alert_v2_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#alert_v2_id Permissions#alert_v2_id}.
 
 ---
 
@@ -2381,7 +2545,7 @@ app_name: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#app_name Permissions#app_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#app_name Permissions#app_name}.
 
 ---
 
@@ -2393,7 +2557,7 @@ authorization: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#authorization Permissions#authorization}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#authorization Permissions#authorization}.
 
 ---
 
@@ -2405,7 +2569,7 @@ cluster_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#cluster_id Permissions#cluster_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#cluster_id Permissions#cluster_id}.
 
 ---
 
@@ -2417,7 +2581,19 @@ cluster_policy_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#cluster_policy_id Permissions#cluster_policy_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#cluster_policy_id Permissions#cluster_policy_id}.
+
+---
+
+##### `compute_policy_id`<sup>Optional</sup> <a name="compute_policy_id" id="@cdktn/provider-databricks.permissions.PermissionsConfig.property.computePolicyId"></a>
+
+```python
+compute_policy_id: str
+```
+
+- *Type:* str
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#compute_policy_id Permissions#compute_policy_id}.
 
 ---
 
@@ -2429,7 +2605,7 @@ dashboard_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#dashboard_id Permissions#dashboard_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#dashboard_id Permissions#dashboard_id}.
 
 ---
 
@@ -2441,7 +2617,7 @@ database_instance_name: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#database_instance_name Permissions#database_instance_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#database_instance_name Permissions#database_instance_name}.
 
 ---
 
@@ -2453,7 +2629,31 @@ database_project_name: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#database_project_name Permissions#database_project_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#database_project_name Permissions#database_project_name}.
+
+---
+
+##### `default_compute_policy`<sup>Optional</sup> <a name="default_compute_policy" id="@cdktn/provider-databricks.permissions.PermissionsConfig.property.defaultComputePolicy"></a>
+
+```python
+default_compute_policy: str
+```
+
+- *Type:* str
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#default_compute_policy Permissions#default_compute_policy}.
+
+---
+
+##### `default_serverless_compute`<sup>Optional</sup> <a name="default_serverless_compute" id="@cdktn/provider-databricks.permissions.PermissionsConfig.property.defaultServerlessCompute"></a>
+
+```python
+default_serverless_compute: str
+```
+
+- *Type:* str
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#default_serverless_compute Permissions#default_serverless_compute}.
 
 ---
 
@@ -2465,7 +2665,7 @@ directory_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#directory_id Permissions#directory_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#directory_id Permissions#directory_id}.
 
 ---
 
@@ -2477,7 +2677,7 @@ directory_path: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#directory_path Permissions#directory_path}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#directory_path Permissions#directory_path}.
 
 ---
 
@@ -2489,7 +2689,7 @@ experiment_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#experiment_id Permissions#experiment_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#experiment_id Permissions#experiment_id}.
 
 ---
 
@@ -2501,7 +2701,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#id Permissions#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#id Permissions#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2516,7 +2716,7 @@ instance_pool_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#instance_pool_id Permissions#instance_pool_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#instance_pool_id Permissions#instance_pool_id}.
 
 ---
 
@@ -2528,7 +2728,7 @@ job_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#job_id Permissions#job_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#job_id Permissions#job_id}.
 
 ---
 
@@ -2540,7 +2740,7 @@ knowledge_assistant_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#knowledge_assistant_id Permissions#knowledge_assistant_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#knowledge_assistant_id Permissions#knowledge_assistant_id}.
 
 ---
 
@@ -2552,7 +2752,7 @@ notebook_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#notebook_id Permissions#notebook_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#notebook_id Permissions#notebook_id}.
 
 ---
 
@@ -2564,7 +2764,7 @@ notebook_path: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#notebook_path Permissions#notebook_path}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#notebook_path Permissions#notebook_path}.
 
 ---
 
@@ -2576,7 +2776,7 @@ object_type: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#object_type Permissions#object_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#object_type Permissions#object_type}.
 
 ---
 
@@ -2588,7 +2788,7 @@ pipeline_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#pipeline_id Permissions#pipeline_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#pipeline_id Permissions#pipeline_id}.
 
 ---
 
@@ -2602,7 +2802,7 @@ provider_config: PermissionsProviderConfig
 
 provider_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#provider_config Permissions#provider_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#provider_config Permissions#provider_config}
 
 ---
 
@@ -2614,7 +2814,7 @@ registered_model_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#registered_model_id Permissions#registered_model_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#registered_model_id Permissions#registered_model_id}.
 
 ---
 
@@ -2626,7 +2826,7 @@ repo_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#repo_id Permissions#repo_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#repo_id Permissions#repo_id}.
 
 ---
 
@@ -2638,7 +2838,19 @@ repo_path: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#repo_path Permissions#repo_path}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#repo_path Permissions#repo_path}.
+
+---
+
+##### `serverless_compute_id`<sup>Optional</sup> <a name="serverless_compute_id" id="@cdktn/provider-databricks.permissions.PermissionsConfig.property.serverlessComputeId"></a>
+
+```python
+serverless_compute_id: str
+```
+
+- *Type:* str
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#serverless_compute_id Permissions#serverless_compute_id}.
 
 ---
 
@@ -2650,7 +2862,7 @@ serving_endpoint_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#serving_endpoint_id Permissions#serving_endpoint_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#serving_endpoint_id Permissions#serving_endpoint_id}.
 
 ---
 
@@ -2662,7 +2874,7 @@ sql_alert_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#sql_alert_id Permissions#sql_alert_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#sql_alert_id Permissions#sql_alert_id}.
 
 ---
 
@@ -2674,7 +2886,7 @@ sql_dashboard_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#sql_dashboard_id Permissions#sql_dashboard_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#sql_dashboard_id Permissions#sql_dashboard_id}.
 
 ---
 
@@ -2686,7 +2898,7 @@ sql_endpoint_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#sql_endpoint_id Permissions#sql_endpoint_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#sql_endpoint_id Permissions#sql_endpoint_id}.
 
 ---
 
@@ -2698,7 +2910,7 @@ sql_query_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#sql_query_id Permissions#sql_query_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#sql_query_id Permissions#sql_query_id}.
 
 ---
 
@@ -2710,7 +2922,7 @@ supervisor_agent_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#supervisor_agent_id Permissions#supervisor_agent_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#supervisor_agent_id Permissions#supervisor_agent_id}.
 
 ---
 
@@ -2722,7 +2934,7 @@ vector_search_endpoint_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#vector_search_endpoint_id Permissions#vector_search_endpoint_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#vector_search_endpoint_id Permissions#vector_search_endpoint_id}.
 
 ---
 
@@ -2734,7 +2946,7 @@ workspace_file_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#workspace_file_id Permissions#workspace_file_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#workspace_file_id Permissions#workspace_file_id}.
 
 ---
 
@@ -2746,7 +2958,7 @@ workspace_file_path: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#workspace_file_path Permissions#workspace_file_path}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#workspace_file_path Permissions#workspace_file_path}.
 
 ---
 
@@ -2766,7 +2978,7 @@ permissions.PermissionsProviderConfig(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsProviderConfig.property.workspaceId">workspace_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#workspace_id Permissions#workspace_id}. |
+| <code><a href="#@cdktn/provider-databricks.permissions.PermissionsProviderConfig.property.workspaceId">workspace_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#workspace_id Permissions#workspace_id}. |
 
 ---
 
@@ -2778,7 +2990,7 @@ workspace_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions#workspace_id Permissions#workspace_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions#workspace_id Permissions#workspace_id}.
 
 ---
 

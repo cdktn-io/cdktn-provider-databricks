@@ -8,6 +8,7 @@ export * as accessControlRuleSet from './access-control-rule-set/index';
 export * as accountFederationPolicy from './account-federation-policy/index';
 export * as accountIamDirectGroupMemberV2 from './account-iam-direct-group-member-v2/index';
 export * as accountIamGroupV2 from './account-iam-group-v2/index';
+export * as accountIamIdentityVisibilityFilterV2 from './account-iam-identity-visibility-filter-v2/index';
 export * as accountIamServicePrincipalV2 from './account-iam-service-principal-v2/index';
 export * as accountIamUserV2 from './account-iam-user-v2/index';
 export * as accountIamWorkspaceAssignmentV2 from './account-iam-workspace-assignment-v2/index';
@@ -204,6 +205,8 @@ export * as dataDatabricksAccountIamExternalServicePrincipalV2 from './data-data
 export * as dataDatabricksAccountIamExternalUserV2 from './data-databricks-account-iam-external-user-v2/index';
 export * as dataDatabricksAccountIamGroupV2 from './data-databricks-account-iam-group-v2/index';
 export * as dataDatabricksAccountIamGroupsV2 from './data-databricks-account-iam-groups-v2/index';
+export * as dataDatabricksAccountIamIdentityVisibilityFilterV2 from './data-databricks-account-iam-identity-visibility-filter-v2/index';
+export * as dataDatabricksAccountIamIdentityVisibilityFiltersV2 from './data-databricks-account-iam-identity-visibility-filters-v2/index';
 export * as dataDatabricksAccountIamServicePrincipalV2 from './data-databricks-account-iam-service-principal-v2/index';
 export * as dataDatabricksAccountIamServicePrincipalsV2 from './data-databricks-account-iam-service-principals-v2/index';
 export * as dataDatabricksAccountIamUserV2 from './data-databricks-account-iam-user-v2/index';

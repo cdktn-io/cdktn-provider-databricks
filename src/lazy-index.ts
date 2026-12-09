@@ -8,6 +8,7 @@ Object.defineProperty(exports, 'accessControlRuleSet', { get: function () { retu
 Object.defineProperty(exports, 'accountFederationPolicy', { get: function () { return require('./account-federation-policy'); } });
 Object.defineProperty(exports, 'accountIamDirectGroupMemberV2', { get: function () { return require('./account-iam-direct-group-member-v2'); } });
 Object.defineProperty(exports, 'accountIamGroupV2', { get: function () { return require('./account-iam-group-v2'); } });
+Object.defineProperty(exports, 'accountIamIdentityVisibilityFilterV2', { get: function () { return require('./account-iam-identity-visibility-filter-v2'); } });
 Object.defineProperty(exports, 'accountIamServicePrincipalV2', { get: function () { return require('./account-iam-service-principal-v2'); } });
 Object.defineProperty(exports, 'accountIamUserV2', { get: function () { return require('./account-iam-user-v2'); } });
 Object.defineProperty(exports, 'accountIamWorkspaceAssignmentV2', { get: function () { return require('./account-iam-workspace-assignment-v2'); } });
@@ -204,6 +205,8 @@ Object.defineProperty(exports, 'dataDatabricksAccountIamExternalServicePrincipal
 Object.defineProperty(exports, 'dataDatabricksAccountIamExternalUserV2', { get: function () { return require('./data-databricks-account-iam-external-user-v2'); } });
 Object.defineProperty(exports, 'dataDatabricksAccountIamGroupV2', { get: function () { return require('./data-databricks-account-iam-group-v2'); } });
 Object.defineProperty(exports, 'dataDatabricksAccountIamGroupsV2', { get: function () { return require('./data-databricks-account-iam-groups-v2'); } });
+Object.defineProperty(exports, 'dataDatabricksAccountIamIdentityVisibilityFilterV2', { get: function () { return require('./data-databricks-account-iam-identity-visibility-filter-v2'); } });
+Object.defineProperty(exports, 'dataDatabricksAccountIamIdentityVisibilityFiltersV2', { get: function () { return require('./data-databricks-account-iam-identity-visibility-filters-v2'); } });
 Object.defineProperty(exports, 'dataDatabricksAccountIamServicePrincipalV2', { get: function () { return require('./data-databricks-account-iam-service-principal-v2'); } });
 Object.defineProperty(exports, 'dataDatabricksAccountIamServicePrincipalsV2', { get: function () { return require('./data-databricks-account-iam-service-principals-v2'); } });
 Object.defineProperty(exports, 'dataDatabricksAccountIamUserV2', { get: function () { return require('./data-databricks-account-iam-user-v2'); } });
