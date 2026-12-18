@@ -167,6 +167,8 @@ The following submodules are available:
 - [dataDatabricksLakewatchBuiltinParserVersions](./dataDatabricksLakewatchBuiltinParserVersions.typescript.md)
 - [dataDatabricksLakewatchBuiltinParsers](./dataDatabricksLakewatchBuiltinParsers.typescript.md)
 - [dataDatabricksLakewatchCommonConfig](./dataDatabricksLakewatchCommonConfig.typescript.md)
+- [dataDatabricksLakewatchContentLibraryRule](./dataDatabricksLakewatchContentLibraryRule.typescript.md)
+- [dataDatabricksLakewatchContentLibraryRules](./dataDatabricksLakewatchContentLibraryRules.typescript.md)
 - [dataDatabricksLakewatchDatasource](./dataDatabricksLakewatchDatasource.typescript.md)
 - [dataDatabricksLakewatchDatasourceConfig](./dataDatabricksLakewatchDatasourceConfig.typescript.md)
 - [dataDatabricksLakewatchDatasources](./dataDatabricksLakewatchDatasources.typescript.md)
@@ -274,6 +276,9 @@ The following submodules are available:
 - [dataDatabricksWorkspaceIamWorkspaceIdentityDetailV2](./dataDatabricksWorkspaceIamWorkspaceIdentityDetailV2.typescript.md)
 - [dataDatabricksWorkspaceNetworkOption](./dataDatabricksWorkspaceNetworkOption.typescript.md)
 - [dataDatabricksWorkspaceSettingV2](./dataDatabricksWorkspaceSettingV2.typescript.md)
+- [dataDatabricksZeroOpsAgent](./dataDatabricksZeroOpsAgent.typescript.md)
+- [dataDatabricksZeroOpsAgentNotificationSubscription](./dataDatabricksZeroOpsAgentNotificationSubscription.typescript.md)
+- [dataDatabricksZeroOpsAgents](./dataDatabricksZeroOpsAgents.typescript.md)
 - [dataDatabricksZones](./dataDatabricksZones.typescript.md)
 - [dataQualityMonitor](./dataQualityMonitor.typescript.md)
 - [dataQualityRefresh](./dataQualityRefresh.typescript.md)
@@ -422,6 +427,8 @@ The following submodules are available:
 - [workspaceIamWorkspaceIdentityDetailV2](./workspaceIamWorkspaceIdentityDetailV2.typescript.md)
 - [workspaceNetworkOption](./workspaceNetworkOption.typescript.md)
 - [workspaceSettingV2](./workspaceSettingV2.typescript.md)
+- [zeroOpsAgent](./zeroOpsAgent.typescript.md)
+- [zeroOpsAgentNotificationSubscription](./zeroOpsAgentNotificationSubscription.typescript.md)
 
 
 

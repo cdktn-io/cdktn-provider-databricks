@@ -6,15 +6,15 @@
 import * as cdktn from 'cdktn';
 export interface PipelineClusterAutoscale {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#max_workers Pipeline#max_workers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#max_workers Pipeline#max_workers}
   */
   readonly maxWorkers: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#min_workers Pipeline#min_workers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#min_workers Pipeline#min_workers}
   */
   readonly minWorkers: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#mode Pipeline#mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#mode Pipeline#mode}
   */
   readonly mode?: string;
 }
@@ -150,43 +150,43 @@ export class PipelineClusterAutoscaleOutputReference extends cdktn.ComplexObject
 }
 export interface PipelineClusterAwsAttributes {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#availability Pipeline#availability}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#availability Pipeline#availability}
   */
   readonly availability?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#ebs_volume_count Pipeline#ebs_volume_count}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#ebs_volume_count Pipeline#ebs_volume_count}
   */
   readonly ebsVolumeCount?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#ebs_volume_iops Pipeline#ebs_volume_iops}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#ebs_volume_iops Pipeline#ebs_volume_iops}
   */
   readonly ebsVolumeIops?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#ebs_volume_size Pipeline#ebs_volume_size}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#ebs_volume_size Pipeline#ebs_volume_size}
   */
   readonly ebsVolumeSize?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#ebs_volume_throughput Pipeline#ebs_volume_throughput}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#ebs_volume_throughput Pipeline#ebs_volume_throughput}
   */
   readonly ebsVolumeThroughput?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#ebs_volume_type Pipeline#ebs_volume_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#ebs_volume_type Pipeline#ebs_volume_type}
   */
   readonly ebsVolumeType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#first_on_demand Pipeline#first_on_demand}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#first_on_demand Pipeline#first_on_demand}
   */
   readonly firstOnDemand?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#instance_profile_arn Pipeline#instance_profile_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#instance_profile_arn Pipeline#instance_profile_arn}
   */
   readonly instanceProfileArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#spot_bid_price_percent Pipeline#spot_bid_price_percent}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#spot_bid_price_percent Pipeline#spot_bid_price_percent}
   */
   readonly spotBidPricePercent?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#zone_id Pipeline#zone_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#zone_id Pipeline#zone_id}
   */
   readonly zoneId?: string;
 }
@@ -531,11 +531,11 @@ export class PipelineClusterAwsAttributesOutputReference extends cdktn.ComplexOb
 }
 export interface PipelineClusterAzureAttributesLogAnalyticsInfo {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#log_analytics_primary_key Pipeline#log_analytics_primary_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#log_analytics_primary_key Pipeline#log_analytics_primary_key}
   */
   readonly logAnalyticsPrimaryKey?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#log_analytics_workspace_id Pipeline#log_analytics_workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#log_analytics_workspace_id Pipeline#log_analytics_workspace_id}
   */
   readonly logAnalyticsWorkspaceId?: string;
 }
@@ -648,25 +648,25 @@ export class PipelineClusterAzureAttributesLogAnalyticsInfoOutputReference exten
 }
 export interface PipelineClusterAzureAttributes {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#availability Pipeline#availability}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#availability Pipeline#availability}
   */
   readonly availability?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#capacity_reservation_group Pipeline#capacity_reservation_group}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#capacity_reservation_group Pipeline#capacity_reservation_group}
   */
   readonly capacityReservationGroup?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#first_on_demand Pipeline#first_on_demand}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#first_on_demand Pipeline#first_on_demand}
   */
   readonly firstOnDemand?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#spot_bid_max_price Pipeline#spot_bid_max_price}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#spot_bid_max_price Pipeline#spot_bid_max_price}
   */
   readonly spotBidMaxPrice?: number;
   /**
   * log_analytics_info block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#log_analytics_info Pipeline#log_analytics_info}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#log_analytics_info Pipeline#log_analytics_info}
   */
   readonly logAnalyticsInfo?: PipelineClusterAzureAttributesLogAnalyticsInfo;
 }
@@ -866,7 +866,7 @@ export class PipelineClusterAzureAttributesOutputReference extends cdktn.Complex
 }
 export interface PipelineClusterClusterLogConfDbfs {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#destination Pipeline#destination}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#destination Pipeline#destination}
   */
   readonly destination: string;
 }
@@ -947,31 +947,31 @@ export class PipelineClusterClusterLogConfDbfsOutputReference extends cdktn.Comp
 }
 export interface PipelineClusterClusterLogConfS3 {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#canned_acl Pipeline#canned_acl}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#canned_acl Pipeline#canned_acl}
   */
   readonly cannedAcl?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#destination Pipeline#destination}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#destination Pipeline#destination}
   */
   readonly destination: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#enable_encryption Pipeline#enable_encryption}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#enable_encryption Pipeline#enable_encryption}
   */
   readonly enableEncryption?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#encryption_type Pipeline#encryption_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#encryption_type Pipeline#encryption_type}
   */
   readonly encryptionType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#endpoint Pipeline#endpoint}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#endpoint Pipeline#endpoint}
   */
   readonly endpoint?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#kms_key Pipeline#kms_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#kms_key Pipeline#kms_key}
   */
   readonly kmsKey?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#region Pipeline#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#region Pipeline#region}
   */
   readonly region?: string;
 }
@@ -1226,7 +1226,7 @@ export class PipelineClusterClusterLogConfS3OutputReference extends cdktn.Comple
 }
 export interface PipelineClusterClusterLogConfVolumes {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#destination Pipeline#destination}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#destination Pipeline#destination}
   */
   readonly destination: string;
 }
@@ -1309,19 +1309,19 @@ export interface PipelineClusterClusterLogConf {
   /**
   * dbfs block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#dbfs Pipeline#dbfs}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#dbfs Pipeline#dbfs}
   */
   readonly dbfs?: PipelineClusterClusterLogConfDbfs;
   /**
   * s3 block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#s3 Pipeline#s3}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#s3 Pipeline#s3}
   */
   readonly s3?: PipelineClusterClusterLogConfS3;
   /**
   * volumes block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#volumes Pipeline#volumes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#volumes Pipeline#volumes}
   */
   readonly volumes?: PipelineClusterClusterLogConfVolumes;
 }
@@ -1463,27 +1463,27 @@ export class PipelineClusterClusterLogConfOutputReference extends cdktn.ComplexO
 }
 export interface PipelineClusterGcpAttributes {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#availability Pipeline#availability}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#availability Pipeline#availability}
   */
   readonly availability?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#confidential_compute_type Pipeline#confidential_compute_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#confidential_compute_type Pipeline#confidential_compute_type}
   */
   readonly confidentialComputeType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#first_on_demand Pipeline#first_on_demand}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#first_on_demand Pipeline#first_on_demand}
   */
   readonly firstOnDemand?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#google_service_account Pipeline#google_service_account}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#google_service_account Pipeline#google_service_account}
   */
   readonly googleServiceAccount?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#local_ssd_count Pipeline#local_ssd_count}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#local_ssd_count Pipeline#local_ssd_count}
   */
   readonly localSsdCount?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#zone_id Pipeline#zone_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#zone_id Pipeline#zone_id}
   */
   readonly zoneId?: string;
 }
@@ -1712,7 +1712,7 @@ export class PipelineClusterGcpAttributesOutputReference extends cdktn.ComplexOb
 }
 export interface PipelineClusterInitScriptsAbfss {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#destination Pipeline#destination}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#destination Pipeline#destination}
   */
   readonly destination: string;
 }
@@ -1793,7 +1793,7 @@ export class PipelineClusterInitScriptsAbfssOutputReference extends cdktn.Comple
 }
 export interface PipelineClusterInitScriptsDbfs {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#destination Pipeline#destination}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#destination Pipeline#destination}
   */
   readonly destination: string;
 }
@@ -1874,7 +1874,7 @@ export class PipelineClusterInitScriptsDbfsOutputReference extends cdktn.Complex
 }
 export interface PipelineClusterInitScriptsFile {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#destination Pipeline#destination}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#destination Pipeline#destination}
   */
   readonly destination: string;
 }
@@ -1955,7 +1955,7 @@ export class PipelineClusterInitScriptsFileOutputReference extends cdktn.Complex
 }
 export interface PipelineClusterInitScriptsGcs {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#destination Pipeline#destination}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#destination Pipeline#destination}
   */
   readonly destination: string;
 }
@@ -2036,31 +2036,31 @@ export class PipelineClusterInitScriptsGcsOutputReference extends cdktn.ComplexO
 }
 export interface PipelineClusterInitScriptsS3 {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#canned_acl Pipeline#canned_acl}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#canned_acl Pipeline#canned_acl}
   */
   readonly cannedAcl?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#destination Pipeline#destination}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#destination Pipeline#destination}
   */
   readonly destination: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#enable_encryption Pipeline#enable_encryption}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#enable_encryption Pipeline#enable_encryption}
   */
   readonly enableEncryption?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#encryption_type Pipeline#encryption_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#encryption_type Pipeline#encryption_type}
   */
   readonly encryptionType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#endpoint Pipeline#endpoint}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#endpoint Pipeline#endpoint}
   */
   readonly endpoint?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#kms_key Pipeline#kms_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#kms_key Pipeline#kms_key}
   */
   readonly kmsKey?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#region Pipeline#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#region Pipeline#region}
   */
   readonly region?: string;
 }
@@ -2315,7 +2315,7 @@ export class PipelineClusterInitScriptsS3OutputReference extends cdktn.ComplexOb
 }
 export interface PipelineClusterInitScriptsVolumes {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#destination Pipeline#destination}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#destination Pipeline#destination}
   */
   readonly destination: string;
 }
@@ -2396,7 +2396,7 @@ export class PipelineClusterInitScriptsVolumesOutputReference extends cdktn.Comp
 }
 export interface PipelineClusterInitScriptsWorkspace {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#destination Pipeline#destination}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#destination Pipeline#destination}
   */
   readonly destination: string;
 }
@@ -2479,43 +2479,43 @@ export interface PipelineClusterInitScripts {
   /**
   * abfss block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#abfss Pipeline#abfss}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#abfss Pipeline#abfss}
   */
   readonly abfss?: PipelineClusterInitScriptsAbfss;
   /**
   * dbfs block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#dbfs Pipeline#dbfs}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#dbfs Pipeline#dbfs}
   */
   readonly dbfs?: PipelineClusterInitScriptsDbfs;
   /**
   * file block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#file Pipeline#file}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#file Pipeline#file}
   */
   readonly file?: PipelineClusterInitScriptsFile;
   /**
   * gcs block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#gcs Pipeline#gcs}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#gcs Pipeline#gcs}
   */
   readonly gcs?: PipelineClusterInitScriptsGcs;
   /**
   * s3 block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#s3 Pipeline#s3}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#s3 Pipeline#s3}
   */
   readonly s3?: PipelineClusterInitScriptsS3;
   /**
   * volumes block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#volumes Pipeline#volumes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#volumes Pipeline#volumes}
   */
   readonly volumes?: PipelineClusterInitScriptsVolumes;
   /**
   * workspace block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#workspace Pipeline#workspace}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#workspace Pipeline#workspace}
   */
   readonly workspace?: PipelineClusterInitScriptsWorkspace;
 }
@@ -2805,91 +2805,91 @@ export class PipelineClusterInitScriptsList extends cdktn.ComplexList {
 }
 export interface PipelineCluster {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#apply_policy_default_values Pipeline#apply_policy_default_values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#apply_policy_default_values Pipeline#apply_policy_default_values}
   */
   readonly applyPolicyDefaultValues?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#custom_tags Pipeline#custom_tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#custom_tags Pipeline#custom_tags}
   */
   readonly customTags?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#driver_instance_pool_id Pipeline#driver_instance_pool_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#driver_instance_pool_id Pipeline#driver_instance_pool_id}
   */
   readonly driverInstancePoolId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#driver_node_type_id Pipeline#driver_node_type_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#driver_node_type_id Pipeline#driver_node_type_id}
   */
   readonly driverNodeTypeId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#enable_local_disk_encryption Pipeline#enable_local_disk_encryption}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#enable_local_disk_encryption Pipeline#enable_local_disk_encryption}
   */
   readonly enableLocalDiskEncryption?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#instance_pool_id Pipeline#instance_pool_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#instance_pool_id Pipeline#instance_pool_id}
   */
   readonly instancePoolId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#label Pipeline#label}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#label Pipeline#label}
   */
   readonly label?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#node_type_id Pipeline#node_type_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#node_type_id Pipeline#node_type_id}
   */
   readonly nodeTypeId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#num_workers Pipeline#num_workers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#num_workers Pipeline#num_workers}
   */
   readonly numWorkers?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#policy_id Pipeline#policy_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#policy_id Pipeline#policy_id}
   */
   readonly policyId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#spark_conf Pipeline#spark_conf}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#spark_conf Pipeline#spark_conf}
   */
   readonly sparkConf?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#spark_env_vars Pipeline#spark_env_vars}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#spark_env_vars Pipeline#spark_env_vars}
   */
   readonly sparkEnvVars?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#ssh_public_keys Pipeline#ssh_public_keys}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#ssh_public_keys Pipeline#ssh_public_keys}
   */
   readonly sshPublicKeys?: string[];
   /**
   * autoscale block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#autoscale Pipeline#autoscale}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#autoscale Pipeline#autoscale}
   */
   readonly autoscale?: PipelineClusterAutoscale;
   /**
   * aws_attributes block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#aws_attributes Pipeline#aws_attributes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#aws_attributes Pipeline#aws_attributes}
   */
   readonly awsAttributes?: PipelineClusterAwsAttributes;
   /**
   * azure_attributes block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#azure_attributes Pipeline#azure_attributes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#azure_attributes Pipeline#azure_attributes}
   */
   readonly azureAttributes?: PipelineClusterAzureAttributes;
   /**
   * cluster_log_conf block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#cluster_log_conf Pipeline#cluster_log_conf}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#cluster_log_conf Pipeline#cluster_log_conf}
   */
   readonly clusterLogConf?: PipelineClusterClusterLogConf;
   /**
   * gcp_attributes block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#gcp_attributes Pipeline#gcp_attributes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#gcp_attributes Pipeline#gcp_attributes}
   */
   readonly gcpAttributes?: PipelineClusterGcpAttributes;
   /**
   * init_scripts block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#init_scripts Pipeline#init_scripts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#init_scripts Pipeline#init_scripts}
   */
   readonly initScripts?: PipelineClusterInitScripts[] | cdktn.IResolvable;
 }
@@ -3527,19 +3527,19 @@ export class PipelineClusterList extends cdktn.ComplexList {
 }
 export interface PipelineDeployment {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#deployment_id Pipeline#deployment_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#deployment_id Pipeline#deployment_id}
   */
   readonly deploymentId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#kind Pipeline#kind}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#kind Pipeline#kind}
   */
   readonly kind: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#metadata_file_path Pipeline#metadata_file_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#metadata_file_path Pipeline#metadata_file_path}
   */
   readonly metadataFilePath?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#version_id Pipeline#version_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#version_id Pipeline#version_id}
   */
   readonly versionId?: string;
 }
@@ -3707,11 +3707,11 @@ export class PipelineDeploymentOutputReference extends cdktn.ComplexObject {
 }
 export interface PipelineEnvironment {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#dependencies Pipeline#dependencies}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#dependencies Pipeline#dependencies}
   */
   readonly dependencies?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#environment_version Pipeline#environment_version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#environment_version Pipeline#environment_version}
   */
   readonly environmentVersion?: string;
 }
@@ -3824,15 +3824,15 @@ export class PipelineEnvironmentOutputReference extends cdktn.ComplexObject {
 }
 export interface PipelineEventLog {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#catalog Pipeline#catalog}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#catalog Pipeline#catalog}
   */
   readonly catalog?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#name Pipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#name Pipeline#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema Pipeline#schema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema Pipeline#schema}
   */
   readonly schema?: string;
 }
@@ -3971,11 +3971,11 @@ export class PipelineEventLogOutputReference extends cdktn.ComplexObject {
 }
 export interface PipelineFilters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#exclude Pipeline#exclude}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#exclude Pipeline#exclude}
   */
   readonly exclude?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#include Pipeline#include}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#include Pipeline#include}
   */
   readonly include?: string[];
 }
@@ -4088,7 +4088,7 @@ export class PipelineFiltersOutputReference extends cdktn.ComplexObject {
 }
 export interface PipelineGatewayDefinitionConnectionParameters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#source_catalog Pipeline#source_catalog}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#source_catalog Pipeline#source_catalog}
   */
   readonly sourceCatalog?: string;
 }
@@ -4172,29 +4172,29 @@ export class PipelineGatewayDefinitionConnectionParametersOutputReference extend
 }
 export interface PipelineGatewayDefinition {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#connection_id Pipeline#connection_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#connection_id Pipeline#connection_id}
   */
   readonly connectionId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#connection_name Pipeline#connection_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#connection_name Pipeline#connection_name}
   */
   readonly connectionName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#gateway_storage_catalog Pipeline#gateway_storage_catalog}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#gateway_storage_catalog Pipeline#gateway_storage_catalog}
   */
   readonly gatewayStorageCatalog: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#gateway_storage_name Pipeline#gateway_storage_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#gateway_storage_name Pipeline#gateway_storage_name}
   */
   readonly gatewayStorageName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#gateway_storage_schema Pipeline#gateway_storage_schema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#gateway_storage_schema Pipeline#gateway_storage_schema}
   */
   readonly gatewayStorageSchema: string;
   /**
   * connection_parameters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#connection_parameters Pipeline#connection_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#connection_parameters Pipeline#connection_parameters}
   */
   readonly connectionParameters?: PipelineGatewayDefinitionConnectionParameters;
 }
@@ -4414,15 +4414,15 @@ export class PipelineGatewayDefinitionOutputReference extends cdktn.ComplexObjec
 }
 export interface PipelineIngestionDefinitionDataStagingOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#catalog_name Pipeline#catalog_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#catalog_name Pipeline#catalog_name}
   */
   readonly catalogName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_name Pipeline#schema_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_name Pipeline#schema_name}
   */
   readonly schemaName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#volume_name Pipeline#volume_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#volume_name Pipeline#volume_name}
   */
   readonly volumeName?: string;
 }
@@ -4558,15 +4558,15 @@ export class PipelineIngestionDefinitionDataStagingOptionsOutputReference extend
 }
 export interface PipelineIngestionDefinitionFullRefreshWindow {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#days_of_week Pipeline#days_of_week}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#days_of_week Pipeline#days_of_week}
   */
   readonly daysOfWeek?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#start_hour Pipeline#start_hour}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#start_hour Pipeline#start_hour}
   */
   readonly startHour: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#time_zone_id Pipeline#time_zone_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#time_zone_id Pipeline#time_zone_id}
   */
   readonly timeZoneId?: string;
 }
@@ -4705,11 +4705,11 @@ export class PipelineIngestionDefinitionFullRefreshWindowOutputReference extends
 }
 export interface PipelineIngestionDefinitionObjectsReportTableConfigurationAutoFullRefreshPolicy {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#enabled Pipeline#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#enabled Pipeline#enabled}
   */
   readonly enabled: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#min_interval_hours Pipeline#min_interval_hours}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#min_interval_hours Pipeline#min_interval_hours}
   */
   readonly minIntervalHours?: number;
 }
@@ -4819,15 +4819,15 @@ export class PipelineIngestionDefinitionObjectsReportTableConfigurationAutoFullR
 }
 export interface PipelineIngestionDefinitionObjectsReportTableConfigurationQueryBasedConnectorConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#cursor_columns Pipeline#cursor_columns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#cursor_columns Pipeline#cursor_columns}
   */
   readonly cursorColumns?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#deletion_condition Pipeline#deletion_condition}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#deletion_condition Pipeline#deletion_condition}
   */
   readonly deletionCondition?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#hard_deletion_sync_min_interval_in_seconds Pipeline#hard_deletion_sync_min_interval_in_seconds}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#hard_deletion_sync_min_interval_in_seconds Pipeline#hard_deletion_sync_min_interval_in_seconds}
   */
   readonly hardDeletionSyncMinIntervalInSeconds?: number;
 }
@@ -4969,11 +4969,11 @@ export class PipelineIngestionDefinitionObjectsReportTableConfigurationQueryBase
 }
 export interface PipelineIngestionDefinitionObjectsReportTableConfigurationWorkdayReportParametersReportParameters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#key Pipeline#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#key Pipeline#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#value Pipeline#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#value Pipeline#value}
   */
   readonly value?: string;
 }
@@ -5118,17 +5118,17 @@ export class PipelineIngestionDefinitionObjectsReportTableConfigurationWorkdayRe
 }
 export interface PipelineIngestionDefinitionObjectsReportTableConfigurationWorkdayReportParameters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#incremental Pipeline#incremental}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#incremental Pipeline#incremental}
   */
   readonly incremental?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#parameters Pipeline#parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#parameters Pipeline#parameters}
   */
   readonly parameters?: { [key: string]: string };
   /**
   * report_parameters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#report_parameters Pipeline#report_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#report_parameters Pipeline#report_parameters}
   */
   readonly reportParameters?: PipelineIngestionDefinitionObjectsReportTableConfigurationWorkdayReportParametersReportParameters[] | cdktn.IResolvable;
 }
@@ -5270,65 +5270,65 @@ export class PipelineIngestionDefinitionObjectsReportTableConfigurationWorkdayRe
 }
 export interface PipelineIngestionDefinitionObjectsReportTableConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#clustering_columns Pipeline#clustering_columns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#clustering_columns Pipeline#clustering_columns}
   */
   readonly clusteringColumns?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#enable_auto_clustering Pipeline#enable_auto_clustering}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#enable_auto_clustering Pipeline#enable_auto_clustering}
   */
   readonly enableAutoClustering?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#exclude_columns Pipeline#exclude_columns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#exclude_columns Pipeline#exclude_columns}
   */
   readonly excludeColumns?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#include_columns Pipeline#include_columns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#include_columns Pipeline#include_columns}
   */
   readonly includeColumns?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#primary_keys Pipeline#primary_keys}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#primary_keys Pipeline#primary_keys}
   */
   readonly primaryKeys?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#row_filter Pipeline#row_filter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#row_filter Pipeline#row_filter}
   */
   readonly rowFilter?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#salesforce_include_formula_fields Pipeline#salesforce_include_formula_fields}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#salesforce_include_formula_fields Pipeline#salesforce_include_formula_fields}
   */
   readonly salesforceIncludeFormulaFields?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#scd_type Pipeline#scd_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#scd_type Pipeline#scd_type}
   */
   readonly scdType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#sequence_by Pipeline#sequence_by}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#sequence_by Pipeline#sequence_by}
   */
   readonly sequenceBy?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#source_metadata_column Pipeline#source_metadata_column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#source_metadata_column Pipeline#source_metadata_column}
   */
   readonly sourceMetadataColumn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#table_properties Pipeline#table_properties}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#table_properties Pipeline#table_properties}
   */
   readonly tableProperties?: { [key: string]: string };
   /**
   * auto_full_refresh_policy block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#auto_full_refresh_policy Pipeline#auto_full_refresh_policy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#auto_full_refresh_policy Pipeline#auto_full_refresh_policy}
   */
   readonly autoFullRefreshPolicy?: PipelineIngestionDefinitionObjectsReportTableConfigurationAutoFullRefreshPolicy;
   /**
   * query_based_connector_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#query_based_connector_config Pipeline#query_based_connector_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#query_based_connector_config Pipeline#query_based_connector_config}
   */
   readonly queryBasedConnectorConfig?: PipelineIngestionDefinitionObjectsReportTableConfigurationQueryBasedConnectorConfig;
   /**
   * workday_report_parameters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#workday_report_parameters Pipeline#workday_report_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#workday_report_parameters Pipeline#workday_report_parameters}
   */
   readonly workdayReportParameters?: PipelineIngestionDefinitionObjectsReportTableConfigurationWorkdayReportParameters;
 }
@@ -5789,25 +5789,25 @@ export class PipelineIngestionDefinitionObjectsReportTableConfigurationOutputRef
 }
 export interface PipelineIngestionDefinitionObjectsReport {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#destination_catalog Pipeline#destination_catalog}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#destination_catalog Pipeline#destination_catalog}
   */
   readonly destinationCatalog: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#destination_schema Pipeline#destination_schema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#destination_schema Pipeline#destination_schema}
   */
   readonly destinationSchema: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#destination_table Pipeline#destination_table}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#destination_table Pipeline#destination_table}
   */
   readonly destinationTable?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#source_url Pipeline#source_url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#source_url Pipeline#source_url}
   */
   readonly sourceUrl: string;
   /**
   * table_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#table_configuration Pipeline#table_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#table_configuration Pipeline#table_configuration}
   */
   readonly tableConfiguration?: PipelineIngestionDefinitionObjectsReportTableConfiguration;
 }
@@ -5996,9 +5996,398 @@ export class PipelineIngestionDefinitionObjectsReportOutputReference extends cdk
     return this._tableConfiguration.internalValue;
   }
 }
+export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptionsCustomReportOptions {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#calculated_metrics Pipeline#calculated_metrics}
+  */
+  readonly calculatedMetrics?: string[];
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#dimensions Pipeline#dimensions}
+  */
+  readonly dimensions?: string[];
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#include_all_report_suites Pipeline#include_all_report_suites}
+  */
+  readonly includeAllReportSuites: boolean | cdktn.IResolvable;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#include_specific_report_suites Pipeline#include_specific_report_suites}
+  */
+  readonly includeSpecificReportSuites?: string[];
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#metrics Pipeline#metrics}
+  */
+  readonly metrics?: string[];
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#segments Pipeline#segments}
+  */
+  readonly segments?: string[];
+}
+
+export function pipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptionsCustomReportOptionsToTerraform(struct?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptionsCustomReportOptionsOutputReference | PipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptionsCustomReportOptions): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    calculated_metrics: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.calculatedMetrics),
+    dimensions: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.dimensions),
+    include_all_report_suites: cdktn.booleanToTerraform(struct!.includeAllReportSuites),
+    include_specific_report_suites: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.includeSpecificReportSuites),
+    metrics: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.metrics),
+    segments: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.segments),
+  }
+}
+
+
+export function pipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptionsCustomReportOptionsToHclTerraform(struct?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptionsCustomReportOptionsOutputReference | PipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptionsCustomReportOptions): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    calculated_metrics: {
+      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.calculatedMetrics),
+      isBlock: false,
+      type: "list",
+      storageClassType: "stringList",
+    },
+    dimensions: {
+      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.dimensions),
+      isBlock: false,
+      type: "list",
+      storageClassType: "stringList",
+    },
+    include_all_report_suites: {
+      value: cdktn.booleanToHclTerraform(struct!.includeAllReportSuites),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+    include_specific_report_suites: {
+      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.includeSpecificReportSuites),
+      isBlock: false,
+      type: "list",
+      storageClassType: "stringList",
+    },
+    metrics: {
+      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.metrics),
+      isBlock: false,
+      type: "list",
+      storageClassType: "stringList",
+    },
+    segments: {
+      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.segments),
+      isBlock: false,
+      type: "list",
+      storageClassType: "stringList",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptionsCustomReportOptionsOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false, 0);
+  }
+
+  public get internalValue(): PipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptionsCustomReportOptions | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._calculatedMetrics !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.calculatedMetrics = this._calculatedMetrics;
+    }
+    if (this._dimensions !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.dimensions = this._dimensions;
+    }
+    if (this._includeAllReportSuites !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.includeAllReportSuites = this._includeAllReportSuites;
+    }
+    if (this._includeSpecificReportSuites !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.includeSpecificReportSuites = this._includeSpecificReportSuites;
+    }
+    if (this._metrics !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.metrics = this._metrics;
+    }
+    if (this._segments !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.segments = this._segments;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptionsCustomReportOptions | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this._calculatedMetrics = undefined;
+      this._dimensions = undefined;
+      this._includeAllReportSuites = undefined;
+      this._includeSpecificReportSuites = undefined;
+      this._metrics = undefined;
+      this._segments = undefined;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this._calculatedMetrics = value.calculatedMetrics;
+      this._dimensions = value.dimensions;
+      this._includeAllReportSuites = value.includeAllReportSuites;
+      this._includeSpecificReportSuites = value.includeSpecificReportSuites;
+      this._metrics = value.metrics;
+      this._segments = value.segments;
+    }
+  }
+
+  // calculated_metrics - computed: false, optional: true, required: false
+  private _calculatedMetrics?: string[]; 
+  public get calculatedMetrics() {
+    return this.getListAttribute('calculated_metrics');
+  }
+  public set calculatedMetrics(value: string[]) {
+    this._calculatedMetrics = value;
+  }
+  public resetCalculatedMetrics() {
+    this._calculatedMetrics = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get calculatedMetricsInput() {
+    return this._calculatedMetrics;
+  }
+
+  // dimensions - computed: false, optional: true, required: false
+  private _dimensions?: string[]; 
+  public get dimensions() {
+    return this.getListAttribute('dimensions');
+  }
+  public set dimensions(value: string[]) {
+    this._dimensions = value;
+  }
+  public resetDimensions() {
+    this._dimensions = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get dimensionsInput() {
+    return this._dimensions;
+  }
+
+  // include_all_report_suites - computed: false, optional: false, required: true
+  private _includeAllReportSuites?: boolean | cdktn.IResolvable; 
+  public get includeAllReportSuites() {
+    return this.getBooleanAttribute('include_all_report_suites');
+  }
+  public set includeAllReportSuites(value: boolean | cdktn.IResolvable) {
+    this._includeAllReportSuites = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get includeAllReportSuitesInput() {
+    return this._includeAllReportSuites;
+  }
+
+  // include_specific_report_suites - computed: false, optional: true, required: false
+  private _includeSpecificReportSuites?: string[]; 
+  public get includeSpecificReportSuites() {
+    return this.getListAttribute('include_specific_report_suites');
+  }
+  public set includeSpecificReportSuites(value: string[]) {
+    this._includeSpecificReportSuites = value;
+  }
+  public resetIncludeSpecificReportSuites() {
+    this._includeSpecificReportSuites = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get includeSpecificReportSuitesInput() {
+    return this._includeSpecificReportSuites;
+  }
+
+  // metrics - computed: false, optional: true, required: false
+  private _metrics?: string[]; 
+  public get metrics() {
+    return this.getListAttribute('metrics');
+  }
+  public set metrics(value: string[]) {
+    this._metrics = value;
+  }
+  public resetMetrics() {
+    this._metrics = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get metricsInput() {
+    return this._metrics;
+  }
+
+  // segments - computed: false, optional: true, required: false
+  private _segments?: string[]; 
+  public get segments() {
+    return this.getListAttribute('segments');
+  }
+  public set segments(value: string[]) {
+    this._segments = value;
+  }
+  public resetSegments() {
+    this._segments = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get segmentsInput() {
+    return this._segments;
+  }
+}
+export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptions {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#aggregation_window Pipeline#aggregation_window}
+  */
+  readonly aggregationWindow: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#sync_start_date Pipeline#sync_start_date}
+  */
+  readonly syncStartDate: string;
+  /**
+  * custom_report_options block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#custom_report_options Pipeline#custom_report_options}
+  */
+  readonly customReportOptions: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptionsCustomReportOptions;
+}
+
+export function pipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptionsToTerraform(struct?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptionsOutputReference | PipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptions): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    aggregation_window: cdktn.stringToTerraform(struct!.aggregationWindow),
+    sync_start_date: cdktn.stringToTerraform(struct!.syncStartDate),
+    custom_report_options: pipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptionsCustomReportOptionsToTerraform(struct!.customReportOptions),
+  }
+}
+
+
+export function pipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptionsToHclTerraform(struct?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptionsOutputReference | PipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptions): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    aggregation_window: {
+      value: cdktn.stringToHclTerraform(struct!.aggregationWindow),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    sync_start_date: {
+      value: cdktn.stringToHclTerraform(struct!.syncStartDate),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    custom_report_options: {
+      value: pipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptionsCustomReportOptionsToHclTerraform(struct!.customReportOptions),
+      isBlock: true,
+      type: "list",
+      storageClassType: "PipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptionsCustomReportOptionsList",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptionsOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false, 0);
+  }
+
+  public get internalValue(): PipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptions | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._aggregationWindow !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.aggregationWindow = this._aggregationWindow;
+    }
+    if (this._syncStartDate !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.syncStartDate = this._syncStartDate;
+    }
+    if (this._customReportOptions?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.customReportOptions = this._customReportOptions?.internalValue;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptions | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this._aggregationWindow = undefined;
+      this._syncStartDate = undefined;
+      this._customReportOptions.internalValue = undefined;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this._aggregationWindow = value.aggregationWindow;
+      this._syncStartDate = value.syncStartDate;
+      this._customReportOptions.internalValue = value.customReportOptions;
+    }
+  }
+
+  // aggregation_window - computed: false, optional: false, required: true
+  private _aggregationWindow?: string; 
+  public get aggregationWindow() {
+    return this.getStringAttribute('aggregation_window');
+  }
+  public set aggregationWindow(value: string) {
+    this._aggregationWindow = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get aggregationWindowInput() {
+    return this._aggregationWindow;
+  }
+
+  // sync_start_date - computed: false, optional: false, required: true
+  private _syncStartDate?: string; 
+  public get syncStartDate() {
+    return this.getStringAttribute('sync_start_date');
+  }
+  public set syncStartDate(value: string) {
+    this._syncStartDate = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get syncStartDateInput() {
+    return this._syncStartDate;
+  }
+
+  // custom_report_options - computed: false, optional: false, required: true
+  private _customReportOptions = new PipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptionsCustomReportOptionsOutputReference(this, "custom_report_options");
+  public get customReportOptions() {
+    return this._customReportOptions;
+  }
+  public putCustomReportOptions(value: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptionsCustomReportOptions) {
+    this._customReportOptions.internalValue = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get customReportOptionsInput() {
+    return this._customReportOptions.internalValue;
+  }
+}
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsApiSourceConnectorOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#options Pipeline#options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#options Pipeline#options}
   */
   readonly options?: { [key: string]: string };
 }
@@ -6082,7 +6471,7 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsApiSourceCo
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsConfluenceOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#include_confluence_spaces Pipeline#include_confluence_spaces}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#include_confluence_spaces Pipeline#include_confluence_spaces}
   */
   readonly includeConfluenceSpaces?: string[];
 }
@@ -6166,15 +6555,15 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsConfluenceO
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsGdriveOptionsFileIngestionOptionsFileFilters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#modified_after Pipeline#modified_after}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#modified_after Pipeline#modified_after}
   */
   readonly modifiedAfter?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#modified_before Pipeline#modified_before}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#modified_before Pipeline#modified_before}
   */
   readonly modifiedBefore?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#path_filter Pipeline#path_filter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#path_filter Pipeline#path_filter}
   */
   readonly pathFilter?: string;
 }
@@ -6348,49 +6737,49 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsGdriveOptio
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsGdriveOptionsFileIngestionOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#corrupt_record_column Pipeline#corrupt_record_column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#corrupt_record_column Pipeline#corrupt_record_column}
   */
   readonly corruptRecordColumn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#format Pipeline#format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#format Pipeline#format}
   */
   readonly format?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#format_options Pipeline#format_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#format_options Pipeline#format_options}
   */
   readonly formatOptions?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#ignore_corrupt_files Pipeline#ignore_corrupt_files}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#ignore_corrupt_files Pipeline#ignore_corrupt_files}
   */
   readonly ignoreCorruptFiles?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#infer_column_types Pipeline#infer_column_types}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#infer_column_types Pipeline#infer_column_types}
   */
   readonly inferColumnTypes?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#reader_case_sensitive Pipeline#reader_case_sensitive}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#reader_case_sensitive Pipeline#reader_case_sensitive}
   */
   readonly readerCaseSensitive?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#rescued_data_column Pipeline#rescued_data_column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#rescued_data_column Pipeline#rescued_data_column}
   */
   readonly rescuedDataColumn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_evolution_mode Pipeline#schema_evolution_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_evolution_mode Pipeline#schema_evolution_mode}
   */
   readonly schemaEvolutionMode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_hints Pipeline#schema_hints}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_hints Pipeline#schema_hints}
   */
   readonly schemaHints?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#single_variant_column Pipeline#single_variant_column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#single_variant_column Pipeline#single_variant_column}
   */
   readonly singleVariantColumn?: string;
   /**
   * file_filters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#file_filters Pipeline#file_filters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#file_filters Pipeline#file_filters}
   */
   readonly fileFilters?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsGdriveOptionsFileIngestionOptionsFileFilters[] | cdktn.IResolvable;
 }
@@ -6764,17 +7153,17 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsGdriveOptio
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsGdriveOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#entity_type Pipeline#entity_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#entity_type Pipeline#entity_type}
   */
   readonly entityType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#url Pipeline#url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#url Pipeline#url}
   */
   readonly url?: string;
   /**
   * file_ingestion_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#file_ingestion_options Pipeline#file_ingestion_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#file_ingestion_options Pipeline#file_ingestion_options}
   */
   readonly fileIngestionOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsGdriveOptionsFileIngestionOptions;
 }
@@ -6916,19 +7305,19 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsGdriveOptio
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsGoogleAdsOptionsCustomReportOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#metrics Pipeline#metrics}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#metrics Pipeline#metrics}
   */
   readonly metrics?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#resource Pipeline#resource}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#resource Pipeline#resource}
   */
   readonly resource: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#resource_fields Pipeline#resource_fields}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#resource_fields Pipeline#resource_fields}
   */
   readonly resourceFields?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#segments Pipeline#segments}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#segments Pipeline#segments}
   */
   readonly segments?: string[];
 }
@@ -7096,21 +7485,21 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsGoogleAdsOp
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsGoogleAdsOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#lookback_window_days Pipeline#lookback_window_days}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#lookback_window_days Pipeline#lookback_window_days}
   */
   readonly lookbackWindowDays?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#manager_account_id Pipeline#manager_account_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#manager_account_id Pipeline#manager_account_id}
   */
   readonly managerAccountId: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#sync_start_date Pipeline#sync_start_date}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#sync_start_date Pipeline#sync_start_date}
   */
   readonly syncStartDate?: string;
   /**
   * custom_report_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#custom_report_options Pipeline#custom_report_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#custom_report_options Pipeline#custom_report_options}
   */
   readonly customReportOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsGoogleAdsOptionsCustomReportOptions;
 }
@@ -7278,7 +7667,7 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsGoogleAdsOp
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsJiraOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#include_jira_spaces Pipeline#include_jira_spaces}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#include_jira_spaces Pipeline#include_jira_spaces}
   */
   readonly includeJiraSpaces?: string[];
 }
@@ -7362,7 +7751,7 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsJiraOptions
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOptionsKeyTransformerAvroOptionsSchemaRegistryConfluentOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#subject Pipeline#subject}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#subject Pipeline#subject}
   */
   readonly subject?: string;
 }
@@ -7446,17 +7835,17 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOption
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOptionsKeyTransformerAvroOptionsSchemaRegistry {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#connection_name Pipeline#connection_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#connection_name Pipeline#connection_name}
   */
   readonly connectionName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#protobuf_message_name Pipeline#protobuf_message_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#protobuf_message_name Pipeline#protobuf_message_name}
   */
   readonly protobufMessageName?: string;
   /**
   * confluent_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#confluent_options Pipeline#confluent_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#confluent_options Pipeline#confluent_options}
   */
   readonly confluentOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOptionsKeyTransformerAvroOptionsSchemaRegistryConfluentOptions;
 }
@@ -7598,21 +7987,21 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOption
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOptionsKeyTransformerAvroOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#parse_mode Pipeline#parse_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#parse_mode Pipeline#parse_mode}
   */
   readonly parseMode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema Pipeline#schema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema Pipeline#schema}
   */
   readonly schema?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_file_path Pipeline#schema_file_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_file_path Pipeline#schema_file_path}
   */
   readonly schemaFilePath?: string;
   /**
   * schema_registry block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_registry Pipeline#schema_registry}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_registry Pipeline#schema_registry}
   */
   readonly schemaRegistry?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOptionsKeyTransformerAvroOptionsSchemaRegistry;
 }
@@ -7783,23 +8172,23 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOption
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOptionsKeyTransformerJsonOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#as_variant Pipeline#as_variant}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#as_variant Pipeline#as_variant}
   */
   readonly asVariant?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema Pipeline#schema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema Pipeline#schema}
   */
   readonly schema?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_evolution_mode Pipeline#schema_evolution_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_evolution_mode Pipeline#schema_evolution_mode}
   */
   readonly schemaEvolutionMode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_file_path Pipeline#schema_file_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_file_path Pipeline#schema_file_path}
   */
   readonly schemaFilePath?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_hints Pipeline#schema_hints}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_hints Pipeline#schema_hints}
   */
   readonly schemaHints?: string;
 }
@@ -7999,7 +8388,7 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOption
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOptionsKeyTransformerProtobufOptionsSchemaRegistryConfluentOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#subject Pipeline#subject}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#subject Pipeline#subject}
   */
   readonly subject?: string;
 }
@@ -8083,17 +8472,17 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOption
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOptionsKeyTransformerProtobufOptionsSchemaRegistry {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#connection_name Pipeline#connection_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#connection_name Pipeline#connection_name}
   */
   readonly connectionName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#protobuf_message_name Pipeline#protobuf_message_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#protobuf_message_name Pipeline#protobuf_message_name}
   */
   readonly protobufMessageName?: string;
   /**
   * confluent_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#confluent_options Pipeline#confluent_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#confluent_options Pipeline#confluent_options}
   */
   readonly confluentOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOptionsKeyTransformerProtobufOptionsSchemaRegistryConfluentOptions;
 }
@@ -8235,25 +8624,25 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOption
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOptionsKeyTransformerProtobufOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#desc_file_path Pipeline#desc_file_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#desc_file_path Pipeline#desc_file_path}
   */
   readonly descFilePath?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#message_name Pipeline#message_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#message_name Pipeline#message_name}
   */
   readonly messageName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#parse_mode Pipeline#parse_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#parse_mode Pipeline#parse_mode}
   */
   readonly parseMode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#recursive_fields_max_depth Pipeline#recursive_fields_max_depth}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#recursive_fields_max_depth Pipeline#recursive_fields_max_depth}
   */
   readonly recursiveFieldsMaxDepth?: number;
   /**
   * schema_registry block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_registry Pipeline#schema_registry}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_registry Pipeline#schema_registry}
   */
   readonly schemaRegistry?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOptionsKeyTransformerProtobufOptionsSchemaRegistry;
 }
@@ -8453,33 +8842,33 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOption
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOptionsKeyTransformer {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#format Pipeline#format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#format Pipeline#format}
   */
   readonly format?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#input_column Pipeline#input_column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#input_column Pipeline#input_column}
   */
   readonly inputColumn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#output_column Pipeline#output_column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#output_column Pipeline#output_column}
   */
   readonly outputColumn?: string;
   /**
   * avro_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#avro_options Pipeline#avro_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#avro_options Pipeline#avro_options}
   */
   readonly avroOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOptionsKeyTransformerAvroOptions;
   /**
   * json_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#json_options Pipeline#json_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#json_options Pipeline#json_options}
   */
   readonly jsonOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOptionsKeyTransformerJsonOptions;
   /**
   * protobuf_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#protobuf_options Pipeline#protobuf_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#protobuf_options Pipeline#protobuf_options}
   */
   readonly protobufOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOptionsKeyTransformerProtobufOptions;
 }
@@ -8708,7 +9097,7 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOption
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOptionsValueTransformerAvroOptionsSchemaRegistryConfluentOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#subject Pipeline#subject}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#subject Pipeline#subject}
   */
   readonly subject?: string;
 }
@@ -8792,17 +9181,17 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOption
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOptionsValueTransformerAvroOptionsSchemaRegistry {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#connection_name Pipeline#connection_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#connection_name Pipeline#connection_name}
   */
   readonly connectionName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#protobuf_message_name Pipeline#protobuf_message_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#protobuf_message_name Pipeline#protobuf_message_name}
   */
   readonly protobufMessageName?: string;
   /**
   * confluent_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#confluent_options Pipeline#confluent_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#confluent_options Pipeline#confluent_options}
   */
   readonly confluentOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOptionsValueTransformerAvroOptionsSchemaRegistryConfluentOptions;
 }
@@ -8944,21 +9333,21 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOption
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOptionsValueTransformerAvroOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#parse_mode Pipeline#parse_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#parse_mode Pipeline#parse_mode}
   */
   readonly parseMode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema Pipeline#schema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema Pipeline#schema}
   */
   readonly schema?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_file_path Pipeline#schema_file_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_file_path Pipeline#schema_file_path}
   */
   readonly schemaFilePath?: string;
   /**
   * schema_registry block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_registry Pipeline#schema_registry}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_registry Pipeline#schema_registry}
   */
   readonly schemaRegistry?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOptionsValueTransformerAvroOptionsSchemaRegistry;
 }
@@ -9129,23 +9518,23 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOption
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOptionsValueTransformerJsonOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#as_variant Pipeline#as_variant}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#as_variant Pipeline#as_variant}
   */
   readonly asVariant?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema Pipeline#schema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema Pipeline#schema}
   */
   readonly schema?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_evolution_mode Pipeline#schema_evolution_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_evolution_mode Pipeline#schema_evolution_mode}
   */
   readonly schemaEvolutionMode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_file_path Pipeline#schema_file_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_file_path Pipeline#schema_file_path}
   */
   readonly schemaFilePath?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_hints Pipeline#schema_hints}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_hints Pipeline#schema_hints}
   */
   readonly schemaHints?: string;
 }
@@ -9345,7 +9734,7 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOption
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOptionsValueTransformerProtobufOptionsSchemaRegistryConfluentOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#subject Pipeline#subject}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#subject Pipeline#subject}
   */
   readonly subject?: string;
 }
@@ -9429,17 +9818,17 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOption
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOptionsValueTransformerProtobufOptionsSchemaRegistry {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#connection_name Pipeline#connection_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#connection_name Pipeline#connection_name}
   */
   readonly connectionName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#protobuf_message_name Pipeline#protobuf_message_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#protobuf_message_name Pipeline#protobuf_message_name}
   */
   readonly protobufMessageName?: string;
   /**
   * confluent_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#confluent_options Pipeline#confluent_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#confluent_options Pipeline#confluent_options}
   */
   readonly confluentOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOptionsValueTransformerProtobufOptionsSchemaRegistryConfluentOptions;
 }
@@ -9581,25 +9970,25 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOption
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOptionsValueTransformerProtobufOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#desc_file_path Pipeline#desc_file_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#desc_file_path Pipeline#desc_file_path}
   */
   readonly descFilePath?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#message_name Pipeline#message_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#message_name Pipeline#message_name}
   */
   readonly messageName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#parse_mode Pipeline#parse_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#parse_mode Pipeline#parse_mode}
   */
   readonly parseMode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#recursive_fields_max_depth Pipeline#recursive_fields_max_depth}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#recursive_fields_max_depth Pipeline#recursive_fields_max_depth}
   */
   readonly recursiveFieldsMaxDepth?: number;
   /**
   * schema_registry block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_registry Pipeline#schema_registry}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_registry Pipeline#schema_registry}
   */
   readonly schemaRegistry?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOptionsValueTransformerProtobufOptionsSchemaRegistry;
 }
@@ -9799,33 +10188,33 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOption
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOptionsValueTransformer {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#format Pipeline#format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#format Pipeline#format}
   */
   readonly format?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#input_column Pipeline#input_column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#input_column Pipeline#input_column}
   */
   readonly inputColumn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#output_column Pipeline#output_column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#output_column Pipeline#output_column}
   */
   readonly outputColumn?: string;
   /**
   * avro_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#avro_options Pipeline#avro_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#avro_options Pipeline#avro_options}
   */
   readonly avroOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOptionsValueTransformerAvroOptions;
   /**
   * json_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#json_options Pipeline#json_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#json_options Pipeline#json_options}
   */
   readonly jsonOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOptionsValueTransformerJsonOptions;
   /**
   * protobuf_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#protobuf_options Pipeline#protobuf_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#protobuf_options Pipeline#protobuf_options}
   */
   readonly protobufOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOptionsValueTransformerProtobufOptions;
 }
@@ -10054,35 +10443,35 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOption
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#client_config Pipeline#client_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#client_config Pipeline#client_config}
   */
   readonly clientConfig?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#max_offsets_per_trigger Pipeline#max_offsets_per_trigger}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#max_offsets_per_trigger Pipeline#max_offsets_per_trigger}
   */
   readonly maxOffsetsPerTrigger?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#starting_offset Pipeline#starting_offset}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#starting_offset Pipeline#starting_offset}
   */
   readonly startingOffset?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#topic_pattern Pipeline#topic_pattern}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#topic_pattern Pipeline#topic_pattern}
   */
   readonly topicPattern?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#topics Pipeline#topics}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#topics Pipeline#topics}
   */
   readonly topics?: string[];
   /**
   * key_transformer block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#key_transformer Pipeline#key_transformer}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#key_transformer Pipeline#key_transformer}
   */
   readonly keyTransformer?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOptionsKeyTransformer;
   /**
   * value_transformer block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#value_transformer Pipeline#value_transformer}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#value_transformer Pipeline#value_transformer}
   */
   readonly valueTransformer?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOptionsValueTransformer;
 }
@@ -10340,19 +10729,19 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOption
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsLinkedinAdsOptionsCustomReportOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#entity_granularity Pipeline#entity_granularity}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#entity_granularity Pipeline#entity_granularity}
   */
   readonly entityGranularity?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#finder Pipeline#finder}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#finder Pipeline#finder}
   */
   readonly finder: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#metrics Pipeline#metrics}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#metrics Pipeline#metrics}
   */
   readonly metrics?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#time_granularity Pipeline#time_granularity}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#time_granularity Pipeline#time_granularity}
   */
   readonly timeGranularity?: string;
 }
@@ -10520,17 +10909,17 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsLinkedinAds
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsLinkedinAdsOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#lookback_window_days Pipeline#lookback_window_days}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#lookback_window_days Pipeline#lookback_window_days}
   */
   readonly lookbackWindowDays?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#sync_start_date Pipeline#sync_start_date}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#sync_start_date Pipeline#sync_start_date}
   */
   readonly syncStartDate?: string;
   /**
   * custom_report_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#custom_report_options Pipeline#custom_report_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#custom_report_options Pipeline#custom_report_options}
   */
   readonly customReportOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsLinkedinAdsOptionsCustomReportOptions;
 }
@@ -10672,7 +11061,7 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsLinkedinAds
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsMarketoOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#sync_start_date Pipeline#sync_start_date}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#sync_start_date Pipeline#sync_start_date}
   */
   readonly syncStartDate?: string;
 }
@@ -10756,27 +11145,27 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsMarketoOpti
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsMetaAdsOptionsCustomReportOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#action_attribution_windows Pipeline#action_attribution_windows}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#action_attribution_windows Pipeline#action_attribution_windows}
   */
   readonly actionAttributionWindows?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#action_breakdowns Pipeline#action_breakdowns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#action_breakdowns Pipeline#action_breakdowns}
   */
   readonly actionBreakdowns?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#action_report_time Pipeline#action_report_time}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#action_report_time Pipeline#action_report_time}
   */
   readonly actionReportTime?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#breakdowns Pipeline#breakdowns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#breakdowns Pipeline#breakdowns}
   */
   readonly breakdowns?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#level Pipeline#level}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#level Pipeline#level}
   */
   readonly level?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#time_increment Pipeline#time_increment}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#time_increment Pipeline#time_increment}
   */
   readonly timeIncrement?: string;
 }
@@ -11005,41 +11394,41 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsMetaAdsOpti
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsMetaAdsOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#action_attribution_windows Pipeline#action_attribution_windows}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#action_attribution_windows Pipeline#action_attribution_windows}
   */
   readonly actionAttributionWindows?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#action_breakdowns Pipeline#action_breakdowns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#action_breakdowns Pipeline#action_breakdowns}
   */
   readonly actionBreakdowns?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#action_report_time Pipeline#action_report_time}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#action_report_time Pipeline#action_report_time}
   */
   readonly actionReportTime?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#breakdowns Pipeline#breakdowns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#breakdowns Pipeline#breakdowns}
   */
   readonly breakdowns?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#custom_insights_lookback_window Pipeline#custom_insights_lookback_window}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#custom_insights_lookback_window Pipeline#custom_insights_lookback_window}
   */
   readonly customInsightsLookbackWindow?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#level Pipeline#level}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#level Pipeline#level}
   */
   readonly level?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#start_date Pipeline#start_date}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#start_date Pipeline#start_date}
   */
   readonly startDate?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#time_increment Pipeline#time_increment}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#time_increment Pipeline#time_increment}
   */
   readonly timeIncrement?: string;
   /**
   * custom_report_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#custom_report_options Pipeline#custom_report_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#custom_report_options Pipeline#custom_report_options}
   */
   readonly customReportOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsMetaAdsOptionsCustomReportOptions;
 }
@@ -11355,15 +11744,15 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsMetaAdsOpti
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsOnedriveOptionsFileIngestionOptionsFileFilters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#modified_after Pipeline#modified_after}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#modified_after Pipeline#modified_after}
   */
   readonly modifiedAfter?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#modified_before Pipeline#modified_before}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#modified_before Pipeline#modified_before}
   */
   readonly modifiedBefore?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#path_filter Pipeline#path_filter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#path_filter Pipeline#path_filter}
   */
   readonly pathFilter?: string;
 }
@@ -11537,49 +11926,49 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsOnedriveOpt
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsOnedriveOptionsFileIngestionOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#corrupt_record_column Pipeline#corrupt_record_column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#corrupt_record_column Pipeline#corrupt_record_column}
   */
   readonly corruptRecordColumn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#format Pipeline#format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#format Pipeline#format}
   */
   readonly format?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#format_options Pipeline#format_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#format_options Pipeline#format_options}
   */
   readonly formatOptions?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#ignore_corrupt_files Pipeline#ignore_corrupt_files}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#ignore_corrupt_files Pipeline#ignore_corrupt_files}
   */
   readonly ignoreCorruptFiles?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#infer_column_types Pipeline#infer_column_types}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#infer_column_types Pipeline#infer_column_types}
   */
   readonly inferColumnTypes?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#reader_case_sensitive Pipeline#reader_case_sensitive}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#reader_case_sensitive Pipeline#reader_case_sensitive}
   */
   readonly readerCaseSensitive?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#rescued_data_column Pipeline#rescued_data_column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#rescued_data_column Pipeline#rescued_data_column}
   */
   readonly rescuedDataColumn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_evolution_mode Pipeline#schema_evolution_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_evolution_mode Pipeline#schema_evolution_mode}
   */
   readonly schemaEvolutionMode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_hints Pipeline#schema_hints}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_hints Pipeline#schema_hints}
   */
   readonly schemaHints?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#single_variant_column Pipeline#single_variant_column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#single_variant_column Pipeline#single_variant_column}
   */
   readonly singleVariantColumn?: string;
   /**
   * file_filters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#file_filters Pipeline#file_filters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#file_filters Pipeline#file_filters}
   */
   readonly fileFilters?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsOnedriveOptionsFileIngestionOptionsFileFilters[] | cdktn.IResolvable;
 }
@@ -11953,17 +12342,17 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsOnedriveOpt
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsOnedriveOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#entity_type Pipeline#entity_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#entity_type Pipeline#entity_type}
   */
   readonly entityType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#url Pipeline#url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#url Pipeline#url}
   */
   readonly url?: string;
   /**
   * file_ingestion_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#file_ingestion_options Pipeline#file_ingestion_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#file_ingestion_options Pipeline#file_ingestion_options}
   */
   readonly fileIngestionOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsOnedriveOptionsFileIngestionOptions;
 }
@@ -12105,43 +12494,43 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsOnedriveOpt
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsOutlookOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#attachment_mode Pipeline#attachment_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#attachment_mode Pipeline#attachment_mode}
   */
   readonly attachmentMode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#body_format Pipeline#body_format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#body_format Pipeline#body_format}
   */
   readonly bodyFormat?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#folder_filter Pipeline#folder_filter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#folder_filter Pipeline#folder_filter}
   */
   readonly folderFilter?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#include_folders Pipeline#include_folders}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#include_folders Pipeline#include_folders}
   */
   readonly includeFolders?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#include_mailboxes Pipeline#include_mailboxes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#include_mailboxes Pipeline#include_mailboxes}
   */
   readonly includeMailboxes?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#include_senders Pipeline#include_senders}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#include_senders Pipeline#include_senders}
   */
   readonly includeSenders?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#include_subjects Pipeline#include_subjects}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#include_subjects Pipeline#include_subjects}
   */
   readonly includeSubjects?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#sender_filter Pipeline#sender_filter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#sender_filter Pipeline#sender_filter}
   */
   readonly senderFilter?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#start_date Pipeline#start_date}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#start_date Pipeline#start_date}
   */
   readonly startDate?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#subject_filter Pipeline#subject_filter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#subject_filter Pipeline#subject_filter}
   */
   readonly subjectFilter?: string[];
 }
@@ -12486,7 +12875,7 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsOutlookOpti
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsRabbitmqOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#queue Pipeline#queue}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#queue Pipeline#queue}
   */
   readonly queue: string;
 }
@@ -12567,11 +12956,11 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsRabbitmqOpt
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsRedditAdsOptionsCustomReportOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#breakdowns Pipeline#breakdowns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#breakdowns Pipeline#breakdowns}
   */
   readonly breakdowns?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#fields Pipeline#fields}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#fields Pipeline#fields}
   */
   readonly fields?: string[];
 }
@@ -12684,17 +13073,17 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsRedditAdsOp
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsRedditAdsOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#lookback_window_days Pipeline#lookback_window_days}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#lookback_window_days Pipeline#lookback_window_days}
   */
   readonly lookbackWindowDays?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#sync_start_date Pipeline#sync_start_date}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#sync_start_date Pipeline#sync_start_date}
   */
   readonly syncStartDate?: string;
   /**
   * custom_report_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#custom_report_options Pipeline#custom_report_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#custom_report_options Pipeline#custom_report_options}
   */
   readonly customReportOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsRedditAdsOptionsCustomReportOptions;
 }
@@ -12836,15 +13225,15 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsRedditAdsOp
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsSharepointOptionsFileIngestionOptionsFileFilters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#modified_after Pipeline#modified_after}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#modified_after Pipeline#modified_after}
   */
   readonly modifiedAfter?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#modified_before Pipeline#modified_before}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#modified_before Pipeline#modified_before}
   */
   readonly modifiedBefore?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#path_filter Pipeline#path_filter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#path_filter Pipeline#path_filter}
   */
   readonly pathFilter?: string;
 }
@@ -13018,49 +13407,49 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsSharepointO
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsSharepointOptionsFileIngestionOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#corrupt_record_column Pipeline#corrupt_record_column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#corrupt_record_column Pipeline#corrupt_record_column}
   */
   readonly corruptRecordColumn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#format Pipeline#format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#format Pipeline#format}
   */
   readonly format?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#format_options Pipeline#format_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#format_options Pipeline#format_options}
   */
   readonly formatOptions?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#ignore_corrupt_files Pipeline#ignore_corrupt_files}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#ignore_corrupt_files Pipeline#ignore_corrupt_files}
   */
   readonly ignoreCorruptFiles?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#infer_column_types Pipeline#infer_column_types}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#infer_column_types Pipeline#infer_column_types}
   */
   readonly inferColumnTypes?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#reader_case_sensitive Pipeline#reader_case_sensitive}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#reader_case_sensitive Pipeline#reader_case_sensitive}
   */
   readonly readerCaseSensitive?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#rescued_data_column Pipeline#rescued_data_column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#rescued_data_column Pipeline#rescued_data_column}
   */
   readonly rescuedDataColumn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_evolution_mode Pipeline#schema_evolution_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_evolution_mode Pipeline#schema_evolution_mode}
   */
   readonly schemaEvolutionMode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_hints Pipeline#schema_hints}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_hints Pipeline#schema_hints}
   */
   readonly schemaHints?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#single_variant_column Pipeline#single_variant_column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#single_variant_column Pipeline#single_variant_column}
   */
   readonly singleVariantColumn?: string;
   /**
   * file_filters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#file_filters Pipeline#file_filters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#file_filters Pipeline#file_filters}
   */
   readonly fileFilters?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsSharepointOptionsFileIngestionOptionsFileFilters[] | cdktn.IResolvable;
 }
@@ -13434,17 +13823,17 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsSharepointO
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsSharepointOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#entity_type Pipeline#entity_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#entity_type Pipeline#entity_type}
   */
   readonly entityType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#url Pipeline#url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#url Pipeline#url}
   */
   readonly url?: string;
   /**
   * file_ingestion_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#file_ingestion_options Pipeline#file_ingestion_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#file_ingestion_options Pipeline#file_ingestion_options}
   */
   readonly fileIngestionOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsSharepointOptionsFileIngestionOptions;
 }
@@ -13586,7 +13975,7 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsSharepointO
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsSmartsheetOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#enforce_schema Pipeline#enforce_schema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#enforce_schema Pipeline#enforce_schema}
   */
   readonly enforceSchema?: boolean | cdktn.IResolvable;
 }
@@ -13670,23 +14059,23 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsSmartsheetO
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsTiktokAdsOptionsCustomReportOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#data_level Pipeline#data_level}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#data_level Pipeline#data_level}
   */
   readonly dataLevel?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#dimensions Pipeline#dimensions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#dimensions Pipeline#dimensions}
   */
   readonly dimensions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#metrics Pipeline#metrics}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#metrics Pipeline#metrics}
   */
   readonly metrics?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#query_lifetime Pipeline#query_lifetime}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#query_lifetime Pipeline#query_lifetime}
   */
   readonly queryLifetime?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#report_type Pipeline#report_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#report_type Pipeline#report_type}
   */
   readonly reportType?: string;
 }
@@ -13886,37 +14275,37 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsTiktokAdsOp
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsTiktokAdsOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#data_level Pipeline#data_level}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#data_level Pipeline#data_level}
   */
   readonly dataLevel?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#dimensions Pipeline#dimensions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#dimensions Pipeline#dimensions}
   */
   readonly dimensions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#lookback_window_days Pipeline#lookback_window_days}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#lookback_window_days Pipeline#lookback_window_days}
   */
   readonly lookbackWindowDays?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#metrics Pipeline#metrics}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#metrics Pipeline#metrics}
   */
   readonly metrics?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#query_lifetime Pipeline#query_lifetime}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#query_lifetime Pipeline#query_lifetime}
   */
   readonly queryLifetime?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#report_type Pipeline#report_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#report_type Pipeline#report_type}
   */
   readonly reportType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#sync_start_date Pipeline#sync_start_date}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#sync_start_date Pipeline#sync_start_date}
   */
   readonly syncStartDate?: string;
   /**
   * custom_report_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#custom_report_options Pipeline#custom_report_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#custom_report_options Pipeline#custom_report_options}
   */
   readonly customReportOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsTiktokAdsOptionsCustomReportOptions;
 }
@@ -14203,7 +14592,7 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsTiktokAdsOp
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptionsZendeskSupportOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#start_date Pipeline#start_date}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#start_date Pipeline#start_date}
   */
   readonly startDate?: string;
 }
@@ -14287,105 +14676,111 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsZendeskSupp
 }
 export interface PipelineIngestionDefinitionObjectsSchemaConnectorOptions {
   /**
+  * adobe_analytics_options block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#adobe_analytics_options Pipeline#adobe_analytics_options}
+  */
+  readonly adobeAnalyticsOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptions;
+  /**
   * api_source_connector_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#api_source_connector_options Pipeline#api_source_connector_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#api_source_connector_options Pipeline#api_source_connector_options}
   */
   readonly apiSourceConnectorOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsApiSourceConnectorOptions;
   /**
   * confluence_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#confluence_options Pipeline#confluence_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#confluence_options Pipeline#confluence_options}
   */
   readonly confluenceOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsConfluenceOptions;
   /**
   * gdrive_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#gdrive_options Pipeline#gdrive_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#gdrive_options Pipeline#gdrive_options}
   */
   readonly gdriveOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsGdriveOptions;
   /**
   * google_ads_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#google_ads_options Pipeline#google_ads_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#google_ads_options Pipeline#google_ads_options}
   */
   readonly googleAdsOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsGoogleAdsOptions;
   /**
   * jira_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#jira_options Pipeline#jira_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#jira_options Pipeline#jira_options}
   */
   readonly jiraOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsJiraOptions;
   /**
   * kafka_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#kafka_options Pipeline#kafka_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#kafka_options Pipeline#kafka_options}
   */
   readonly kafkaOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsKafkaOptions;
   /**
   * linkedin_ads_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#linkedin_ads_options Pipeline#linkedin_ads_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#linkedin_ads_options Pipeline#linkedin_ads_options}
   */
   readonly linkedinAdsOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsLinkedinAdsOptions;
   /**
   * marketo_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#marketo_options Pipeline#marketo_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#marketo_options Pipeline#marketo_options}
   */
   readonly marketoOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsMarketoOptions;
   /**
   * meta_ads_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#meta_ads_options Pipeline#meta_ads_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#meta_ads_options Pipeline#meta_ads_options}
   */
   readonly metaAdsOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsMetaAdsOptions;
   /**
   * onedrive_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#onedrive_options Pipeline#onedrive_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#onedrive_options Pipeline#onedrive_options}
   */
   readonly onedriveOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsOnedriveOptions;
   /**
   * outlook_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#outlook_options Pipeline#outlook_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#outlook_options Pipeline#outlook_options}
   */
   readonly outlookOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsOutlookOptions;
   /**
   * rabbitmq_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#rabbitmq_options Pipeline#rabbitmq_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#rabbitmq_options Pipeline#rabbitmq_options}
   */
   readonly rabbitmqOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsRabbitmqOptions;
   /**
   * reddit_ads_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#reddit_ads_options Pipeline#reddit_ads_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#reddit_ads_options Pipeline#reddit_ads_options}
   */
   readonly redditAdsOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsRedditAdsOptions;
   /**
   * sharepoint_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#sharepoint_options Pipeline#sharepoint_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#sharepoint_options Pipeline#sharepoint_options}
   */
   readonly sharepointOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsSharepointOptions;
   /**
   * smartsheet_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#smartsheet_options Pipeline#smartsheet_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#smartsheet_options Pipeline#smartsheet_options}
   */
   readonly smartsheetOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsSmartsheetOptions;
   /**
   * tiktok_ads_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#tiktok_ads_options Pipeline#tiktok_ads_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#tiktok_ads_options Pipeline#tiktok_ads_options}
   */
   readonly tiktokAdsOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsTiktokAdsOptions;
   /**
   * zendesk_support_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#zendesk_support_options Pipeline#zendesk_support_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#zendesk_support_options Pipeline#zendesk_support_options}
   */
   readonly zendeskSupportOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsZendeskSupportOptions;
 }
@@ -14396,6 +14791,7 @@ export function pipelineIngestionDefinitionObjectsSchemaConnectorOptionsToTerraf
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
+    adobe_analytics_options: pipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptionsToTerraform(struct!.adobeAnalyticsOptions),
     api_source_connector_options: pipelineIngestionDefinitionObjectsSchemaConnectorOptionsApiSourceConnectorOptionsToTerraform(struct!.apiSourceConnectorOptions),
     confluence_options: pipelineIngestionDefinitionObjectsSchemaConnectorOptionsConfluenceOptionsToTerraform(struct!.confluenceOptions),
     gdrive_options: pipelineIngestionDefinitionObjectsSchemaConnectorOptionsGdriveOptionsToTerraform(struct!.gdriveOptions),
@@ -14423,6 +14819,12 @@ export function pipelineIngestionDefinitionObjectsSchemaConnectorOptionsToHclTer
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   const attrs = {
+    adobe_analytics_options: {
+      value: pipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptionsToHclTerraform(struct!.adobeAnalyticsOptions),
+      isBlock: true,
+      type: "list",
+      storageClassType: "PipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptionsList",
+    },
     api_source_connector_options: {
       value: pipelineIngestionDefinitionObjectsSchemaConnectorOptionsApiSourceConnectorOptionsToHclTerraform(struct!.apiSourceConnectorOptions),
       isBlock: true,
@@ -14545,6 +14947,10 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsOutputRefer
   public get internalValue(): PipelineIngestionDefinitionObjectsSchemaConnectorOptions | undefined {
     let hasAnyValues = this.isEmptyObject;
     const internalValueResult: any = {};
+    if (this._adobeAnalyticsOptions?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.adobeAnalyticsOptions = this._adobeAnalyticsOptions?.internalValue;
+    }
     if (this._apiSourceConnectorOptions?.internalValue !== undefined) {
       hasAnyValues = true;
       internalValueResult.apiSourceConnectorOptions = this._apiSourceConnectorOptions?.internalValue;
@@ -14619,6 +15025,7 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsOutputRefer
   public set internalValue(value: PipelineIngestionDefinitionObjectsSchemaConnectorOptions | undefined) {
     if (value === undefined) {
       this.isEmptyObject = false;
+      this._adobeAnalyticsOptions.internalValue = undefined;
       this._apiSourceConnectorOptions.internalValue = undefined;
       this._confluenceOptions.internalValue = undefined;
       this._gdriveOptions.internalValue = undefined;
@@ -14639,6 +15046,7 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsOutputRefer
     }
     else {
       this.isEmptyObject = Object.keys(value).length === 0;
+      this._adobeAnalyticsOptions.internalValue = value.adobeAnalyticsOptions;
       this._apiSourceConnectorOptions.internalValue = value.apiSourceConnectorOptions;
       this._confluenceOptions.internalValue = value.confluenceOptions;
       this._gdriveOptions.internalValue = value.gdriveOptions;
@@ -14657,6 +15065,22 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsOutputRefer
       this._tiktokAdsOptions.internalValue = value.tiktokAdsOptions;
       this._zendeskSupportOptions.internalValue = value.zendeskSupportOptions;
     }
+  }
+
+  // adobe_analytics_options - computed: false, optional: true, required: false
+  private _adobeAnalyticsOptions = new PipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptionsOutputReference(this, "adobe_analytics_options");
+  public get adobeAnalyticsOptions() {
+    return this._adobeAnalyticsOptions;
+  }
+  public putAdobeAnalyticsOptions(value: PipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptions) {
+    this._adobeAnalyticsOptions.internalValue = value;
+  }
+  public resetAdobeAnalyticsOptions() {
+    this._adobeAnalyticsOptions.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get adobeAnalyticsOptionsInput() {
+    return this._adobeAnalyticsOptions.internalValue;
   }
 
   // api_source_connector_options - computed: false, optional: true, required: false
@@ -14933,7 +15357,7 @@ export class PipelineIngestionDefinitionObjectsSchemaConnectorOptionsOutputRefer
 }
 export interface PipelineIngestionDefinitionObjectsSchemaFanoutOptionsTransformsAvroOptionsSchemaRegistryConfluentOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#subject Pipeline#subject}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#subject Pipeline#subject}
   */
   readonly subject?: string;
 }
@@ -15017,17 +15441,17 @@ export class PipelineIngestionDefinitionObjectsSchemaFanoutOptionsTransformsAvro
 }
 export interface PipelineIngestionDefinitionObjectsSchemaFanoutOptionsTransformsAvroOptionsSchemaRegistry {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#connection_name Pipeline#connection_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#connection_name Pipeline#connection_name}
   */
   readonly connectionName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#protobuf_message_name Pipeline#protobuf_message_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#protobuf_message_name Pipeline#protobuf_message_name}
   */
   readonly protobufMessageName?: string;
   /**
   * confluent_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#confluent_options Pipeline#confluent_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#confluent_options Pipeline#confluent_options}
   */
   readonly confluentOptions?: PipelineIngestionDefinitionObjectsSchemaFanoutOptionsTransformsAvroOptionsSchemaRegistryConfluentOptions;
 }
@@ -15169,21 +15593,21 @@ export class PipelineIngestionDefinitionObjectsSchemaFanoutOptionsTransformsAvro
 }
 export interface PipelineIngestionDefinitionObjectsSchemaFanoutOptionsTransformsAvroOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#parse_mode Pipeline#parse_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#parse_mode Pipeline#parse_mode}
   */
   readonly parseMode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema Pipeline#schema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema Pipeline#schema}
   */
   readonly schema?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_file_path Pipeline#schema_file_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_file_path Pipeline#schema_file_path}
   */
   readonly schemaFilePath?: string;
   /**
   * schema_registry block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_registry Pipeline#schema_registry}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_registry Pipeline#schema_registry}
   */
   readonly schemaRegistry?: PipelineIngestionDefinitionObjectsSchemaFanoutOptionsTransformsAvroOptionsSchemaRegistry;
 }
@@ -15354,23 +15778,23 @@ export class PipelineIngestionDefinitionObjectsSchemaFanoutOptionsTransformsAvro
 }
 export interface PipelineIngestionDefinitionObjectsSchemaFanoutOptionsTransformsJsonOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#as_variant Pipeline#as_variant}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#as_variant Pipeline#as_variant}
   */
   readonly asVariant?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema Pipeline#schema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema Pipeline#schema}
   */
   readonly schema?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_evolution_mode Pipeline#schema_evolution_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_evolution_mode Pipeline#schema_evolution_mode}
   */
   readonly schemaEvolutionMode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_file_path Pipeline#schema_file_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_file_path Pipeline#schema_file_path}
   */
   readonly schemaFilePath?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_hints Pipeline#schema_hints}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_hints Pipeline#schema_hints}
   */
   readonly schemaHints?: string;
 }
@@ -15570,7 +15994,7 @@ export class PipelineIngestionDefinitionObjectsSchemaFanoutOptionsTransformsJson
 }
 export interface PipelineIngestionDefinitionObjectsSchemaFanoutOptionsTransformsProtobufOptionsSchemaRegistryConfluentOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#subject Pipeline#subject}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#subject Pipeline#subject}
   */
   readonly subject?: string;
 }
@@ -15654,17 +16078,17 @@ export class PipelineIngestionDefinitionObjectsSchemaFanoutOptionsTransformsProt
 }
 export interface PipelineIngestionDefinitionObjectsSchemaFanoutOptionsTransformsProtobufOptionsSchemaRegistry {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#connection_name Pipeline#connection_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#connection_name Pipeline#connection_name}
   */
   readonly connectionName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#protobuf_message_name Pipeline#protobuf_message_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#protobuf_message_name Pipeline#protobuf_message_name}
   */
   readonly protobufMessageName?: string;
   /**
   * confluent_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#confluent_options Pipeline#confluent_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#confluent_options Pipeline#confluent_options}
   */
   readonly confluentOptions?: PipelineIngestionDefinitionObjectsSchemaFanoutOptionsTransformsProtobufOptionsSchemaRegistryConfluentOptions;
 }
@@ -15806,25 +16230,25 @@ export class PipelineIngestionDefinitionObjectsSchemaFanoutOptionsTransformsProt
 }
 export interface PipelineIngestionDefinitionObjectsSchemaFanoutOptionsTransformsProtobufOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#desc_file_path Pipeline#desc_file_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#desc_file_path Pipeline#desc_file_path}
   */
   readonly descFilePath?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#message_name Pipeline#message_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#message_name Pipeline#message_name}
   */
   readonly messageName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#parse_mode Pipeline#parse_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#parse_mode Pipeline#parse_mode}
   */
   readonly parseMode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#recursive_fields_max_depth Pipeline#recursive_fields_max_depth}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#recursive_fields_max_depth Pipeline#recursive_fields_max_depth}
   */
   readonly recursiveFieldsMaxDepth?: number;
   /**
   * schema_registry block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_registry Pipeline#schema_registry}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_registry Pipeline#schema_registry}
   */
   readonly schemaRegistry?: PipelineIngestionDefinitionObjectsSchemaFanoutOptionsTransformsProtobufOptionsSchemaRegistry;
 }
@@ -16024,33 +16448,33 @@ export class PipelineIngestionDefinitionObjectsSchemaFanoutOptionsTransformsProt
 }
 export interface PipelineIngestionDefinitionObjectsSchemaFanoutOptionsTransforms {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#format Pipeline#format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#format Pipeline#format}
   */
   readonly format?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#input_column Pipeline#input_column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#input_column Pipeline#input_column}
   */
   readonly inputColumn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#output_column Pipeline#output_column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#output_column Pipeline#output_column}
   */
   readonly outputColumn?: string;
   /**
   * avro_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#avro_options Pipeline#avro_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#avro_options Pipeline#avro_options}
   */
   readonly avroOptions?: PipelineIngestionDefinitionObjectsSchemaFanoutOptionsTransformsAvroOptions;
   /**
   * json_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#json_options Pipeline#json_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#json_options Pipeline#json_options}
   */
   readonly jsonOptions?: PipelineIngestionDefinitionObjectsSchemaFanoutOptionsTransformsJsonOptions;
   /**
   * protobuf_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#protobuf_options Pipeline#protobuf_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#protobuf_options Pipeline#protobuf_options}
   */
   readonly protobufOptions?: PipelineIngestionDefinitionObjectsSchemaFanoutOptionsTransformsProtobufOptions;
 }
@@ -16311,13 +16735,13 @@ export class PipelineIngestionDefinitionObjectsSchemaFanoutOptionsTransformsList
 }
 export interface PipelineIngestionDefinitionObjectsSchemaFanoutOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#fanout_by Pipeline#fanout_by}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#fanout_by Pipeline#fanout_by}
   */
   readonly fanoutBy?: string;
   /**
   * transforms block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#transforms Pipeline#transforms}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#transforms Pipeline#transforms}
   */
   readonly transforms?: PipelineIngestionDefinitionObjectsSchemaFanoutOptionsTransforms[] | cdktn.IResolvable;
 }
@@ -16430,11 +16854,11 @@ export class PipelineIngestionDefinitionObjectsSchemaFanoutOptionsOutputReferenc
 }
 export interface PipelineIngestionDefinitionObjectsSchemaTableConfigurationAutoFullRefreshPolicy {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#enabled Pipeline#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#enabled Pipeline#enabled}
   */
   readonly enabled: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#min_interval_hours Pipeline#min_interval_hours}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#min_interval_hours Pipeline#min_interval_hours}
   */
   readonly minIntervalHours?: number;
 }
@@ -16544,15 +16968,15 @@ export class PipelineIngestionDefinitionObjectsSchemaTableConfigurationAutoFullR
 }
 export interface PipelineIngestionDefinitionObjectsSchemaTableConfigurationQueryBasedConnectorConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#cursor_columns Pipeline#cursor_columns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#cursor_columns Pipeline#cursor_columns}
   */
   readonly cursorColumns?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#deletion_condition Pipeline#deletion_condition}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#deletion_condition Pipeline#deletion_condition}
   */
   readonly deletionCondition?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#hard_deletion_sync_min_interval_in_seconds Pipeline#hard_deletion_sync_min_interval_in_seconds}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#hard_deletion_sync_min_interval_in_seconds Pipeline#hard_deletion_sync_min_interval_in_seconds}
   */
   readonly hardDeletionSyncMinIntervalInSeconds?: number;
 }
@@ -16694,11 +17118,11 @@ export class PipelineIngestionDefinitionObjectsSchemaTableConfigurationQueryBase
 }
 export interface PipelineIngestionDefinitionObjectsSchemaTableConfigurationWorkdayReportParametersReportParameters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#key Pipeline#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#key Pipeline#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#value Pipeline#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#value Pipeline#value}
   */
   readonly value?: string;
 }
@@ -16843,17 +17267,17 @@ export class PipelineIngestionDefinitionObjectsSchemaTableConfigurationWorkdayRe
 }
 export interface PipelineIngestionDefinitionObjectsSchemaTableConfigurationWorkdayReportParameters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#incremental Pipeline#incremental}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#incremental Pipeline#incremental}
   */
   readonly incremental?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#parameters Pipeline#parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#parameters Pipeline#parameters}
   */
   readonly parameters?: { [key: string]: string };
   /**
   * report_parameters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#report_parameters Pipeline#report_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#report_parameters Pipeline#report_parameters}
   */
   readonly reportParameters?: PipelineIngestionDefinitionObjectsSchemaTableConfigurationWorkdayReportParametersReportParameters[] | cdktn.IResolvable;
 }
@@ -16995,65 +17419,65 @@ export class PipelineIngestionDefinitionObjectsSchemaTableConfigurationWorkdayRe
 }
 export interface PipelineIngestionDefinitionObjectsSchemaTableConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#clustering_columns Pipeline#clustering_columns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#clustering_columns Pipeline#clustering_columns}
   */
   readonly clusteringColumns?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#enable_auto_clustering Pipeline#enable_auto_clustering}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#enable_auto_clustering Pipeline#enable_auto_clustering}
   */
   readonly enableAutoClustering?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#exclude_columns Pipeline#exclude_columns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#exclude_columns Pipeline#exclude_columns}
   */
   readonly excludeColumns?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#include_columns Pipeline#include_columns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#include_columns Pipeline#include_columns}
   */
   readonly includeColumns?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#primary_keys Pipeline#primary_keys}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#primary_keys Pipeline#primary_keys}
   */
   readonly primaryKeys?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#row_filter Pipeline#row_filter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#row_filter Pipeline#row_filter}
   */
   readonly rowFilter?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#salesforce_include_formula_fields Pipeline#salesforce_include_formula_fields}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#salesforce_include_formula_fields Pipeline#salesforce_include_formula_fields}
   */
   readonly salesforceIncludeFormulaFields?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#scd_type Pipeline#scd_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#scd_type Pipeline#scd_type}
   */
   readonly scdType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#sequence_by Pipeline#sequence_by}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#sequence_by Pipeline#sequence_by}
   */
   readonly sequenceBy?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#source_metadata_column Pipeline#source_metadata_column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#source_metadata_column Pipeline#source_metadata_column}
   */
   readonly sourceMetadataColumn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#table_properties Pipeline#table_properties}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#table_properties Pipeline#table_properties}
   */
   readonly tableProperties?: { [key: string]: string };
   /**
   * auto_full_refresh_policy block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#auto_full_refresh_policy Pipeline#auto_full_refresh_policy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#auto_full_refresh_policy Pipeline#auto_full_refresh_policy}
   */
   readonly autoFullRefreshPolicy?: PipelineIngestionDefinitionObjectsSchemaTableConfigurationAutoFullRefreshPolicy;
   /**
   * query_based_connector_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#query_based_connector_config Pipeline#query_based_connector_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#query_based_connector_config Pipeline#query_based_connector_config}
   */
   readonly queryBasedConnectorConfig?: PipelineIngestionDefinitionObjectsSchemaTableConfigurationQueryBasedConnectorConfig;
   /**
   * workday_report_parameters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#workday_report_parameters Pipeline#workday_report_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#workday_report_parameters Pipeline#workday_report_parameters}
   */
   readonly workdayReportParameters?: PipelineIngestionDefinitionObjectsSchemaTableConfigurationWorkdayReportParameters;
 }
@@ -17514,37 +17938,37 @@ export class PipelineIngestionDefinitionObjectsSchemaTableConfigurationOutputRef
 }
 export interface PipelineIngestionDefinitionObjectsSchema {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#destination_catalog Pipeline#destination_catalog}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#destination_catalog Pipeline#destination_catalog}
   */
   readonly destinationCatalog: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#destination_schema Pipeline#destination_schema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#destination_schema Pipeline#destination_schema}
   */
   readonly destinationSchema: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#source_catalog Pipeline#source_catalog}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#source_catalog Pipeline#source_catalog}
   */
   readonly sourceCatalog?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#source_schema Pipeline#source_schema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#source_schema Pipeline#source_schema}
   */
   readonly sourceSchema?: string;
   /**
   * connector_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#connector_options Pipeline#connector_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#connector_options Pipeline#connector_options}
   */
   readonly connectorOptions?: PipelineIngestionDefinitionObjectsSchemaConnectorOptions;
   /**
   * fanout_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#fanout_options Pipeline#fanout_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#fanout_options Pipeline#fanout_options}
   */
   readonly fanoutOptions?: PipelineIngestionDefinitionObjectsSchemaFanoutOptions;
   /**
   * table_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#table_configuration Pipeline#table_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#table_configuration Pipeline#table_configuration}
   */
   readonly tableConfiguration?: PipelineIngestionDefinitionObjectsSchemaTableConfiguration;
 }
@@ -17794,9 +18218,398 @@ export class PipelineIngestionDefinitionObjectsSchemaOutputReference extends cdk
     return this._tableConfiguration.internalValue;
   }
 }
+export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptionsCustomReportOptions {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#calculated_metrics Pipeline#calculated_metrics}
+  */
+  readonly calculatedMetrics?: string[];
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#dimensions Pipeline#dimensions}
+  */
+  readonly dimensions?: string[];
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#include_all_report_suites Pipeline#include_all_report_suites}
+  */
+  readonly includeAllReportSuites: boolean | cdktn.IResolvable;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#include_specific_report_suites Pipeline#include_specific_report_suites}
+  */
+  readonly includeSpecificReportSuites?: string[];
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#metrics Pipeline#metrics}
+  */
+  readonly metrics?: string[];
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#segments Pipeline#segments}
+  */
+  readonly segments?: string[];
+}
+
+export function pipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptionsCustomReportOptionsToTerraform(struct?: PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptionsCustomReportOptionsOutputReference | PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptionsCustomReportOptions): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    calculated_metrics: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.calculatedMetrics),
+    dimensions: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.dimensions),
+    include_all_report_suites: cdktn.booleanToTerraform(struct!.includeAllReportSuites),
+    include_specific_report_suites: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.includeSpecificReportSuites),
+    metrics: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.metrics),
+    segments: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.segments),
+  }
+}
+
+
+export function pipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptionsCustomReportOptionsToHclTerraform(struct?: PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptionsCustomReportOptionsOutputReference | PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptionsCustomReportOptions): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    calculated_metrics: {
+      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.calculatedMetrics),
+      isBlock: false,
+      type: "list",
+      storageClassType: "stringList",
+    },
+    dimensions: {
+      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.dimensions),
+      isBlock: false,
+      type: "list",
+      storageClassType: "stringList",
+    },
+    include_all_report_suites: {
+      value: cdktn.booleanToHclTerraform(struct!.includeAllReportSuites),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+    include_specific_report_suites: {
+      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.includeSpecificReportSuites),
+      isBlock: false,
+      type: "list",
+      storageClassType: "stringList",
+    },
+    metrics: {
+      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.metrics),
+      isBlock: false,
+      type: "list",
+      storageClassType: "stringList",
+    },
+    segments: {
+      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.segments),
+      isBlock: false,
+      type: "list",
+      storageClassType: "stringList",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptionsCustomReportOptionsOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false, 0);
+  }
+
+  public get internalValue(): PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptionsCustomReportOptions | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._calculatedMetrics !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.calculatedMetrics = this._calculatedMetrics;
+    }
+    if (this._dimensions !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.dimensions = this._dimensions;
+    }
+    if (this._includeAllReportSuites !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.includeAllReportSuites = this._includeAllReportSuites;
+    }
+    if (this._includeSpecificReportSuites !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.includeSpecificReportSuites = this._includeSpecificReportSuites;
+    }
+    if (this._metrics !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.metrics = this._metrics;
+    }
+    if (this._segments !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.segments = this._segments;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptionsCustomReportOptions | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this._calculatedMetrics = undefined;
+      this._dimensions = undefined;
+      this._includeAllReportSuites = undefined;
+      this._includeSpecificReportSuites = undefined;
+      this._metrics = undefined;
+      this._segments = undefined;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this._calculatedMetrics = value.calculatedMetrics;
+      this._dimensions = value.dimensions;
+      this._includeAllReportSuites = value.includeAllReportSuites;
+      this._includeSpecificReportSuites = value.includeSpecificReportSuites;
+      this._metrics = value.metrics;
+      this._segments = value.segments;
+    }
+  }
+
+  // calculated_metrics - computed: false, optional: true, required: false
+  private _calculatedMetrics?: string[]; 
+  public get calculatedMetrics() {
+    return this.getListAttribute('calculated_metrics');
+  }
+  public set calculatedMetrics(value: string[]) {
+    this._calculatedMetrics = value;
+  }
+  public resetCalculatedMetrics() {
+    this._calculatedMetrics = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get calculatedMetricsInput() {
+    return this._calculatedMetrics;
+  }
+
+  // dimensions - computed: false, optional: true, required: false
+  private _dimensions?: string[]; 
+  public get dimensions() {
+    return this.getListAttribute('dimensions');
+  }
+  public set dimensions(value: string[]) {
+    this._dimensions = value;
+  }
+  public resetDimensions() {
+    this._dimensions = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get dimensionsInput() {
+    return this._dimensions;
+  }
+
+  // include_all_report_suites - computed: false, optional: false, required: true
+  private _includeAllReportSuites?: boolean | cdktn.IResolvable; 
+  public get includeAllReportSuites() {
+    return this.getBooleanAttribute('include_all_report_suites');
+  }
+  public set includeAllReportSuites(value: boolean | cdktn.IResolvable) {
+    this._includeAllReportSuites = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get includeAllReportSuitesInput() {
+    return this._includeAllReportSuites;
+  }
+
+  // include_specific_report_suites - computed: false, optional: true, required: false
+  private _includeSpecificReportSuites?: string[]; 
+  public get includeSpecificReportSuites() {
+    return this.getListAttribute('include_specific_report_suites');
+  }
+  public set includeSpecificReportSuites(value: string[]) {
+    this._includeSpecificReportSuites = value;
+  }
+  public resetIncludeSpecificReportSuites() {
+    this._includeSpecificReportSuites = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get includeSpecificReportSuitesInput() {
+    return this._includeSpecificReportSuites;
+  }
+
+  // metrics - computed: false, optional: true, required: false
+  private _metrics?: string[]; 
+  public get metrics() {
+    return this.getListAttribute('metrics');
+  }
+  public set metrics(value: string[]) {
+    this._metrics = value;
+  }
+  public resetMetrics() {
+    this._metrics = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get metricsInput() {
+    return this._metrics;
+  }
+
+  // segments - computed: false, optional: true, required: false
+  private _segments?: string[]; 
+  public get segments() {
+    return this.getListAttribute('segments');
+  }
+  public set segments(value: string[]) {
+    this._segments = value;
+  }
+  public resetSegments() {
+    this._segments = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get segmentsInput() {
+    return this._segments;
+  }
+}
+export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptions {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#aggregation_window Pipeline#aggregation_window}
+  */
+  readonly aggregationWindow: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#sync_start_date Pipeline#sync_start_date}
+  */
+  readonly syncStartDate: string;
+  /**
+  * custom_report_options block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#custom_report_options Pipeline#custom_report_options}
+  */
+  readonly customReportOptions: PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptionsCustomReportOptions;
+}
+
+export function pipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptionsToTerraform(struct?: PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptionsOutputReference | PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptions): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    aggregation_window: cdktn.stringToTerraform(struct!.aggregationWindow),
+    sync_start_date: cdktn.stringToTerraform(struct!.syncStartDate),
+    custom_report_options: pipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptionsCustomReportOptionsToTerraform(struct!.customReportOptions),
+  }
+}
+
+
+export function pipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptionsToHclTerraform(struct?: PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptionsOutputReference | PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptions): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    aggregation_window: {
+      value: cdktn.stringToHclTerraform(struct!.aggregationWindow),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    sync_start_date: {
+      value: cdktn.stringToHclTerraform(struct!.syncStartDate),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    custom_report_options: {
+      value: pipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptionsCustomReportOptionsToHclTerraform(struct!.customReportOptions),
+      isBlock: true,
+      type: "list",
+      storageClassType: "PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptionsCustomReportOptionsList",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptionsOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false, 0);
+  }
+
+  public get internalValue(): PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptions | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._aggregationWindow !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.aggregationWindow = this._aggregationWindow;
+    }
+    if (this._syncStartDate !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.syncStartDate = this._syncStartDate;
+    }
+    if (this._customReportOptions?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.customReportOptions = this._customReportOptions?.internalValue;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptions | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this._aggregationWindow = undefined;
+      this._syncStartDate = undefined;
+      this._customReportOptions.internalValue = undefined;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this._aggregationWindow = value.aggregationWindow;
+      this._syncStartDate = value.syncStartDate;
+      this._customReportOptions.internalValue = value.customReportOptions;
+    }
+  }
+
+  // aggregation_window - computed: false, optional: false, required: true
+  private _aggregationWindow?: string; 
+  public get aggregationWindow() {
+    return this.getStringAttribute('aggregation_window');
+  }
+  public set aggregationWindow(value: string) {
+    this._aggregationWindow = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get aggregationWindowInput() {
+    return this._aggregationWindow;
+  }
+
+  // sync_start_date - computed: false, optional: false, required: true
+  private _syncStartDate?: string; 
+  public get syncStartDate() {
+    return this.getStringAttribute('sync_start_date');
+  }
+  public set syncStartDate(value: string) {
+    this._syncStartDate = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get syncStartDateInput() {
+    return this._syncStartDate;
+  }
+
+  // custom_report_options - computed: false, optional: false, required: true
+  private _customReportOptions = new PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptionsCustomReportOptionsOutputReference(this, "custom_report_options");
+  public get customReportOptions() {
+    return this._customReportOptions;
+  }
+  public putCustomReportOptions(value: PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptionsCustomReportOptions) {
+    this._customReportOptions.internalValue = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get customReportOptionsInput() {
+    return this._customReportOptions.internalValue;
+  }
+}
 export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsApiSourceConnectorOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#options Pipeline#options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#options Pipeline#options}
   */
   readonly options?: { [key: string]: string };
 }
@@ -17880,7 +18693,7 @@ export class PipelineIngestionDefinitionObjectsTableConnectorOptionsApiSourceCon
 }
 export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsConfluenceOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#include_confluence_spaces Pipeline#include_confluence_spaces}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#include_confluence_spaces Pipeline#include_confluence_spaces}
   */
   readonly includeConfluenceSpaces?: string[];
 }
@@ -17964,15 +18777,15 @@ export class PipelineIngestionDefinitionObjectsTableConnectorOptionsConfluenceOp
 }
 export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsGdriveOptionsFileIngestionOptionsFileFilters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#modified_after Pipeline#modified_after}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#modified_after Pipeline#modified_after}
   */
   readonly modifiedAfter?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#modified_before Pipeline#modified_before}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#modified_before Pipeline#modified_before}
   */
   readonly modifiedBefore?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#path_filter Pipeline#path_filter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#path_filter Pipeline#path_filter}
   */
   readonly pathFilter?: string;
 }
@@ -18146,49 +18959,49 @@ export class PipelineIngestionDefinitionObjectsTableConnectorOptionsGdriveOption
 }
 export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsGdriveOptionsFileIngestionOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#corrupt_record_column Pipeline#corrupt_record_column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#corrupt_record_column Pipeline#corrupt_record_column}
   */
   readonly corruptRecordColumn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#format Pipeline#format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#format Pipeline#format}
   */
   readonly format?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#format_options Pipeline#format_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#format_options Pipeline#format_options}
   */
   readonly formatOptions?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#ignore_corrupt_files Pipeline#ignore_corrupt_files}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#ignore_corrupt_files Pipeline#ignore_corrupt_files}
   */
   readonly ignoreCorruptFiles?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#infer_column_types Pipeline#infer_column_types}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#infer_column_types Pipeline#infer_column_types}
   */
   readonly inferColumnTypes?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#reader_case_sensitive Pipeline#reader_case_sensitive}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#reader_case_sensitive Pipeline#reader_case_sensitive}
   */
   readonly readerCaseSensitive?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#rescued_data_column Pipeline#rescued_data_column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#rescued_data_column Pipeline#rescued_data_column}
   */
   readonly rescuedDataColumn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_evolution_mode Pipeline#schema_evolution_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_evolution_mode Pipeline#schema_evolution_mode}
   */
   readonly schemaEvolutionMode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_hints Pipeline#schema_hints}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_hints Pipeline#schema_hints}
   */
   readonly schemaHints?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#single_variant_column Pipeline#single_variant_column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#single_variant_column Pipeline#single_variant_column}
   */
   readonly singleVariantColumn?: string;
   /**
   * file_filters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#file_filters Pipeline#file_filters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#file_filters Pipeline#file_filters}
   */
   readonly fileFilters?: PipelineIngestionDefinitionObjectsTableConnectorOptionsGdriveOptionsFileIngestionOptionsFileFilters[] | cdktn.IResolvable;
 }
@@ -18562,17 +19375,17 @@ export class PipelineIngestionDefinitionObjectsTableConnectorOptionsGdriveOption
 }
 export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsGdriveOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#entity_type Pipeline#entity_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#entity_type Pipeline#entity_type}
   */
   readonly entityType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#url Pipeline#url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#url Pipeline#url}
   */
   readonly url?: string;
   /**
   * file_ingestion_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#file_ingestion_options Pipeline#file_ingestion_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#file_ingestion_options Pipeline#file_ingestion_options}
   */
   readonly fileIngestionOptions?: PipelineIngestionDefinitionObjectsTableConnectorOptionsGdriveOptionsFileIngestionOptions;
 }
@@ -18714,19 +19527,19 @@ export class PipelineIngestionDefinitionObjectsTableConnectorOptionsGdriveOption
 }
 export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsGoogleAdsOptionsCustomReportOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#metrics Pipeline#metrics}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#metrics Pipeline#metrics}
   */
   readonly metrics?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#resource Pipeline#resource}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#resource Pipeline#resource}
   */
   readonly resource: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#resource_fields Pipeline#resource_fields}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#resource_fields Pipeline#resource_fields}
   */
   readonly resourceFields?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#segments Pipeline#segments}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#segments Pipeline#segments}
   */
   readonly segments?: string[];
 }
@@ -18894,21 +19707,21 @@ export class PipelineIngestionDefinitionObjectsTableConnectorOptionsGoogleAdsOpt
 }
 export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsGoogleAdsOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#lookback_window_days Pipeline#lookback_window_days}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#lookback_window_days Pipeline#lookback_window_days}
   */
   readonly lookbackWindowDays?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#manager_account_id Pipeline#manager_account_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#manager_account_id Pipeline#manager_account_id}
   */
   readonly managerAccountId: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#sync_start_date Pipeline#sync_start_date}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#sync_start_date Pipeline#sync_start_date}
   */
   readonly syncStartDate?: string;
   /**
   * custom_report_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#custom_report_options Pipeline#custom_report_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#custom_report_options Pipeline#custom_report_options}
   */
   readonly customReportOptions?: PipelineIngestionDefinitionObjectsTableConnectorOptionsGoogleAdsOptionsCustomReportOptions;
 }
@@ -19076,7 +19889,7 @@ export class PipelineIngestionDefinitionObjectsTableConnectorOptionsGoogleAdsOpt
 }
 export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsJiraOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#include_jira_spaces Pipeline#include_jira_spaces}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#include_jira_spaces Pipeline#include_jira_spaces}
   */
   readonly includeJiraSpaces?: string[];
 }
@@ -19160,7 +19973,7 @@ export class PipelineIngestionDefinitionObjectsTableConnectorOptionsJiraOptionsO
 }
 export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptionsKeyTransformerAvroOptionsSchemaRegistryConfluentOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#subject Pipeline#subject}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#subject Pipeline#subject}
   */
   readonly subject?: string;
 }
@@ -19244,17 +20057,17 @@ export class PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptions
 }
 export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptionsKeyTransformerAvroOptionsSchemaRegistry {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#connection_name Pipeline#connection_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#connection_name Pipeline#connection_name}
   */
   readonly connectionName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#protobuf_message_name Pipeline#protobuf_message_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#protobuf_message_name Pipeline#protobuf_message_name}
   */
   readonly protobufMessageName?: string;
   /**
   * confluent_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#confluent_options Pipeline#confluent_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#confluent_options Pipeline#confluent_options}
   */
   readonly confluentOptions?: PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptionsKeyTransformerAvroOptionsSchemaRegistryConfluentOptions;
 }
@@ -19396,21 +20209,21 @@ export class PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptions
 }
 export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptionsKeyTransformerAvroOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#parse_mode Pipeline#parse_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#parse_mode Pipeline#parse_mode}
   */
   readonly parseMode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema Pipeline#schema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema Pipeline#schema}
   */
   readonly schema?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_file_path Pipeline#schema_file_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_file_path Pipeline#schema_file_path}
   */
   readonly schemaFilePath?: string;
   /**
   * schema_registry block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_registry Pipeline#schema_registry}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_registry Pipeline#schema_registry}
   */
   readonly schemaRegistry?: PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptionsKeyTransformerAvroOptionsSchemaRegistry;
 }
@@ -19581,23 +20394,23 @@ export class PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptions
 }
 export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptionsKeyTransformerJsonOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#as_variant Pipeline#as_variant}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#as_variant Pipeline#as_variant}
   */
   readonly asVariant?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema Pipeline#schema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema Pipeline#schema}
   */
   readonly schema?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_evolution_mode Pipeline#schema_evolution_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_evolution_mode Pipeline#schema_evolution_mode}
   */
   readonly schemaEvolutionMode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_file_path Pipeline#schema_file_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_file_path Pipeline#schema_file_path}
   */
   readonly schemaFilePath?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_hints Pipeline#schema_hints}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_hints Pipeline#schema_hints}
   */
   readonly schemaHints?: string;
 }
@@ -19797,7 +20610,7 @@ export class PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptions
 }
 export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptionsKeyTransformerProtobufOptionsSchemaRegistryConfluentOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#subject Pipeline#subject}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#subject Pipeline#subject}
   */
   readonly subject?: string;
 }
@@ -19881,17 +20694,17 @@ export class PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptions
 }
 export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptionsKeyTransformerProtobufOptionsSchemaRegistry {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#connection_name Pipeline#connection_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#connection_name Pipeline#connection_name}
   */
   readonly connectionName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#protobuf_message_name Pipeline#protobuf_message_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#protobuf_message_name Pipeline#protobuf_message_name}
   */
   readonly protobufMessageName?: string;
   /**
   * confluent_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#confluent_options Pipeline#confluent_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#confluent_options Pipeline#confluent_options}
   */
   readonly confluentOptions?: PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptionsKeyTransformerProtobufOptionsSchemaRegistryConfluentOptions;
 }
@@ -20033,25 +20846,25 @@ export class PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptions
 }
 export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptionsKeyTransformerProtobufOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#desc_file_path Pipeline#desc_file_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#desc_file_path Pipeline#desc_file_path}
   */
   readonly descFilePath?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#message_name Pipeline#message_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#message_name Pipeline#message_name}
   */
   readonly messageName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#parse_mode Pipeline#parse_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#parse_mode Pipeline#parse_mode}
   */
   readonly parseMode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#recursive_fields_max_depth Pipeline#recursive_fields_max_depth}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#recursive_fields_max_depth Pipeline#recursive_fields_max_depth}
   */
   readonly recursiveFieldsMaxDepth?: number;
   /**
   * schema_registry block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_registry Pipeline#schema_registry}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_registry Pipeline#schema_registry}
   */
   readonly schemaRegistry?: PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptionsKeyTransformerProtobufOptionsSchemaRegistry;
 }
@@ -20251,33 +21064,33 @@ export class PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptions
 }
 export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptionsKeyTransformer {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#format Pipeline#format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#format Pipeline#format}
   */
   readonly format?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#input_column Pipeline#input_column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#input_column Pipeline#input_column}
   */
   readonly inputColumn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#output_column Pipeline#output_column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#output_column Pipeline#output_column}
   */
   readonly outputColumn?: string;
   /**
   * avro_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#avro_options Pipeline#avro_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#avro_options Pipeline#avro_options}
   */
   readonly avroOptions?: PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptionsKeyTransformerAvroOptions;
   /**
   * json_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#json_options Pipeline#json_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#json_options Pipeline#json_options}
   */
   readonly jsonOptions?: PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptionsKeyTransformerJsonOptions;
   /**
   * protobuf_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#protobuf_options Pipeline#protobuf_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#protobuf_options Pipeline#protobuf_options}
   */
   readonly protobufOptions?: PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptionsKeyTransformerProtobufOptions;
 }
@@ -20506,7 +21319,7 @@ export class PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptions
 }
 export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptionsValueTransformerAvroOptionsSchemaRegistryConfluentOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#subject Pipeline#subject}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#subject Pipeline#subject}
   */
   readonly subject?: string;
 }
@@ -20590,17 +21403,17 @@ export class PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptions
 }
 export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptionsValueTransformerAvroOptionsSchemaRegistry {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#connection_name Pipeline#connection_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#connection_name Pipeline#connection_name}
   */
   readonly connectionName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#protobuf_message_name Pipeline#protobuf_message_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#protobuf_message_name Pipeline#protobuf_message_name}
   */
   readonly protobufMessageName?: string;
   /**
   * confluent_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#confluent_options Pipeline#confluent_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#confluent_options Pipeline#confluent_options}
   */
   readonly confluentOptions?: PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptionsValueTransformerAvroOptionsSchemaRegistryConfluentOptions;
 }
@@ -20742,21 +21555,21 @@ export class PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptions
 }
 export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptionsValueTransformerAvroOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#parse_mode Pipeline#parse_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#parse_mode Pipeline#parse_mode}
   */
   readonly parseMode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema Pipeline#schema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema Pipeline#schema}
   */
   readonly schema?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_file_path Pipeline#schema_file_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_file_path Pipeline#schema_file_path}
   */
   readonly schemaFilePath?: string;
   /**
   * schema_registry block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_registry Pipeline#schema_registry}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_registry Pipeline#schema_registry}
   */
   readonly schemaRegistry?: PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptionsValueTransformerAvroOptionsSchemaRegistry;
 }
@@ -20927,23 +21740,23 @@ export class PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptions
 }
 export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptionsValueTransformerJsonOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#as_variant Pipeline#as_variant}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#as_variant Pipeline#as_variant}
   */
   readonly asVariant?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema Pipeline#schema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema Pipeline#schema}
   */
   readonly schema?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_evolution_mode Pipeline#schema_evolution_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_evolution_mode Pipeline#schema_evolution_mode}
   */
   readonly schemaEvolutionMode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_file_path Pipeline#schema_file_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_file_path Pipeline#schema_file_path}
   */
   readonly schemaFilePath?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_hints Pipeline#schema_hints}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_hints Pipeline#schema_hints}
   */
   readonly schemaHints?: string;
 }
@@ -21143,7 +21956,7 @@ export class PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptions
 }
 export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptionsValueTransformerProtobufOptionsSchemaRegistryConfluentOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#subject Pipeline#subject}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#subject Pipeline#subject}
   */
   readonly subject?: string;
 }
@@ -21227,17 +22040,17 @@ export class PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptions
 }
 export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptionsValueTransformerProtobufOptionsSchemaRegistry {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#connection_name Pipeline#connection_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#connection_name Pipeline#connection_name}
   */
   readonly connectionName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#protobuf_message_name Pipeline#protobuf_message_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#protobuf_message_name Pipeline#protobuf_message_name}
   */
   readonly protobufMessageName?: string;
   /**
   * confluent_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#confluent_options Pipeline#confluent_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#confluent_options Pipeline#confluent_options}
   */
   readonly confluentOptions?: PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptionsValueTransformerProtobufOptionsSchemaRegistryConfluentOptions;
 }
@@ -21379,25 +22192,25 @@ export class PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptions
 }
 export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptionsValueTransformerProtobufOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#desc_file_path Pipeline#desc_file_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#desc_file_path Pipeline#desc_file_path}
   */
   readonly descFilePath?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#message_name Pipeline#message_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#message_name Pipeline#message_name}
   */
   readonly messageName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#parse_mode Pipeline#parse_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#parse_mode Pipeline#parse_mode}
   */
   readonly parseMode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#recursive_fields_max_depth Pipeline#recursive_fields_max_depth}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#recursive_fields_max_depth Pipeline#recursive_fields_max_depth}
   */
   readonly recursiveFieldsMaxDepth?: number;
   /**
   * schema_registry block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_registry Pipeline#schema_registry}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_registry Pipeline#schema_registry}
   */
   readonly schemaRegistry?: PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptionsValueTransformerProtobufOptionsSchemaRegistry;
 }
@@ -21597,33 +22410,33 @@ export class PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptions
 }
 export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptionsValueTransformer {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#format Pipeline#format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#format Pipeline#format}
   */
   readonly format?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#input_column Pipeline#input_column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#input_column Pipeline#input_column}
   */
   readonly inputColumn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#output_column Pipeline#output_column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#output_column Pipeline#output_column}
   */
   readonly outputColumn?: string;
   /**
   * avro_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#avro_options Pipeline#avro_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#avro_options Pipeline#avro_options}
   */
   readonly avroOptions?: PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptionsValueTransformerAvroOptions;
   /**
   * json_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#json_options Pipeline#json_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#json_options Pipeline#json_options}
   */
   readonly jsonOptions?: PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptionsValueTransformerJsonOptions;
   /**
   * protobuf_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#protobuf_options Pipeline#protobuf_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#protobuf_options Pipeline#protobuf_options}
   */
   readonly protobufOptions?: PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptionsValueTransformerProtobufOptions;
 }
@@ -21852,35 +22665,35 @@ export class PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptions
 }
 export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#client_config Pipeline#client_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#client_config Pipeline#client_config}
   */
   readonly clientConfig?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#max_offsets_per_trigger Pipeline#max_offsets_per_trigger}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#max_offsets_per_trigger Pipeline#max_offsets_per_trigger}
   */
   readonly maxOffsetsPerTrigger?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#starting_offset Pipeline#starting_offset}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#starting_offset Pipeline#starting_offset}
   */
   readonly startingOffset?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#topic_pattern Pipeline#topic_pattern}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#topic_pattern Pipeline#topic_pattern}
   */
   readonly topicPattern?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#topics Pipeline#topics}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#topics Pipeline#topics}
   */
   readonly topics?: string[];
   /**
   * key_transformer block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#key_transformer Pipeline#key_transformer}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#key_transformer Pipeline#key_transformer}
   */
   readonly keyTransformer?: PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptionsKeyTransformer;
   /**
   * value_transformer block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#value_transformer Pipeline#value_transformer}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#value_transformer Pipeline#value_transformer}
   */
   readonly valueTransformer?: PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptionsValueTransformer;
 }
@@ -22138,19 +22951,19 @@ export class PipelineIngestionDefinitionObjectsTableConnectorOptionsKafkaOptions
 }
 export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsLinkedinAdsOptionsCustomReportOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#entity_granularity Pipeline#entity_granularity}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#entity_granularity Pipeline#entity_granularity}
   */
   readonly entityGranularity?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#finder Pipeline#finder}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#finder Pipeline#finder}
   */
   readonly finder: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#metrics Pipeline#metrics}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#metrics Pipeline#metrics}
   */
   readonly metrics?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#time_granularity Pipeline#time_granularity}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#time_granularity Pipeline#time_granularity}
   */
   readonly timeGranularity?: string;
 }
@@ -22318,17 +23131,17 @@ export class PipelineIngestionDefinitionObjectsTableConnectorOptionsLinkedinAdsO
 }
 export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsLinkedinAdsOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#lookback_window_days Pipeline#lookback_window_days}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#lookback_window_days Pipeline#lookback_window_days}
   */
   readonly lookbackWindowDays?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#sync_start_date Pipeline#sync_start_date}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#sync_start_date Pipeline#sync_start_date}
   */
   readonly syncStartDate?: string;
   /**
   * custom_report_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#custom_report_options Pipeline#custom_report_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#custom_report_options Pipeline#custom_report_options}
   */
   readonly customReportOptions?: PipelineIngestionDefinitionObjectsTableConnectorOptionsLinkedinAdsOptionsCustomReportOptions;
 }
@@ -22470,7 +23283,7 @@ export class PipelineIngestionDefinitionObjectsTableConnectorOptionsLinkedinAdsO
 }
 export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsMarketoOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#sync_start_date Pipeline#sync_start_date}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#sync_start_date Pipeline#sync_start_date}
   */
   readonly syncStartDate?: string;
 }
@@ -22554,27 +23367,27 @@ export class PipelineIngestionDefinitionObjectsTableConnectorOptionsMarketoOptio
 }
 export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsMetaAdsOptionsCustomReportOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#action_attribution_windows Pipeline#action_attribution_windows}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#action_attribution_windows Pipeline#action_attribution_windows}
   */
   readonly actionAttributionWindows?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#action_breakdowns Pipeline#action_breakdowns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#action_breakdowns Pipeline#action_breakdowns}
   */
   readonly actionBreakdowns?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#action_report_time Pipeline#action_report_time}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#action_report_time Pipeline#action_report_time}
   */
   readonly actionReportTime?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#breakdowns Pipeline#breakdowns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#breakdowns Pipeline#breakdowns}
   */
   readonly breakdowns?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#level Pipeline#level}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#level Pipeline#level}
   */
   readonly level?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#time_increment Pipeline#time_increment}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#time_increment Pipeline#time_increment}
   */
   readonly timeIncrement?: string;
 }
@@ -22803,41 +23616,41 @@ export class PipelineIngestionDefinitionObjectsTableConnectorOptionsMetaAdsOptio
 }
 export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsMetaAdsOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#action_attribution_windows Pipeline#action_attribution_windows}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#action_attribution_windows Pipeline#action_attribution_windows}
   */
   readonly actionAttributionWindows?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#action_breakdowns Pipeline#action_breakdowns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#action_breakdowns Pipeline#action_breakdowns}
   */
   readonly actionBreakdowns?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#action_report_time Pipeline#action_report_time}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#action_report_time Pipeline#action_report_time}
   */
   readonly actionReportTime?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#breakdowns Pipeline#breakdowns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#breakdowns Pipeline#breakdowns}
   */
   readonly breakdowns?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#custom_insights_lookback_window Pipeline#custom_insights_lookback_window}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#custom_insights_lookback_window Pipeline#custom_insights_lookback_window}
   */
   readonly customInsightsLookbackWindow?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#level Pipeline#level}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#level Pipeline#level}
   */
   readonly level?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#start_date Pipeline#start_date}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#start_date Pipeline#start_date}
   */
   readonly startDate?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#time_increment Pipeline#time_increment}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#time_increment Pipeline#time_increment}
   */
   readonly timeIncrement?: string;
   /**
   * custom_report_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#custom_report_options Pipeline#custom_report_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#custom_report_options Pipeline#custom_report_options}
   */
   readonly customReportOptions?: PipelineIngestionDefinitionObjectsTableConnectorOptionsMetaAdsOptionsCustomReportOptions;
 }
@@ -23153,15 +23966,15 @@ export class PipelineIngestionDefinitionObjectsTableConnectorOptionsMetaAdsOptio
 }
 export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsOnedriveOptionsFileIngestionOptionsFileFilters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#modified_after Pipeline#modified_after}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#modified_after Pipeline#modified_after}
   */
   readonly modifiedAfter?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#modified_before Pipeline#modified_before}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#modified_before Pipeline#modified_before}
   */
   readonly modifiedBefore?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#path_filter Pipeline#path_filter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#path_filter Pipeline#path_filter}
   */
   readonly pathFilter?: string;
 }
@@ -23335,49 +24148,49 @@ export class PipelineIngestionDefinitionObjectsTableConnectorOptionsOnedriveOpti
 }
 export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsOnedriveOptionsFileIngestionOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#corrupt_record_column Pipeline#corrupt_record_column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#corrupt_record_column Pipeline#corrupt_record_column}
   */
   readonly corruptRecordColumn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#format Pipeline#format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#format Pipeline#format}
   */
   readonly format?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#format_options Pipeline#format_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#format_options Pipeline#format_options}
   */
   readonly formatOptions?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#ignore_corrupt_files Pipeline#ignore_corrupt_files}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#ignore_corrupt_files Pipeline#ignore_corrupt_files}
   */
   readonly ignoreCorruptFiles?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#infer_column_types Pipeline#infer_column_types}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#infer_column_types Pipeline#infer_column_types}
   */
   readonly inferColumnTypes?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#reader_case_sensitive Pipeline#reader_case_sensitive}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#reader_case_sensitive Pipeline#reader_case_sensitive}
   */
   readonly readerCaseSensitive?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#rescued_data_column Pipeline#rescued_data_column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#rescued_data_column Pipeline#rescued_data_column}
   */
   readonly rescuedDataColumn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_evolution_mode Pipeline#schema_evolution_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_evolution_mode Pipeline#schema_evolution_mode}
   */
   readonly schemaEvolutionMode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#schema_hints Pipeline#schema_hints}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#schema_hints Pipeline#schema_hints}
   */
   readonly schemaHints?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#single_variant_column Pipeline#single_variant_column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#single_variant_column Pipeline#single_variant_column}
   */
   readonly singleVariantColumn?: string;
   /**
   * file_filters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#file_filters Pipeline#file_filters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#file_filters Pipeline#file_filters}
   */
   readonly fileFilters?: PipelineIngestionDefinitionObjectsTableConnectorOptionsOnedriveOptionsFileIngestionOptionsFileFilters[] | cdktn.IResolvable;
 }
@@ -23751,17 +24564,17 @@ export class PipelineIngestionDefinitionObjectsTableConnectorOptionsOnedriveOpti
 }
 export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsOnedriveOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#entity_type Pipeline#entity_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#entity_type Pipeline#entity_type}
   */
   readonly entityType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#url Pipeline#url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#url Pipeline#url}
   */
   readonly url?: string;
   /**
   * file_ingestion_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#file_ingestion_options Pipeline#file_ingestion_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#file_ingestion_options Pipeline#file_ingestion_options}
   */
   readonly fileIngestionOptions?: PipelineIngestionDefinitionObjectsTableConnectorOptionsOnedriveOptionsFileIngestionOptions;
 }
@@ -23903,43 +24716,43 @@ export class PipelineIngestionDefinitionObjectsTableConnectorOptionsOnedriveOpti
 }
 export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsOutlookOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#attachment_mode Pipeline#attachment_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#attachment_mode Pipeline#attachment_mode}
   */
   readonly attachmentMode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#body_format Pipeline#body_format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#body_format Pipeline#body_format}
   */
   readonly bodyFormat?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#folder_filter Pipeline#folder_filter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#folder_filter Pipeline#folder_filter}
   */
   readonly folderFilter?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#include_folders Pipeline#include_folders}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#include_folders Pipeline#include_folders}
   */
   readonly includeFolders?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#include_mailboxes Pipeline#include_mailboxes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#include_mailboxes Pipeline#include_mailboxes}
   */
   readonly includeMailboxes?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#include_senders Pipeline#include_senders}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#include_senders Pipeline#include_senders}
   */
   readonly includeSenders?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#include_subjects Pipeline#include_subjects}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#include_subjects Pipeline#include_subjects}
   */
   readonly includeSubjects?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#sender_filter Pipeline#sender_filter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#sender_filter Pipeline#sender_filter}
   */
   readonly senderFilter?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#start_date Pipeline#start_date}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#start_date Pipeline#start_date}
   */
   readonly startDate?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#subject_filter Pipeline#subject_filter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#subject_filter Pipeline#subject_filter}
   */
   readonly subjectFilter?: string[];
 }
@@ -24280,355 +25093,5 @@ export class PipelineIngestionDefinitionObjectsTableConnectorOptionsOutlookOptio
   // Temporarily expose input value. Use with caution.
   public get subjectFilterInput() {
     return this._subjectFilter;
-  }
-}
-export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsRabbitmqOptions {
-  /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#queue Pipeline#queue}
-  */
-  readonly queue: string;
-}
-
-export function pipelineIngestionDefinitionObjectsTableConnectorOptionsRabbitmqOptionsToTerraform(struct?: PipelineIngestionDefinitionObjectsTableConnectorOptionsRabbitmqOptionsOutputReference | PipelineIngestionDefinitionObjectsTableConnectorOptionsRabbitmqOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    queue: cdktn.stringToTerraform(struct!.queue),
-  }
-}
-
-
-export function pipelineIngestionDefinitionObjectsTableConnectorOptionsRabbitmqOptionsToHclTerraform(struct?: PipelineIngestionDefinitionObjectsTableConnectorOptionsRabbitmqOptionsOutputReference | PipelineIngestionDefinitionObjectsTableConnectorOptionsRabbitmqOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    queue: {
-      value: cdktn.stringToHclTerraform(struct!.queue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class PipelineIngestionDefinitionObjectsTableConnectorOptionsRabbitmqOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): PipelineIngestionDefinitionObjectsTableConnectorOptionsRabbitmqOptions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._queue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.queue = this._queue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PipelineIngestionDefinitionObjectsTableConnectorOptionsRabbitmqOptions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._queue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._queue = value.queue;
-    }
-  }
-
-  // queue - computed: false, optional: false, required: true
-  private _queue?: string; 
-  public get queue() {
-    return this.getStringAttribute('queue');
-  }
-  public set queue(value: string) {
-    this._queue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get queueInput() {
-    return this._queue;
-  }
-}
-export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsRedditAdsOptionsCustomReportOptions {
-  /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#breakdowns Pipeline#breakdowns}
-  */
-  readonly breakdowns?: string[];
-  /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#fields Pipeline#fields}
-  */
-  readonly fields?: string[];
-}
-
-export function pipelineIngestionDefinitionObjectsTableConnectorOptionsRedditAdsOptionsCustomReportOptionsToTerraform(struct?: PipelineIngestionDefinitionObjectsTableConnectorOptionsRedditAdsOptionsCustomReportOptionsOutputReference | PipelineIngestionDefinitionObjectsTableConnectorOptionsRedditAdsOptionsCustomReportOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    breakdowns: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.breakdowns),
-    fields: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.fields),
-  }
-}
-
-
-export function pipelineIngestionDefinitionObjectsTableConnectorOptionsRedditAdsOptionsCustomReportOptionsToHclTerraform(struct?: PipelineIngestionDefinitionObjectsTableConnectorOptionsRedditAdsOptionsCustomReportOptionsOutputReference | PipelineIngestionDefinitionObjectsTableConnectorOptionsRedditAdsOptionsCustomReportOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    breakdowns: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.breakdowns),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    fields: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.fields),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class PipelineIngestionDefinitionObjectsTableConnectorOptionsRedditAdsOptionsCustomReportOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): PipelineIngestionDefinitionObjectsTableConnectorOptionsRedditAdsOptionsCustomReportOptions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._breakdowns !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.breakdowns = this._breakdowns;
-    }
-    if (this._fields !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fields = this._fields;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PipelineIngestionDefinitionObjectsTableConnectorOptionsRedditAdsOptionsCustomReportOptions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._breakdowns = undefined;
-      this._fields = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._breakdowns = value.breakdowns;
-      this._fields = value.fields;
-    }
-  }
-
-  // breakdowns - computed: false, optional: true, required: false
-  private _breakdowns?: string[]; 
-  public get breakdowns() {
-    return this.getListAttribute('breakdowns');
-  }
-  public set breakdowns(value: string[]) {
-    this._breakdowns = value;
-  }
-  public resetBreakdowns() {
-    this._breakdowns = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get breakdownsInput() {
-    return this._breakdowns;
-  }
-
-  // fields - computed: false, optional: true, required: false
-  private _fields?: string[]; 
-  public get fields() {
-    return this.getListAttribute('fields');
-  }
-  public set fields(value: string[]) {
-    this._fields = value;
-  }
-  public resetFields() {
-    this._fields = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fieldsInput() {
-    return this._fields;
-  }
-}
-export interface PipelineIngestionDefinitionObjectsTableConnectorOptionsRedditAdsOptions {
-  /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#lookback_window_days Pipeline#lookback_window_days}
-  */
-  readonly lookbackWindowDays?: number;
-  /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#sync_start_date Pipeline#sync_start_date}
-  */
-  readonly syncStartDate?: string;
-  /**
-  * custom_report_options block
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/pipeline#custom_report_options Pipeline#custom_report_options}
-  */
-  readonly customReportOptions?: PipelineIngestionDefinitionObjectsTableConnectorOptionsRedditAdsOptionsCustomReportOptions;
-}
-
-export function pipelineIngestionDefinitionObjectsTableConnectorOptionsRedditAdsOptionsToTerraform(struct?: PipelineIngestionDefinitionObjectsTableConnectorOptionsRedditAdsOptionsOutputReference | PipelineIngestionDefinitionObjectsTableConnectorOptionsRedditAdsOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    lookback_window_days: cdktn.numberToTerraform(struct!.lookbackWindowDays),
-    sync_start_date: cdktn.stringToTerraform(struct!.syncStartDate),
-    custom_report_options: pipelineIngestionDefinitionObjectsTableConnectorOptionsRedditAdsOptionsCustomReportOptionsToTerraform(struct!.customReportOptions),
-  }
-}
-
-
-export function pipelineIngestionDefinitionObjectsTableConnectorOptionsRedditAdsOptionsToHclTerraform(struct?: PipelineIngestionDefinitionObjectsTableConnectorOptionsRedditAdsOptionsOutputReference | PipelineIngestionDefinitionObjectsTableConnectorOptionsRedditAdsOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    lookback_window_days: {
-      value: cdktn.numberToHclTerraform(struct!.lookbackWindowDays),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    sync_start_date: {
-      value: cdktn.stringToHclTerraform(struct!.syncStartDate),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    custom_report_options: {
-      value: pipelineIngestionDefinitionObjectsTableConnectorOptionsRedditAdsOptionsCustomReportOptionsToHclTerraform(struct!.customReportOptions),
-      isBlock: true,
-      type: "list",
-      storageClassType: "PipelineIngestionDefinitionObjectsTableConnectorOptionsRedditAdsOptionsCustomReportOptionsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class PipelineIngestionDefinitionObjectsTableConnectorOptionsRedditAdsOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): PipelineIngestionDefinitionObjectsTableConnectorOptionsRedditAdsOptions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._lookbackWindowDays !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lookbackWindowDays = this._lookbackWindowDays;
-    }
-    if (this._syncStartDate !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.syncStartDate = this._syncStartDate;
-    }
-    if (this._customReportOptions?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.customReportOptions = this._customReportOptions?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PipelineIngestionDefinitionObjectsTableConnectorOptionsRedditAdsOptions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._lookbackWindowDays = undefined;
-      this._syncStartDate = undefined;
-      this._customReportOptions.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._lookbackWindowDays = value.lookbackWindowDays;
-      this._syncStartDate = value.syncStartDate;
-      this._customReportOptions.internalValue = value.customReportOptions;
-    }
-  }
-
-  // lookback_window_days - computed: false, optional: true, required: false
-  private _lookbackWindowDays?: number; 
-  public get lookbackWindowDays() {
-    return this.getNumberAttribute('lookback_window_days');
-  }
-  public set lookbackWindowDays(value: number) {
-    this._lookbackWindowDays = value;
-  }
-  public resetLookbackWindowDays() {
-    this._lookbackWindowDays = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lookbackWindowDaysInput() {
-    return this._lookbackWindowDays;
-  }
-
-  // sync_start_date - computed: false, optional: true, required: false
-  private _syncStartDate?: string; 
-  public get syncStartDate() {
-    return this.getStringAttribute('sync_start_date');
-  }
-  public set syncStartDate(value: string) {
-    this._syncStartDate = value;
-  }
-  public resetSyncStartDate() {
-    this._syncStartDate = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get syncStartDateInput() {
-    return this._syncStartDate;
-  }
-
-  // custom_report_options - computed: false, optional: true, required: false
-  private _customReportOptions = new PipelineIngestionDefinitionObjectsTableConnectorOptionsRedditAdsOptionsCustomReportOptionsOutputReference(this, "custom_report_options");
-  public get customReportOptions() {
-    return this._customReportOptions;
-  }
-  public putCustomReportOptions(value: PipelineIngestionDefinitionObjectsTableConnectorOptionsRedditAdsOptionsCustomReportOptions) {
-    this._customReportOptions.internalValue = value;
-  }
-  public resetCustomReportOptions() {
-    this._customReportOptions.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get customReportOptionsInput() {
-    return this._customReportOptions.internalValue;
   }
 }

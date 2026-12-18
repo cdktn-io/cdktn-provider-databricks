@@ -196,6 +196,8 @@ export * as workspaceIamWorkspaceAssignmentV2 from './workspace-iam-workspace-as
 export * as workspaceIamWorkspaceIdentityDetailV2 from './workspace-iam-workspace-identity-detail-v2/index';
 export * as workspaceNetworkOption from './workspace-network-option/index';
 export * as workspaceSettingV2 from './workspace-setting-v2/index';
+export * as zeroOpsAgent from './zero-ops-agent/index';
+export * as zeroOpsAgentNotificationSubscription from './zero-ops-agent-notification-subscription/index';
 export * as dataDatabricksAccountFederationPolicies from './data-databricks-account-federation-policies/index';
 export * as dataDatabricksAccountFederationPolicy from './data-databricks-account-federation-policy/index';
 export * as dataDatabricksAccountIamDirectGroupMemberV2 from './data-databricks-account-iam-direct-group-member-v2/index';
@@ -313,6 +315,8 @@ export * as dataDatabricksLakewatchBuiltinParserVersion from './data-databricks-
 export * as dataDatabricksLakewatchBuiltinParserVersions from './data-databricks-lakewatch-builtin-parser-versions/index';
 export * as dataDatabricksLakewatchBuiltinParsers from './data-databricks-lakewatch-builtin-parsers/index';
 export * as dataDatabricksLakewatchCommonConfig from './data-databricks-lakewatch-common-config/index';
+export * as dataDatabricksLakewatchContentLibraryRule from './data-databricks-lakewatch-content-library-rule/index';
+export * as dataDatabricksLakewatchContentLibraryRules from './data-databricks-lakewatch-content-library-rules/index';
 export * as dataDatabricksLakewatchDatasource from './data-databricks-lakewatch-datasource/index';
 export * as dataDatabricksLakewatchDatasourceConfig from './data-databricks-lakewatch-datasource-config/index';
 export * as dataDatabricksLakewatchDatasources from './data-databricks-lakewatch-datasources/index';
@@ -420,6 +424,9 @@ export * as dataDatabricksWorkspaceIamWorkspaceAssignmentsV2 from './data-databr
 export * as dataDatabricksWorkspaceIamWorkspaceIdentityDetailV2 from './data-databricks-workspace-iam-workspace-identity-detail-v2/index';
 export * as dataDatabricksWorkspaceNetworkOption from './data-databricks-workspace-network-option/index';
 export * as dataDatabricksWorkspaceSettingV2 from './data-databricks-workspace-setting-v2/index';
+export * as dataDatabricksZeroOpsAgent from './data-databricks-zero-ops-agent/index';
+export * as dataDatabricksZeroOpsAgentNotificationSubscription from './data-databricks-zero-ops-agent-notification-subscription/index';
+export * as dataDatabricksZeroOpsAgents from './data-databricks-zero-ops-agents/index';
 export * as dataDatabricksZones from './data-databricks-zones/index';
 export * as provider from './provider/index';
 
