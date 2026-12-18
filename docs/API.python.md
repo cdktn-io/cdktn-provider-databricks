@@ -167,6 +167,8 @@ The following submodules are available:
 - [dataDatabricksLakewatchBuiltinParserVersions](./dataDatabricksLakewatchBuiltinParserVersions.python.md)
 - [dataDatabricksLakewatchBuiltinParsers](./dataDatabricksLakewatchBuiltinParsers.python.md)
 - [dataDatabricksLakewatchCommonConfig](./dataDatabricksLakewatchCommonConfig.python.md)
+- [dataDatabricksLakewatchContentLibraryRule](./dataDatabricksLakewatchContentLibraryRule.python.md)
+- [dataDatabricksLakewatchContentLibraryRules](./dataDatabricksLakewatchContentLibraryRules.python.md)
 - [dataDatabricksLakewatchDatasource](./dataDatabricksLakewatchDatasource.python.md)
 - [dataDatabricksLakewatchDatasourceConfig](./dataDatabricksLakewatchDatasourceConfig.python.md)
 - [dataDatabricksLakewatchDatasources](./dataDatabricksLakewatchDatasources.python.md)
@@ -274,6 +276,9 @@ The following submodules are available:
 - [dataDatabricksWorkspaceIamWorkspaceIdentityDetailV2](./dataDatabricksWorkspaceIamWorkspaceIdentityDetailV2.python.md)
 - [dataDatabricksWorkspaceNetworkOption](./dataDatabricksWorkspaceNetworkOption.python.md)
 - [dataDatabricksWorkspaceSettingV2](./dataDatabricksWorkspaceSettingV2.python.md)
+- [dataDatabricksZeroOpsAgent](./dataDatabricksZeroOpsAgent.python.md)
+- [dataDatabricksZeroOpsAgentNotificationSubscription](./dataDatabricksZeroOpsAgentNotificationSubscription.python.md)
+- [dataDatabricksZeroOpsAgents](./dataDatabricksZeroOpsAgents.python.md)
 - [dataDatabricksZones](./dataDatabricksZones.python.md)
 - [dataQualityMonitor](./dataQualityMonitor.python.md)
 - [dataQualityRefresh](./dataQualityRefresh.python.md)
@@ -422,6 +427,8 @@ The following submodules are available:
 - [workspaceIamWorkspaceIdentityDetailV2](./workspaceIamWorkspaceIdentityDetailV2.python.md)
 - [workspaceNetworkOption](./workspaceNetworkOption.python.md)
 - [workspaceSettingV2](./workspaceSettingV2.python.md)
+- [zeroOpsAgent](./zeroOpsAgent.python.md)
+- [zeroOpsAgentNotificationSubscription](./zeroOpsAgentNotificationSubscription.python.md)
 
 
 

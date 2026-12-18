@@ -4,7 +4,7 @@
 
 ### Recipient <a name="Recipient" id="@cdktn/provider-databricks.recipient.Recipient"></a>
 
-Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient databricks_recipient}.
+Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient databricks_recipient}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.recipient.Recipient.Initializer"></a>
 
@@ -78,14 +78,18 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-databricks.recipient.Recipient.putPropertiesKvpairs">PutPropertiesKvpairs</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.recipient.Recipient.putProviderConfig">PutProviderConfig</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.recipient.Recipient.putTokens">PutTokens</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.recipient.Recipient.resetAllowedAcceptanceTypes">ResetAllowedAcceptanceTypes</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.recipient.Recipient.resetAllowedDataRecipientGlobalMetastoreIds">ResetAllowedDataRecipientGlobalMetastoreIds</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.recipient.Recipient.resetComment">ResetComment</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.recipient.Recipient.resetDataRecipientGlobalMetastoreId">ResetDataRecipientGlobalMetastoreId</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.recipient.Recipient.resetEmail">ResetEmail</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.recipient.Recipient.resetExpirationTime">ResetExpirationTime</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.recipient.Recipient.resetId">ResetId</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.recipient.Recipient.resetIpAccessList">ResetIpAccessList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.recipient.Recipient.resetOwner">ResetOwner</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.recipient.Recipient.resetPropertiesKvpairs">ResetPropertiesKvpairs</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.recipient.Recipient.resetProviderConfig">ResetProviderConfig</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.recipient.Recipient.resetSecureConnectEnablement">ResetSecureConnectEnablement</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.recipient.Recipient.resetSharingCode">ResetSharingCode</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.recipient.Recipient.resetTokens">ResetTokens</a></code> | *No description.* |
 
@@ -448,6 +452,18 @@ private void PutTokens(IResolvable|RecipientTokens[] Value)
 
 ---
 
+##### `ResetAllowedAcceptanceTypes` <a name="ResetAllowedAcceptanceTypes" id="@cdktn/provider-databricks.recipient.Recipient.resetAllowedAcceptanceTypes"></a>
+
+```csharp
+private void ResetAllowedAcceptanceTypes()
+```
+
+##### `ResetAllowedDataRecipientGlobalMetastoreIds` <a name="ResetAllowedDataRecipientGlobalMetastoreIds" id="@cdktn/provider-databricks.recipient.Recipient.resetAllowedDataRecipientGlobalMetastoreIds"></a>
+
+```csharp
+private void ResetAllowedDataRecipientGlobalMetastoreIds()
+```
+
 ##### `ResetComment` <a name="ResetComment" id="@cdktn/provider-databricks.recipient.Recipient.resetComment"></a>
 
 ```csharp
@@ -458,6 +474,12 @@ private void ResetComment()
 
 ```csharp
 private void ResetDataRecipientGlobalMetastoreId()
+```
+
+##### `ResetEmail` <a name="ResetEmail" id="@cdktn/provider-databricks.recipient.Recipient.resetEmail"></a>
+
+```csharp
+private void ResetEmail()
 ```
 
 ##### `ResetExpirationTime` <a name="ResetExpirationTime" id="@cdktn/provider-databricks.recipient.Recipient.resetExpirationTime"></a>
@@ -494,6 +516,12 @@ private void ResetPropertiesKvpairs()
 
 ```csharp
 private void ResetProviderConfig()
+```
+
+##### `ResetSecureConnectEnablement` <a name="ResetSecureConnectEnablement" id="@cdktn/provider-databricks.recipient.Recipient.resetSecureConnectEnablement"></a>
+
+```csharp
+private void ResetSecureConnectEnablement()
 ```
 
 ##### `ResetSharingCode` <a name="ResetSharingCode" id="@cdktn/provider-databricks.recipient.Recipient.resetSharingCode"></a>
@@ -611,7 +639,7 @@ The construct id used in the generated config for the Recipient to import.
 
 The id of the existing Recipient that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -654,9 +682,12 @@ Refer to the {@link https://registry.terraform.io/providers/databricks/databrick
 | <code><a href="#@cdktn/provider-databricks.recipient.Recipient.property.tokens">Tokens</a></code> | <code><a href="#@cdktn/provider-databricks.recipient.RecipientTokensList">RecipientTokensList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.recipient.Recipient.property.updatedAt">UpdatedAt</a></code> | <code>double</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.recipient.Recipient.property.updatedBy">UpdatedBy</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.recipient.Recipient.property.allowedAcceptanceTypesInput">AllowedAcceptanceTypesInput</a></code> | <code>string[]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.recipient.Recipient.property.allowedDataRecipientGlobalMetastoreIdsInput">AllowedDataRecipientGlobalMetastoreIdsInput</a></code> | <code>string[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.recipient.Recipient.property.authenticationTypeInput">AuthenticationTypeInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.recipient.Recipient.property.commentInput">CommentInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.recipient.Recipient.property.dataRecipientGlobalMetastoreIdInput">DataRecipientGlobalMetastoreIdInput</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.recipient.Recipient.property.emailInput">EmailInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.recipient.Recipient.property.expirationTimeInput">ExpirationTimeInput</a></code> | <code>double</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.recipient.Recipient.property.idInput">IdInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.recipient.Recipient.property.ipAccessListInput">IpAccessListInput</a></code> | <code><a href="#@cdktn/provider-databricks.recipient.RecipientIpAccessListStruct">RecipientIpAccessListStruct</a></code> | *No description.* |
@@ -664,15 +695,20 @@ Refer to the {@link https://registry.terraform.io/providers/databricks/databrick
 | <code><a href="#@cdktn/provider-databricks.recipient.Recipient.property.ownerInput">OwnerInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.recipient.Recipient.property.propertiesKvpairsInput">PropertiesKvpairsInput</a></code> | <code><a href="#@cdktn/provider-databricks.recipient.RecipientPropertiesKvpairs">RecipientPropertiesKvpairs</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.recipient.Recipient.property.providerConfigInput">ProviderConfigInput</a></code> | <code><a href="#@cdktn/provider-databricks.recipient.RecipientProviderConfig">RecipientProviderConfig</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.recipient.Recipient.property.secureConnectEnablementInput">SecureConnectEnablementInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.recipient.Recipient.property.sharingCodeInput">SharingCodeInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.recipient.Recipient.property.tokensInput">TokensInput</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-databricks.recipient.RecipientTokens">RecipientTokens</a>[]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.recipient.Recipient.property.allowedAcceptanceTypes">AllowedAcceptanceTypes</a></code> | <code>string[]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.recipient.Recipient.property.allowedDataRecipientGlobalMetastoreIds">AllowedDataRecipientGlobalMetastoreIds</a></code> | <code>string[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.recipient.Recipient.property.authenticationType">AuthenticationType</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.recipient.Recipient.property.comment">Comment</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.recipient.Recipient.property.dataRecipientGlobalMetastoreId">DataRecipientGlobalMetastoreId</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.recipient.Recipient.property.email">Email</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.recipient.Recipient.property.expirationTime">ExpirationTime</a></code> | <code>double</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.recipient.Recipient.property.id">Id</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.recipient.Recipient.property.name">Name</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.recipient.Recipient.property.owner">Owner</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.recipient.Recipient.property.secureConnectEnablement">SecureConnectEnablement</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.recipient.Recipient.property.sharingCode">SharingCode</a></code> | <code>string</code> | *No description.* |
 
 ---
@@ -949,6 +985,26 @@ public string UpdatedBy { get; }
 
 ---
 
+##### `AllowedAcceptanceTypesInput`<sup>Optional</sup> <a name="AllowedAcceptanceTypesInput" id="@cdktn/provider-databricks.recipient.Recipient.property.allowedAcceptanceTypesInput"></a>
+
+```csharp
+public string[] AllowedAcceptanceTypesInput { get; }
+```
+
+- *Type:* string[]
+
+---
+
+##### `AllowedDataRecipientGlobalMetastoreIdsInput`<sup>Optional</sup> <a name="AllowedDataRecipientGlobalMetastoreIdsInput" id="@cdktn/provider-databricks.recipient.Recipient.property.allowedDataRecipientGlobalMetastoreIdsInput"></a>
+
+```csharp
+public string[] AllowedDataRecipientGlobalMetastoreIdsInput { get; }
+```
+
+- *Type:* string[]
+
+---
+
 ##### `AuthenticationTypeInput`<sup>Optional</sup> <a name="AuthenticationTypeInput" id="@cdktn/provider-databricks.recipient.Recipient.property.authenticationTypeInput"></a>
 
 ```csharp
@@ -973,6 +1029,16 @@ public string CommentInput { get; }
 
 ```csharp
 public string DataRecipientGlobalMetastoreIdInput { get; }
+```
+
+- *Type:* string
+
+---
+
+##### `EmailInput`<sup>Optional</sup> <a name="EmailInput" id="@cdktn/provider-databricks.recipient.Recipient.property.emailInput"></a>
+
+```csharp
+public string EmailInput { get; }
 ```
 
 - *Type:* string
@@ -1049,6 +1115,16 @@ public RecipientProviderConfig ProviderConfigInput { get; }
 
 ---
 
+##### `SecureConnectEnablementInput`<sup>Optional</sup> <a name="SecureConnectEnablementInput" id="@cdktn/provider-databricks.recipient.Recipient.property.secureConnectEnablementInput"></a>
+
+```csharp
+public string SecureConnectEnablementInput { get; }
+```
+
+- *Type:* string
+
+---
+
 ##### `SharingCodeInput`<sup>Optional</sup> <a name="SharingCodeInput" id="@cdktn/provider-databricks.recipient.Recipient.property.sharingCodeInput"></a>
 
 ```csharp
@@ -1066,6 +1142,26 @@ public IResolvable|RecipientTokens[] TokensInput { get; }
 ```
 
 - *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-databricks.recipient.RecipientTokens">RecipientTokens</a>[]
+
+---
+
+##### `AllowedAcceptanceTypes`<sup>Required</sup> <a name="AllowedAcceptanceTypes" id="@cdktn/provider-databricks.recipient.Recipient.property.allowedAcceptanceTypes"></a>
+
+```csharp
+public string[] AllowedAcceptanceTypes { get; }
+```
+
+- *Type:* string[]
+
+---
+
+##### `AllowedDataRecipientGlobalMetastoreIds`<sup>Required</sup> <a name="AllowedDataRecipientGlobalMetastoreIds" id="@cdktn/provider-databricks.recipient.Recipient.property.allowedDataRecipientGlobalMetastoreIds"></a>
+
+```csharp
+public string[] AllowedDataRecipientGlobalMetastoreIds { get; }
+```
+
+- *Type:* string[]
 
 ---
 
@@ -1093,6 +1189,16 @@ public string Comment { get; }
 
 ```csharp
 public string DataRecipientGlobalMetastoreId { get; }
+```
+
+- *Type:* string
+
+---
+
+##### `Email`<sup>Required</sup> <a name="Email" id="@cdktn/provider-databricks.recipient.Recipient.property.email"></a>
+
+```csharp
+public string Email { get; }
 ```
 
 - *Type:* string
@@ -1133,6 +1239,16 @@ public string Name { get; }
 
 ```csharp
 public string Owner { get; }
+```
+
+- *Type:* string
+
+---
+
+##### `SecureConnectEnablement`<sup>Required</sup> <a name="SecureConnectEnablement" id="@cdktn/provider-databricks.recipient.Recipient.property.secureConnectEnablement"></a>
+
+```csharp
+public string SecureConnectEnablement { get; }
 ```
 
 - *Type:* string
@@ -1186,14 +1302,18 @@ new RecipientConfig {
     (FileProvisioner|LocalExecProvisioner|RemoteExecProvisioner)[] Provisioners = null,
     string AuthenticationType,
     string Name,
+    string[] AllowedAcceptanceTypes = null,
+    string[] AllowedDataRecipientGlobalMetastoreIds = null,
     string Comment = null,
     string DataRecipientGlobalMetastoreId = null,
+    string Email = null,
     double ExpirationTime = null,
     string Id = null,
     RecipientIpAccessListStruct IpAccessList = null,
     string Owner = null,
     RecipientPropertiesKvpairs PropertiesKvpairs = null,
     RecipientProviderConfig ProviderConfig = null,
+    string SecureConnectEnablement = null,
     string SharingCode = null,
     IResolvable|RecipientTokens[] Tokens = null
 };
@@ -1210,17 +1330,21 @@ new RecipientConfig {
 | <code><a href="#@cdktn/provider-databricks.recipient.RecipientConfig.property.lifecycle">Lifecycle</a></code> | <code>Io.Cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.recipient.RecipientConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.recipient.RecipientConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-databricks.recipient.RecipientConfig.property.authenticationType">AuthenticationType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#authentication_type Recipient#authentication_type}. |
-| <code><a href="#@cdktn/provider-databricks.recipient.RecipientConfig.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#name Recipient#name}. |
-| <code><a href="#@cdktn/provider-databricks.recipient.RecipientConfig.property.comment">Comment</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#comment Recipient#comment}. |
-| <code><a href="#@cdktn/provider-databricks.recipient.RecipientConfig.property.dataRecipientGlobalMetastoreId">DataRecipientGlobalMetastoreId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#data_recipient_global_metastore_id Recipient#data_recipient_global_metastore_id}. |
-| <code><a href="#@cdktn/provider-databricks.recipient.RecipientConfig.property.expirationTime">ExpirationTime</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#expiration_time Recipient#expiration_time}. |
-| <code><a href="#@cdktn/provider-databricks.recipient.RecipientConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#id Recipient#id}. |
+| <code><a href="#@cdktn/provider-databricks.recipient.RecipientConfig.property.authenticationType">AuthenticationType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#authentication_type Recipient#authentication_type}. |
+| <code><a href="#@cdktn/provider-databricks.recipient.RecipientConfig.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#name Recipient#name}. |
+| <code><a href="#@cdktn/provider-databricks.recipient.RecipientConfig.property.allowedAcceptanceTypes">AllowedAcceptanceTypes</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#allowed_acceptance_types Recipient#allowed_acceptance_types}. |
+| <code><a href="#@cdktn/provider-databricks.recipient.RecipientConfig.property.allowedDataRecipientGlobalMetastoreIds">AllowedDataRecipientGlobalMetastoreIds</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#allowed_data_recipient_global_metastore_ids Recipient#allowed_data_recipient_global_metastore_ids}. |
+| <code><a href="#@cdktn/provider-databricks.recipient.RecipientConfig.property.comment">Comment</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#comment Recipient#comment}. |
+| <code><a href="#@cdktn/provider-databricks.recipient.RecipientConfig.property.dataRecipientGlobalMetastoreId">DataRecipientGlobalMetastoreId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#data_recipient_global_metastore_id Recipient#data_recipient_global_metastore_id}. |
+| <code><a href="#@cdktn/provider-databricks.recipient.RecipientConfig.property.email">Email</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#email Recipient#email}. |
+| <code><a href="#@cdktn/provider-databricks.recipient.RecipientConfig.property.expirationTime">ExpirationTime</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#expiration_time Recipient#expiration_time}. |
+| <code><a href="#@cdktn/provider-databricks.recipient.RecipientConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#id Recipient#id}. |
 | <code><a href="#@cdktn/provider-databricks.recipient.RecipientConfig.property.ipAccessList">IpAccessList</a></code> | <code><a href="#@cdktn/provider-databricks.recipient.RecipientIpAccessListStruct">RecipientIpAccessListStruct</a></code> | ip_access_list block. |
-| <code><a href="#@cdktn/provider-databricks.recipient.RecipientConfig.property.owner">Owner</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#owner Recipient#owner}. |
+| <code><a href="#@cdktn/provider-databricks.recipient.RecipientConfig.property.owner">Owner</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#owner Recipient#owner}. |
 | <code><a href="#@cdktn/provider-databricks.recipient.RecipientConfig.property.propertiesKvpairs">PropertiesKvpairs</a></code> | <code><a href="#@cdktn/provider-databricks.recipient.RecipientPropertiesKvpairs">RecipientPropertiesKvpairs</a></code> | properties_kvpairs block. |
 | <code><a href="#@cdktn/provider-databricks.recipient.RecipientConfig.property.providerConfig">ProviderConfig</a></code> | <code><a href="#@cdktn/provider-databricks.recipient.RecipientProviderConfig">RecipientProviderConfig</a></code> | provider_config block. |
-| <code><a href="#@cdktn/provider-databricks.recipient.RecipientConfig.property.sharingCode">SharingCode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#sharing_code Recipient#sharing_code}. |
+| <code><a href="#@cdktn/provider-databricks.recipient.RecipientConfig.property.secureConnectEnablement">SecureConnectEnablement</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#secure_connect_enablement Recipient#secure_connect_enablement}. |
+| <code><a href="#@cdktn/provider-databricks.recipient.RecipientConfig.property.sharingCode">SharingCode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#sharing_code Recipient#sharing_code}. |
 | <code><a href="#@cdktn/provider-databricks.recipient.RecipientConfig.property.tokens">Tokens</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-databricks.recipient.RecipientTokens">RecipientTokens</a>[]</code> | tokens block. |
 
 ---
@@ -1303,7 +1427,7 @@ public string AuthenticationType { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#authentication_type Recipient#authentication_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#authentication_type Recipient#authentication_type}.
 
 ---
 
@@ -1315,7 +1439,31 @@ public string Name { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#name Recipient#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#name Recipient#name}.
+
+---
+
+##### `AllowedAcceptanceTypes`<sup>Optional</sup> <a name="AllowedAcceptanceTypes" id="@cdktn/provider-databricks.recipient.RecipientConfig.property.allowedAcceptanceTypes"></a>
+
+```csharp
+public string[] AllowedAcceptanceTypes { get; set; }
+```
+
+- *Type:* string[]
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#allowed_acceptance_types Recipient#allowed_acceptance_types}.
+
+---
+
+##### `AllowedDataRecipientGlobalMetastoreIds`<sup>Optional</sup> <a name="AllowedDataRecipientGlobalMetastoreIds" id="@cdktn/provider-databricks.recipient.RecipientConfig.property.allowedDataRecipientGlobalMetastoreIds"></a>
+
+```csharp
+public string[] AllowedDataRecipientGlobalMetastoreIds { get; set; }
+```
+
+- *Type:* string[]
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#allowed_data_recipient_global_metastore_ids Recipient#allowed_data_recipient_global_metastore_ids}.
 
 ---
 
@@ -1327,7 +1475,7 @@ public string Comment { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#comment Recipient#comment}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#comment Recipient#comment}.
 
 ---
 
@@ -1339,7 +1487,19 @@ public string DataRecipientGlobalMetastoreId { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#data_recipient_global_metastore_id Recipient#data_recipient_global_metastore_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#data_recipient_global_metastore_id Recipient#data_recipient_global_metastore_id}.
+
+---
+
+##### `Email`<sup>Optional</sup> <a name="Email" id="@cdktn/provider-databricks.recipient.RecipientConfig.property.email"></a>
+
+```csharp
+public string Email { get; set; }
+```
+
+- *Type:* string
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#email Recipient#email}.
 
 ---
 
@@ -1351,7 +1511,7 @@ public double ExpirationTime { get; set; }
 
 - *Type:* double
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#expiration_time Recipient#expiration_time}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#expiration_time Recipient#expiration_time}.
 
 ---
 
@@ -1363,7 +1523,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#id Recipient#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#id Recipient#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1380,7 +1540,7 @@ public RecipientIpAccessListStruct IpAccessList { get; set; }
 
 ip_access_list block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#ip_access_list Recipient#ip_access_list}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#ip_access_list Recipient#ip_access_list}
 
 ---
 
@@ -1392,7 +1552,7 @@ public string Owner { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#owner Recipient#owner}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#owner Recipient#owner}.
 
 ---
 
@@ -1406,7 +1566,7 @@ public RecipientPropertiesKvpairs PropertiesKvpairs { get; set; }
 
 properties_kvpairs block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#properties_kvpairs Recipient#properties_kvpairs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#properties_kvpairs Recipient#properties_kvpairs}
 
 ---
 
@@ -1420,7 +1580,19 @@ public RecipientProviderConfig ProviderConfig { get; set; }
 
 provider_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#provider_config Recipient#provider_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#provider_config Recipient#provider_config}
+
+---
+
+##### `SecureConnectEnablement`<sup>Optional</sup> <a name="SecureConnectEnablement" id="@cdktn/provider-databricks.recipient.RecipientConfig.property.secureConnectEnablement"></a>
+
+```csharp
+public string SecureConnectEnablement { get; set; }
+```
+
+- *Type:* string
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#secure_connect_enablement Recipient#secure_connect_enablement}.
 
 ---
 
@@ -1432,7 +1604,7 @@ public string SharingCode { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#sharing_code Recipient#sharing_code}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#sharing_code Recipient#sharing_code}.
 
 ---
 
@@ -1446,7 +1618,7 @@ public IResolvable|RecipientTokens[] Tokens { get; set; }
 
 tokens block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#tokens Recipient#tokens}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#tokens Recipient#tokens}
 
 ---
 
@@ -1466,7 +1638,7 @@ new RecipientIpAccessListStruct {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.recipient.RecipientIpAccessListStruct.property.allowedIpAddresses">AllowedIpAddresses</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#allowed_ip_addresses Recipient#allowed_ip_addresses}. |
+| <code><a href="#@cdktn/provider-databricks.recipient.RecipientIpAccessListStruct.property.allowedIpAddresses">AllowedIpAddresses</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#allowed_ip_addresses Recipient#allowed_ip_addresses}. |
 
 ---
 
@@ -1478,7 +1650,7 @@ public string[] AllowedIpAddresses { get; set; }
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#allowed_ip_addresses Recipient#allowed_ip_addresses}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#allowed_ip_addresses Recipient#allowed_ip_addresses}.
 
 ---
 
@@ -1498,7 +1670,7 @@ new RecipientPropertiesKvpairs {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.recipient.RecipientPropertiesKvpairs.property.properties">Properties</a></code> | <code>System.Collections.Generic.IDictionary<string, string></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#properties Recipient#properties}. |
+| <code><a href="#@cdktn/provider-databricks.recipient.RecipientPropertiesKvpairs.property.properties">Properties</a></code> | <code>System.Collections.Generic.IDictionary<string, string></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#properties Recipient#properties}. |
 
 ---
 
@@ -1510,7 +1682,7 @@ public System.Collections.Generic.IDictionary<string, string> Properties { get; 
 
 - *Type:* System.Collections.Generic.IDictionary<string, string>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#properties Recipient#properties}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#properties Recipient#properties}.
 
 ---
 
@@ -1530,7 +1702,7 @@ new RecipientProviderConfig {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.recipient.RecipientProviderConfig.property.workspaceId">WorkspaceId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#workspace_id Recipient#workspace_id}. |
+| <code><a href="#@cdktn/provider-databricks.recipient.RecipientProviderConfig.property.workspaceId">WorkspaceId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#workspace_id Recipient#workspace_id}. |
 
 ---
 
@@ -1542,7 +1714,7 @@ public string WorkspaceId { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#workspace_id Recipient#workspace_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#workspace_id Recipient#workspace_id}.
 
 ---
 

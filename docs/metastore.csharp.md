@@ -4,7 +4,7 @@
 
 ### Metastore <a name="Metastore" id="@cdktn/provider-databricks.metastore.Metastore"></a>
 
-Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore databricks_metastore}.
+Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore databricks_metastore}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.metastore.Metastore.Initializer"></a>
 
@@ -76,10 +76,12 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-databricks.metastore.Metastore.moveToId">MoveToId</a></code> | Moves this resource to the resource corresponding to "id". |
 | <code><a href="#@cdktn/provider-databricks.metastore.Metastore.putProviderConfig">PutProviderConfig</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.metastore.Metastore.resetApi">ResetApi</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.metastore.Metastore.resetCleanRoomSecureConnectEnablement">ResetCleanRoomSecureConnectEnablement</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.metastore.Metastore.resetDefaultDataAccessConfigId">ResetDefaultDataAccessConfigId</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.metastore.Metastore.resetDeltaSharingOrganizationName">ResetDeltaSharingOrganizationName</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.metastore.Metastore.resetDeltaSharingRecipientTokenLifetimeInSeconds">ResetDeltaSharingRecipientTokenLifetimeInSeconds</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.metastore.Metastore.resetDeltaSharingScope">ResetDeltaSharingScope</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.metastore.Metastore.resetDeltaSharingSecureConnectEnablement">ResetDeltaSharingSecureConnectEnablement</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.metastore.Metastore.resetExternalAccessEnabled">ResetExternalAccessEnabled</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.metastore.Metastore.resetForceDestroy">ResetForceDestroy</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.metastore.Metastore.resetId">ResetId</a></code> | *No description.* |
@@ -421,6 +423,12 @@ private void PutProviderConfig(MetastoreProviderConfig Value)
 private void ResetApi()
 ```
 
+##### `ResetCleanRoomSecureConnectEnablement` <a name="ResetCleanRoomSecureConnectEnablement" id="@cdktn/provider-databricks.metastore.Metastore.resetCleanRoomSecureConnectEnablement"></a>
+
+```csharp
+private void ResetCleanRoomSecureConnectEnablement()
+```
+
 ##### `ResetDefaultDataAccessConfigId` <a name="ResetDefaultDataAccessConfigId" id="@cdktn/provider-databricks.metastore.Metastore.resetDefaultDataAccessConfigId"></a>
 
 ```csharp
@@ -443,6 +451,12 @@ private void ResetDeltaSharingRecipientTokenLifetimeInSeconds()
 
 ```csharp
 private void ResetDeltaSharingScope()
+```
+
+##### `ResetDeltaSharingSecureConnectEnablement` <a name="ResetDeltaSharingSecureConnectEnablement" id="@cdktn/provider-databricks.metastore.Metastore.resetDeltaSharingSecureConnectEnablement"></a>
+
+```csharp
+private void ResetDeltaSharingSecureConnectEnablement()
 ```
 
 ##### `ResetExternalAccessEnabled` <a name="ResetExternalAccessEnabled" id="@cdktn/provider-databricks.metastore.Metastore.resetExternalAccessEnabled"></a>
@@ -614,7 +628,7 @@ The construct id used in the generated config for the Metastore to import.
 
 The id of the existing Metastore that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -653,10 +667,12 @@ Refer to the {@link https://registry.terraform.io/providers/databricks/databrick
 | <code><a href="#@cdktn/provider-databricks.metastore.Metastore.property.updatedAt">UpdatedAt</a></code> | <code>double</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.metastore.Metastore.property.updatedBy">UpdatedBy</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.metastore.Metastore.property.apiInput">ApiInput</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.metastore.Metastore.property.cleanRoomSecureConnectEnablementInput">CleanRoomSecureConnectEnablementInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.metastore.Metastore.property.defaultDataAccessConfigIdInput">DefaultDataAccessConfigIdInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.metastore.Metastore.property.deltaSharingOrganizationNameInput">DeltaSharingOrganizationNameInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.metastore.Metastore.property.deltaSharingRecipientTokenLifetimeInSecondsInput">DeltaSharingRecipientTokenLifetimeInSecondsInput</a></code> | <code>double</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.metastore.Metastore.property.deltaSharingScopeInput">DeltaSharingScopeInput</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.metastore.Metastore.property.deltaSharingSecureConnectEnablementInput">DeltaSharingSecureConnectEnablementInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.metastore.Metastore.property.externalAccessEnabledInput">ExternalAccessEnabledInput</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.metastore.Metastore.property.forceDestroyInput">ForceDestroyInput</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.metastore.Metastore.property.idInput">IdInput</a></code> | <code>string</code> | *No description.* |
@@ -669,10 +685,12 @@ Refer to the {@link https://registry.terraform.io/providers/databricks/databrick
 | <code><a href="#@cdktn/provider-databricks.metastore.Metastore.property.storageRootCredentialNameInput">StorageRootCredentialNameInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.metastore.Metastore.property.storageRootInput">StorageRootInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.metastore.Metastore.property.api">Api</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.metastore.Metastore.property.cleanRoomSecureConnectEnablement">CleanRoomSecureConnectEnablement</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.metastore.Metastore.property.defaultDataAccessConfigId">DefaultDataAccessConfigId</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.metastore.Metastore.property.deltaSharingOrganizationName">DeltaSharingOrganizationName</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.metastore.Metastore.property.deltaSharingRecipientTokenLifetimeInSeconds">DeltaSharingRecipientTokenLifetimeInSeconds</a></code> | <code>double</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.metastore.Metastore.property.deltaSharingScope">DeltaSharingScope</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.metastore.Metastore.property.deltaSharingSecureConnectEnablement">DeltaSharingSecureConnectEnablement</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.metastore.Metastore.property.externalAccessEnabled">ExternalAccessEnabled</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.metastore.Metastore.property.forceDestroy">ForceDestroy</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.metastore.Metastore.property.id">Id</a></code> | <code>string</code> | *No description.* |
@@ -918,6 +936,16 @@ public string ApiInput { get; }
 
 ---
 
+##### `CleanRoomSecureConnectEnablementInput`<sup>Optional</sup> <a name="CleanRoomSecureConnectEnablementInput" id="@cdktn/provider-databricks.metastore.Metastore.property.cleanRoomSecureConnectEnablementInput"></a>
+
+```csharp
+public string CleanRoomSecureConnectEnablementInput { get; }
+```
+
+- *Type:* string
+
+---
+
 ##### `DefaultDataAccessConfigIdInput`<sup>Optional</sup> <a name="DefaultDataAccessConfigIdInput" id="@cdktn/provider-databricks.metastore.Metastore.property.defaultDataAccessConfigIdInput"></a>
 
 ```csharp
@@ -952,6 +980,16 @@ public double DeltaSharingRecipientTokenLifetimeInSecondsInput { get; }
 
 ```csharp
 public string DeltaSharingScopeInput { get; }
+```
+
+- *Type:* string
+
+---
+
+##### `DeltaSharingSecureConnectEnablementInput`<sup>Optional</sup> <a name="DeltaSharingSecureConnectEnablementInput" id="@cdktn/provider-databricks.metastore.Metastore.property.deltaSharingSecureConnectEnablementInput"></a>
+
+```csharp
+public string DeltaSharingSecureConnectEnablementInput { get; }
 ```
 
 - *Type:* string
@@ -1078,6 +1116,16 @@ public string Api { get; }
 
 ---
 
+##### `CleanRoomSecureConnectEnablement`<sup>Required</sup> <a name="CleanRoomSecureConnectEnablement" id="@cdktn/provider-databricks.metastore.Metastore.property.cleanRoomSecureConnectEnablement"></a>
+
+```csharp
+public string CleanRoomSecureConnectEnablement { get; }
+```
+
+- *Type:* string
+
+---
+
 ##### `DefaultDataAccessConfigId`<sup>Required</sup> <a name="DefaultDataAccessConfigId" id="@cdktn/provider-databricks.metastore.Metastore.property.defaultDataAccessConfigId"></a>
 
 ```csharp
@@ -1112,6 +1160,16 @@ public double DeltaSharingRecipientTokenLifetimeInSeconds { get; }
 
 ```csharp
 public string DeltaSharingScope { get; }
+```
+
+- *Type:* string
+
+---
+
+##### `DeltaSharingSecureConnectEnablement`<sup>Required</sup> <a name="DeltaSharingSecureConnectEnablement" id="@cdktn/provider-databricks.metastore.Metastore.property.deltaSharingSecureConnectEnablement"></a>
+
+```csharp
+public string DeltaSharingSecureConnectEnablement { get; }
 ```
 
 - *Type:* string
@@ -1254,10 +1312,12 @@ new MetastoreConfig {
     TerraformProvider Provider = null,
     (FileProvisioner|LocalExecProvisioner|RemoteExecProvisioner)[] Provisioners = null,
     string Api = null,
+    string CleanRoomSecureConnectEnablement = null,
     string DefaultDataAccessConfigId = null,
     string DeltaSharingOrganizationName = null,
     double DeltaSharingRecipientTokenLifetimeInSeconds = null,
     string DeltaSharingScope = null,
+    string DeltaSharingSecureConnectEnablement = null,
     bool|IResolvable ExternalAccessEnabled = null,
     bool|IResolvable ForceDestroy = null,
     string Id = null,
@@ -1284,21 +1344,23 @@ new MetastoreConfig {
 | <code><a href="#@cdktn/provider-databricks.metastore.MetastoreConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.metastore.MetastoreConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.metastore.MetastoreConfig.property.api">Api</a></code> | <code>string</code> | Specifies whether to use account-level or workspace-level API. |
-| <code><a href="#@cdktn/provider-databricks.metastore.MetastoreConfig.property.defaultDataAccessConfigId">DefaultDataAccessConfigId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore#default_data_access_config_id Metastore#default_data_access_config_id}. |
-| <code><a href="#@cdktn/provider-databricks.metastore.MetastoreConfig.property.deltaSharingOrganizationName">DeltaSharingOrganizationName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore#delta_sharing_organization_name Metastore#delta_sharing_organization_name}. |
-| <code><a href="#@cdktn/provider-databricks.metastore.MetastoreConfig.property.deltaSharingRecipientTokenLifetimeInSeconds">DeltaSharingRecipientTokenLifetimeInSeconds</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore#delta_sharing_recipient_token_lifetime_in_seconds Metastore#delta_sharing_recipient_token_lifetime_in_seconds}. |
-| <code><a href="#@cdktn/provider-databricks.metastore.MetastoreConfig.property.deltaSharingScope">DeltaSharingScope</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore#delta_sharing_scope Metastore#delta_sharing_scope}. |
-| <code><a href="#@cdktn/provider-databricks.metastore.MetastoreConfig.property.externalAccessEnabled">ExternalAccessEnabled</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore#external_access_enabled Metastore#external_access_enabled}. |
-| <code><a href="#@cdktn/provider-databricks.metastore.MetastoreConfig.property.forceDestroy">ForceDestroy</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore#force_destroy Metastore#force_destroy}. |
-| <code><a href="#@cdktn/provider-databricks.metastore.MetastoreConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore#id Metastore#id}. |
-| <code><a href="#@cdktn/provider-databricks.metastore.MetastoreConfig.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore#name Metastore#name}. |
-| <code><a href="#@cdktn/provider-databricks.metastore.MetastoreConfig.property.owner">Owner</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore#owner Metastore#owner}. |
-| <code><a href="#@cdktn/provider-databricks.metastore.MetastoreConfig.property.privilegeModelVersion">PrivilegeModelVersion</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore#privilege_model_version Metastore#privilege_model_version}. |
+| <code><a href="#@cdktn/provider-databricks.metastore.MetastoreConfig.property.cleanRoomSecureConnectEnablement">CleanRoomSecureConnectEnablement</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#clean_room_secure_connect_enablement Metastore#clean_room_secure_connect_enablement}. |
+| <code><a href="#@cdktn/provider-databricks.metastore.MetastoreConfig.property.defaultDataAccessConfigId">DefaultDataAccessConfigId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#default_data_access_config_id Metastore#default_data_access_config_id}. |
+| <code><a href="#@cdktn/provider-databricks.metastore.MetastoreConfig.property.deltaSharingOrganizationName">DeltaSharingOrganizationName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#delta_sharing_organization_name Metastore#delta_sharing_organization_name}. |
+| <code><a href="#@cdktn/provider-databricks.metastore.MetastoreConfig.property.deltaSharingRecipientTokenLifetimeInSeconds">DeltaSharingRecipientTokenLifetimeInSeconds</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#delta_sharing_recipient_token_lifetime_in_seconds Metastore#delta_sharing_recipient_token_lifetime_in_seconds}. |
+| <code><a href="#@cdktn/provider-databricks.metastore.MetastoreConfig.property.deltaSharingScope">DeltaSharingScope</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#delta_sharing_scope Metastore#delta_sharing_scope}. |
+| <code><a href="#@cdktn/provider-databricks.metastore.MetastoreConfig.property.deltaSharingSecureConnectEnablement">DeltaSharingSecureConnectEnablement</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#delta_sharing_secure_connect_enablement Metastore#delta_sharing_secure_connect_enablement}. |
+| <code><a href="#@cdktn/provider-databricks.metastore.MetastoreConfig.property.externalAccessEnabled">ExternalAccessEnabled</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#external_access_enabled Metastore#external_access_enabled}. |
+| <code><a href="#@cdktn/provider-databricks.metastore.MetastoreConfig.property.forceDestroy">ForceDestroy</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#force_destroy Metastore#force_destroy}. |
+| <code><a href="#@cdktn/provider-databricks.metastore.MetastoreConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#id Metastore#id}. |
+| <code><a href="#@cdktn/provider-databricks.metastore.MetastoreConfig.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#name Metastore#name}. |
+| <code><a href="#@cdktn/provider-databricks.metastore.MetastoreConfig.property.owner">Owner</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#owner Metastore#owner}. |
+| <code><a href="#@cdktn/provider-databricks.metastore.MetastoreConfig.property.privilegeModelVersion">PrivilegeModelVersion</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#privilege_model_version Metastore#privilege_model_version}. |
 | <code><a href="#@cdktn/provider-databricks.metastore.MetastoreConfig.property.providerConfig">ProviderConfig</a></code> | <code><a href="#@cdktn/provider-databricks.metastore.MetastoreProviderConfig">MetastoreProviderConfig</a></code> | provider_config block. |
-| <code><a href="#@cdktn/provider-databricks.metastore.MetastoreConfig.property.region">Region</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore#region Metastore#region}. |
-| <code><a href="#@cdktn/provider-databricks.metastore.MetastoreConfig.property.storageRoot">StorageRoot</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore#storage_root Metastore#storage_root}. |
-| <code><a href="#@cdktn/provider-databricks.metastore.MetastoreConfig.property.storageRootCredentialId">StorageRootCredentialId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore#storage_root_credential_id Metastore#storage_root_credential_id}. |
-| <code><a href="#@cdktn/provider-databricks.metastore.MetastoreConfig.property.storageRootCredentialName">StorageRootCredentialName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore#storage_root_credential_name Metastore#storage_root_credential_name}. |
+| <code><a href="#@cdktn/provider-databricks.metastore.MetastoreConfig.property.region">Region</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#region Metastore#region}. |
+| <code><a href="#@cdktn/provider-databricks.metastore.MetastoreConfig.property.storageRoot">StorageRoot</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#storage_root Metastore#storage_root}. |
+| <code><a href="#@cdktn/provider-databricks.metastore.MetastoreConfig.property.storageRootCredentialId">StorageRootCredentialId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#storage_root_credential_id Metastore#storage_root_credential_id}. |
+| <code><a href="#@cdktn/provider-databricks.metastore.MetastoreConfig.property.storageRootCredentialName">StorageRootCredentialName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#storage_root_credential_name Metastore#storage_root_credential_name}. |
 
 ---
 
@@ -1384,7 +1446,19 @@ Specifies whether to use account-level or workspace-level API.
 
 Valid values are `account` and `workspace`. When not set, the API level is inferred from the provider host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore#api Metastore#api}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#api Metastore#api}
+
+---
+
+##### `CleanRoomSecureConnectEnablement`<sup>Optional</sup> <a name="CleanRoomSecureConnectEnablement" id="@cdktn/provider-databricks.metastore.MetastoreConfig.property.cleanRoomSecureConnectEnablement"></a>
+
+```csharp
+public string CleanRoomSecureConnectEnablement { get; set; }
+```
+
+- *Type:* string
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#clean_room_secure_connect_enablement Metastore#clean_room_secure_connect_enablement}.
 
 ---
 
@@ -1396,7 +1470,7 @@ public string DefaultDataAccessConfigId { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore#default_data_access_config_id Metastore#default_data_access_config_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#default_data_access_config_id Metastore#default_data_access_config_id}.
 
 ---
 
@@ -1408,7 +1482,7 @@ public string DeltaSharingOrganizationName { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore#delta_sharing_organization_name Metastore#delta_sharing_organization_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#delta_sharing_organization_name Metastore#delta_sharing_organization_name}.
 
 ---
 
@@ -1420,7 +1494,7 @@ public double DeltaSharingRecipientTokenLifetimeInSeconds { get; set; }
 
 - *Type:* double
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore#delta_sharing_recipient_token_lifetime_in_seconds Metastore#delta_sharing_recipient_token_lifetime_in_seconds}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#delta_sharing_recipient_token_lifetime_in_seconds Metastore#delta_sharing_recipient_token_lifetime_in_seconds}.
 
 ---
 
@@ -1432,7 +1506,19 @@ public string DeltaSharingScope { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore#delta_sharing_scope Metastore#delta_sharing_scope}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#delta_sharing_scope Metastore#delta_sharing_scope}.
+
+---
+
+##### `DeltaSharingSecureConnectEnablement`<sup>Optional</sup> <a name="DeltaSharingSecureConnectEnablement" id="@cdktn/provider-databricks.metastore.MetastoreConfig.property.deltaSharingSecureConnectEnablement"></a>
+
+```csharp
+public string DeltaSharingSecureConnectEnablement { get; set; }
+```
+
+- *Type:* string
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#delta_sharing_secure_connect_enablement Metastore#delta_sharing_secure_connect_enablement}.
 
 ---
 
@@ -1444,7 +1530,7 @@ public bool|IResolvable ExternalAccessEnabled { get; set; }
 
 - *Type:* bool|Io.Cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore#external_access_enabled Metastore#external_access_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#external_access_enabled Metastore#external_access_enabled}.
 
 ---
 
@@ -1456,7 +1542,7 @@ public bool|IResolvable ForceDestroy { get; set; }
 
 - *Type:* bool|Io.Cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore#force_destroy Metastore#force_destroy}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#force_destroy Metastore#force_destroy}.
 
 ---
 
@@ -1468,7 +1554,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore#id Metastore#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#id Metastore#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1483,7 +1569,7 @@ public string Name { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore#name Metastore#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#name Metastore#name}.
 
 ---
 
@@ -1495,7 +1581,7 @@ public string Owner { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore#owner Metastore#owner}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#owner Metastore#owner}.
 
 ---
 
@@ -1507,7 +1593,7 @@ public string PrivilegeModelVersion { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore#privilege_model_version Metastore#privilege_model_version}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#privilege_model_version Metastore#privilege_model_version}.
 
 ---
 
@@ -1521,7 +1607,7 @@ public MetastoreProviderConfig ProviderConfig { get; set; }
 
 provider_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore#provider_config Metastore#provider_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#provider_config Metastore#provider_config}
 
 ---
 
@@ -1533,7 +1619,7 @@ public string Region { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore#region Metastore#region}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#region Metastore#region}.
 
 ---
 
@@ -1545,7 +1631,7 @@ public string StorageRoot { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore#storage_root Metastore#storage_root}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#storage_root Metastore#storage_root}.
 
 ---
 
@@ -1557,7 +1643,7 @@ public string StorageRootCredentialId { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore#storage_root_credential_id Metastore#storage_root_credential_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#storage_root_credential_id Metastore#storage_root_credential_id}.
 
 ---
 
@@ -1569,7 +1655,7 @@ public string StorageRootCredentialName { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore#storage_root_credential_name Metastore#storage_root_credential_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#storage_root_credential_name Metastore#storage_root_credential_name}.
 
 ---
 
@@ -1589,7 +1675,7 @@ new MetastoreProviderConfig {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.metastore.MetastoreProviderConfig.property.workspaceId">WorkspaceId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore#workspace_id Metastore#workspace_id}. |
+| <code><a href="#@cdktn/provider-databricks.metastore.MetastoreProviderConfig.property.workspaceId">WorkspaceId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#workspace_id Metastore#workspace_id}. |
 
 ---
 
@@ -1601,7 +1687,7 @@ public string WorkspaceId { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore#workspace_id Metastore#workspace_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore#workspace_id Metastore#workspace_id}.
 
 ---
 

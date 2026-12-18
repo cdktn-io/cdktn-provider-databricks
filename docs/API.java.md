@@ -167,6 +167,8 @@ The following submodules are available:
 - [dataDatabricksLakewatchBuiltinParserVersions](./dataDatabricksLakewatchBuiltinParserVersions.java.md)
 - [dataDatabricksLakewatchBuiltinParsers](./dataDatabricksLakewatchBuiltinParsers.java.md)
 - [dataDatabricksLakewatchCommonConfig](./dataDatabricksLakewatchCommonConfig.java.md)
+- [dataDatabricksLakewatchContentLibraryRule](./dataDatabricksLakewatchContentLibraryRule.java.md)
+- [dataDatabricksLakewatchContentLibraryRules](./dataDatabricksLakewatchContentLibraryRules.java.md)
 - [dataDatabricksLakewatchDatasource](./dataDatabricksLakewatchDatasource.java.md)
 - [dataDatabricksLakewatchDatasourceConfig](./dataDatabricksLakewatchDatasourceConfig.java.md)
 - [dataDatabricksLakewatchDatasources](./dataDatabricksLakewatchDatasources.java.md)
@@ -274,6 +276,9 @@ The following submodules are available:
 - [dataDatabricksWorkspaceIamWorkspaceIdentityDetailV2](./dataDatabricksWorkspaceIamWorkspaceIdentityDetailV2.java.md)
 - [dataDatabricksWorkspaceNetworkOption](./dataDatabricksWorkspaceNetworkOption.java.md)
 - [dataDatabricksWorkspaceSettingV2](./dataDatabricksWorkspaceSettingV2.java.md)
+- [dataDatabricksZeroOpsAgent](./dataDatabricksZeroOpsAgent.java.md)
+- [dataDatabricksZeroOpsAgentNotificationSubscription](./dataDatabricksZeroOpsAgentNotificationSubscription.java.md)
+- [dataDatabricksZeroOpsAgents](./dataDatabricksZeroOpsAgents.java.md)
 - [dataDatabricksZones](./dataDatabricksZones.java.md)
 - [dataQualityMonitor](./dataQualityMonitor.java.md)
 - [dataQualityRefresh](./dataQualityRefresh.java.md)
@@ -422,6 +427,8 @@ The following submodules are available:
 - [workspaceIamWorkspaceIdentityDetailV2](./workspaceIamWorkspaceIdentityDetailV2.java.md)
 - [workspaceNetworkOption](./workspaceNetworkOption.java.md)
 - [workspaceSettingV2](./workspaceSettingV2.java.md)
+- [zeroOpsAgent](./zeroOpsAgent.java.md)
+- [zeroOpsAgentNotificationSubscription](./zeroOpsAgentNotificationSubscription.java.md)
 
 
 
