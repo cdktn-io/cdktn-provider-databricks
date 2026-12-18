@@ -196,6 +196,8 @@ Object.defineProperty(exports, 'workspaceIamWorkspaceAssignmentV2', { get: funct
 Object.defineProperty(exports, 'workspaceIamWorkspaceIdentityDetailV2', { get: function () { return require('./workspace-iam-workspace-identity-detail-v2'); } });
 Object.defineProperty(exports, 'workspaceNetworkOption', { get: function () { return require('./workspace-network-option'); } });
 Object.defineProperty(exports, 'workspaceSettingV2', { get: function () { return require('./workspace-setting-v2'); } });
+Object.defineProperty(exports, 'zeroOpsAgent', { get: function () { return require('./zero-ops-agent'); } });
+Object.defineProperty(exports, 'zeroOpsAgentNotificationSubscription', { get: function () { return require('./zero-ops-agent-notification-subscription'); } });
 Object.defineProperty(exports, 'dataDatabricksAccountFederationPolicies', { get: function () { return require('./data-databricks-account-federation-policies'); } });
 Object.defineProperty(exports, 'dataDatabricksAccountFederationPolicy', { get: function () { return require('./data-databricks-account-federation-policy'); } });
 Object.defineProperty(exports, 'dataDatabricksAccountIamDirectGroupMemberV2', { get: function () { return require('./data-databricks-account-iam-direct-group-member-v2'); } });
@@ -313,6 +315,8 @@ Object.defineProperty(exports, 'dataDatabricksLakewatchBuiltinParserVersion', { 
 Object.defineProperty(exports, 'dataDatabricksLakewatchBuiltinParserVersions', { get: function () { return require('./data-databricks-lakewatch-builtin-parser-versions'); } });
 Object.defineProperty(exports, 'dataDatabricksLakewatchBuiltinParsers', { get: function () { return require('./data-databricks-lakewatch-builtin-parsers'); } });
 Object.defineProperty(exports, 'dataDatabricksLakewatchCommonConfig', { get: function () { return require('./data-databricks-lakewatch-common-config'); } });
+Object.defineProperty(exports, 'dataDatabricksLakewatchContentLibraryRule', { get: function () { return require('./data-databricks-lakewatch-content-library-rule'); } });
+Object.defineProperty(exports, 'dataDatabricksLakewatchContentLibraryRules', { get: function () { return require('./data-databricks-lakewatch-content-library-rules'); } });
 Object.defineProperty(exports, 'dataDatabricksLakewatchDatasource', { get: function () { return require('./data-databricks-lakewatch-datasource'); } });
 Object.defineProperty(exports, 'dataDatabricksLakewatchDatasourceConfig', { get: function () { return require('./data-databricks-lakewatch-datasource-config'); } });
 Object.defineProperty(exports, 'dataDatabricksLakewatchDatasources', { get: function () { return require('./data-databricks-lakewatch-datasources'); } });
@@ -420,6 +424,9 @@ Object.defineProperty(exports, 'dataDatabricksWorkspaceIamWorkspaceAssignmentsV2
 Object.defineProperty(exports, 'dataDatabricksWorkspaceIamWorkspaceIdentityDetailV2', { get: function () { return require('./data-databricks-workspace-iam-workspace-identity-detail-v2'); } });
 Object.defineProperty(exports, 'dataDatabricksWorkspaceNetworkOption', { get: function () { return require('./data-databricks-workspace-network-option'); } });
 Object.defineProperty(exports, 'dataDatabricksWorkspaceSettingV2', { get: function () { return require('./data-databricks-workspace-setting-v2'); } });
+Object.defineProperty(exports, 'dataDatabricksZeroOpsAgent', { get: function () { return require('./data-databricks-zero-ops-agent'); } });
+Object.defineProperty(exports, 'dataDatabricksZeroOpsAgentNotificationSubscription', { get: function () { return require('./data-databricks-zero-ops-agent-notification-subscription'); } });
+Object.defineProperty(exports, 'dataDatabricksZeroOpsAgents', { get: function () { return require('./data-databricks-zero-ops-agents'); } });
 Object.defineProperty(exports, 'dataDatabricksZones', { get: function () { return require('./data-databricks-zones'); } });
 Object.defineProperty(exports, 'provider', { get: function () { return require('./provider'); } });
 

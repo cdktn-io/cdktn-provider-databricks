@@ -5,7 +5,8 @@
 
 // generated from terraform resource schema
 
-import { DataDatabricksAccountNetworkPolicyEgressOutputReference, 
+import { DataDatabricksAccountNetworkPolicyCrossWorkspacePolicyOutputReference, 
+DataDatabricksAccountNetworkPolicyEgressOutputReference, 
 DataDatabricksAccountNetworkPolicyIngressOutputReference, 
 DataDatabricksAccountNetworkPolicyIngressDryRunOutputReference} from './index-structs/index';
 export * from './index-structs/index';
@@ -13,13 +14,13 @@ import { Construct } from 'constructs';
 import * as cdktn from 'cdktn';
 export interface DataDatabricksAccountNetworkPolicyConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/account_network_policy#network_policy_id DataDatabricksAccountNetworkPolicy#network_policy_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/account_network_policy#network_policy_id DataDatabricksAccountNetworkPolicy#network_policy_id}
   */
   readonly networkPolicyId: string;
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/account_network_policy databricks_account_network_policy}
+* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/account_network_policy databricks_account_network_policy}
 */
 export class DataDatabricksAccountNetworkPolicy extends cdktn.TerraformDataSource {
 
@@ -35,7 +36,7 @@ export class DataDatabricksAccountNetworkPolicy extends cdktn.TerraformDataSourc
   * Generates CDKTN code for importing a DataDatabricksAccountNetworkPolicy resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataDatabricksAccountNetworkPolicy to import
-  * @param importFromId The id of the existing DataDatabricksAccountNetworkPolicy that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/account_network_policy#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataDatabricksAccountNetworkPolicy that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/account_network_policy#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataDatabricksAccountNetworkPolicy to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -47,7 +48,7 @@ export class DataDatabricksAccountNetworkPolicy extends cdktn.TerraformDataSourc
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/account_network_policy databricks_account_network_policy} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/account_network_policy databricks_account_network_policy} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -58,7 +59,7 @@ export class DataDatabricksAccountNetworkPolicy extends cdktn.TerraformDataSourc
       terraformResourceType: 'databricks_account_network_policy',
       terraformGeneratorMetadata: {
         providerName: 'databricks',
-        providerVersion: '1.147.1',
+        providerVersion: '1.148.0',
         providerVersionConstraint: '~> 1.0'
       },
       provider: config.provider,
@@ -79,6 +80,12 @@ export class DataDatabricksAccountNetworkPolicy extends cdktn.TerraformDataSourc
   // account_id - computed: true, optional: false, required: false
   public get accountId() {
     return this.getStringAttribute('account_id');
+  }
+
+  // cross_workspace_policy - computed: true, optional: false, required: false
+  private _crossWorkspacePolicy = new DataDatabricksAccountNetworkPolicyCrossWorkspacePolicyOutputReference(this, "cross_workspace_policy");
+  public get crossWorkspacePolicy() {
+    return this._crossWorkspacePolicy;
   }
 
   // egress - computed: true, optional: false, required: false

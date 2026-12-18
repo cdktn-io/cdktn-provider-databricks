@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config
+// https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,33 +13,33 @@ import * as cdktn from 'cdktn';
 
 export interface LakewatchAlertConfigConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#default_security_alert_collation_window LakewatchAlertConfig#default_security_alert_collation_window}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#default_security_alert_collation_window LakewatchAlertConfig#default_security_alert_collation_window}
   */
   readonly defaultSecurityAlertCollationWindow?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#default_system_alert_collation_window LakewatchAlertConfig#default_system_alert_collation_window}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#default_system_alert_collation_window LakewatchAlertConfig#default_system_alert_collation_window}
   */
   readonly defaultSystemAlertCollationWindow?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#parent LakewatchAlertConfig#parent}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#parent LakewatchAlertConfig#parent}
   */
   readonly parent: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#provider_config LakewatchAlertConfig#provider_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#provider_config LakewatchAlertConfig#provider_config}
   */
   readonly providerConfig?: LakewatchAlertConfigProviderConfig;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#security_alert_export_config LakewatchAlertConfig#security_alert_export_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#security_alert_export_config LakewatchAlertConfig#security_alert_export_config}
   */
   readonly securityAlertExportConfig?: LakewatchAlertConfigSecurityAlertExportConfig;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#system_alert_export_config LakewatchAlertConfig#system_alert_export_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#system_alert_export_config LakewatchAlertConfig#system_alert_export_config}
   */
   readonly systemAlertExportConfig?: LakewatchAlertConfigSystemAlertExportConfig;
 }
 export interface LakewatchAlertConfigProviderConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#workspace_id LakewatchAlertConfig#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#workspace_id LakewatchAlertConfig#workspace_id}
   */
   readonly workspaceId?: string;
 }
@@ -133,23 +133,23 @@ export class LakewatchAlertConfigProviderConfigOutputReference extends cdktn.Com
 }
 export interface LakewatchAlertConfigSecurityAlertExportConfigJira {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#api_token_uc_secret LakewatchAlertConfig#api_token_uc_secret}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#api_token_uc_secret LakewatchAlertConfig#api_token_uc_secret}
   */
   readonly apiTokenUcSecret: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#default_issue_type LakewatchAlertConfig#default_issue_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#default_issue_type LakewatchAlertConfig#default_issue_type}
   */
   readonly defaultIssueType: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#instance_url LakewatchAlertConfig#instance_url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#instance_url LakewatchAlertConfig#instance_url}
   */
   readonly instanceUrl: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#project_key LakewatchAlertConfig#project_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#project_key LakewatchAlertConfig#project_key}
   */
   readonly projectKey: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#user_email LakewatchAlertConfig#user_email}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#user_email LakewatchAlertConfig#user_email}
   */
   readonly userEmail: string;
 }
@@ -344,15 +344,15 @@ export class LakewatchAlertConfigSecurityAlertExportConfigJiraOutputReference ex
 }
 export interface LakewatchAlertConfigSecurityAlertExportConfigServiceNow {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#client_id LakewatchAlertConfig#client_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#client_id LakewatchAlertConfig#client_id}
   */
   readonly clientId: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#client_secret_uc_secret LakewatchAlertConfig#client_secret_uc_secret}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#client_secret_uc_secret LakewatchAlertConfig#client_secret_uc_secret}
   */
   readonly clientSecretUcSecret: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#instance_id LakewatchAlertConfig#instance_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#instance_id LakewatchAlertConfig#instance_id}
   */
   readonly instanceId: string;
 }
@@ -493,138 +493,17 @@ export class LakewatchAlertConfigSecurityAlertExportConfigServiceNowOutputRefere
     return this._instanceId;
   }
 }
-export interface LakewatchAlertConfigSecurityAlertExportConfigSlack {
-  /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#bot_token_uc_secret LakewatchAlertConfig#bot_token_uc_secret}
-  */
-  readonly botTokenUcSecret: string;
-  /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#channel LakewatchAlertConfig#channel}
-  */
-  readonly channel: string;
-}
-
-export function lakewatchAlertConfigSecurityAlertExportConfigSlackToTerraform(struct?: LakewatchAlertConfigSecurityAlertExportConfigSlack | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bot_token_uc_secret: cdktn.stringToTerraform(struct!.botTokenUcSecret),
-    channel: cdktn.stringToTerraform(struct!.channel),
-  }
-}
-
-
-export function lakewatchAlertConfigSecurityAlertExportConfigSlackToHclTerraform(struct?: LakewatchAlertConfigSecurityAlertExportConfigSlack | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bot_token_uc_secret: {
-      value: cdktn.stringToHclTerraform(struct!.botTokenUcSecret),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    channel: {
-      value: cdktn.stringToHclTerraform(struct!.channel),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LakewatchAlertConfigSecurityAlertExportConfigSlackOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): LakewatchAlertConfigSecurityAlertExportConfigSlack | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._botTokenUcSecret !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.botTokenUcSecret = this._botTokenUcSecret;
-    }
-    if (this._channel !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.channel = this._channel;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LakewatchAlertConfigSecurityAlertExportConfigSlack | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._botTokenUcSecret = undefined;
-      this._channel = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._botTokenUcSecret = value.botTokenUcSecret;
-      this._channel = value.channel;
-    }
-  }
-
-  // bot_token_uc_secret - computed: false, optional: false, required: true
-  private _botTokenUcSecret?: string; 
-  public get botTokenUcSecret() {
-    return this.getStringAttribute('bot_token_uc_secret');
-  }
-  public set botTokenUcSecret(value: string) {
-    this._botTokenUcSecret = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get botTokenUcSecretInput() {
-    return this._botTokenUcSecret;
-  }
-
-  // channel - computed: false, optional: false, required: true
-  private _channel?: string; 
-  public get channel() {
-    return this.getStringAttribute('channel');
-  }
-  public set channel(value: string) {
-    this._channel = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get channelInput() {
-    return this._channel;
-  }
-}
 export interface LakewatchAlertConfigSecurityAlertExportConfigTines {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#export_updates LakewatchAlertConfig#export_updates}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#export_updates LakewatchAlertConfig#export_updates}
   */
   readonly exportUpdates?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#webhook_secret_uc_secret LakewatchAlertConfig#webhook_secret_uc_secret}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#webhook_secret_uc_secret LakewatchAlertConfig#webhook_secret_uc_secret}
   */
   readonly webhookSecretUcSecret: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#webhook_uri LakewatchAlertConfig#webhook_uri}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#webhook_uri LakewatchAlertConfig#webhook_uri}
   */
   readonly webhookUri: string;
 }
@@ -770,11 +649,11 @@ export class LakewatchAlertConfigSecurityAlertExportConfigTinesOutputReference e
 }
 export interface LakewatchAlertConfigSecurityAlertExportConfigWebhook {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#export_updates LakewatchAlertConfig#export_updates}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#export_updates LakewatchAlertConfig#export_updates}
   */
   readonly exportUpdates?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#url LakewatchAlertConfig#url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#url LakewatchAlertConfig#url}
   */
   readonly url?: string;
 }
@@ -897,31 +776,27 @@ export class LakewatchAlertConfigSecurityAlertExportConfigWebhookOutputReference
 }
 export interface LakewatchAlertConfigSecurityAlertExportConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#enabled LakewatchAlertConfig#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#enabled LakewatchAlertConfig#enabled}
   */
   readonly enabled?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#jira LakewatchAlertConfig#jira}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#jira LakewatchAlertConfig#jira}
   */
   readonly jira?: LakewatchAlertConfigSecurityAlertExportConfigJira;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#service_now LakewatchAlertConfig#service_now}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#service_now LakewatchAlertConfig#service_now}
   */
   readonly serviceNow?: LakewatchAlertConfigSecurityAlertExportConfigServiceNow;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#slack LakewatchAlertConfig#slack}
-  */
-  readonly slack?: LakewatchAlertConfigSecurityAlertExportConfigSlack;
-  /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#tines LakewatchAlertConfig#tines}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#tines LakewatchAlertConfig#tines}
   */
   readonly tines?: LakewatchAlertConfigSecurityAlertExportConfigTines;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#webhook LakewatchAlertConfig#webhook}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#webhook LakewatchAlertConfig#webhook}
   */
   readonly webhook?: LakewatchAlertConfigSecurityAlertExportConfigWebhook;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#workspace_id LakewatchAlertConfig#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#workspace_id LakewatchAlertConfig#workspace_id}
   */
   readonly workspaceId?: string;
 }
@@ -935,7 +810,6 @@ export function lakewatchAlertConfigSecurityAlertExportConfigToTerraform(struct?
     enabled: cdktn.booleanToTerraform(struct!.enabled),
     jira: lakewatchAlertConfigSecurityAlertExportConfigJiraToTerraform(struct!.jira),
     service_now: lakewatchAlertConfigSecurityAlertExportConfigServiceNowToTerraform(struct!.serviceNow),
-    slack: lakewatchAlertConfigSecurityAlertExportConfigSlackToTerraform(struct!.slack),
     tines: lakewatchAlertConfigSecurityAlertExportConfigTinesToTerraform(struct!.tines),
     webhook: lakewatchAlertConfigSecurityAlertExportConfigWebhookToTerraform(struct!.webhook),
     workspace_id: cdktn.stringToTerraform(struct!.workspaceId),
@@ -966,12 +840,6 @@ export function lakewatchAlertConfigSecurityAlertExportConfigToHclTerraform(stru
       isBlock: true,
       type: "struct",
       storageClassType: "LakewatchAlertConfigSecurityAlertExportConfigServiceNow",
-    },
-    slack: {
-      value: lakewatchAlertConfigSecurityAlertExportConfigSlackToHclTerraform(struct!.slack),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "LakewatchAlertConfigSecurityAlertExportConfigSlack",
     },
     tines: {
       value: lakewatchAlertConfigSecurityAlertExportConfigTinesToHclTerraform(struct!.tines),
@@ -1027,10 +895,6 @@ export class LakewatchAlertConfigSecurityAlertExportConfigOutputReference extend
       hasAnyValues = true;
       internalValueResult.serviceNow = this._serviceNow?.internalValue;
     }
-    if (this._slack?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.slack = this._slack?.internalValue;
-    }
     if (this._tines?.internalValue !== undefined) {
       hasAnyValues = true;
       internalValueResult.tines = this._tines?.internalValue;
@@ -1053,7 +917,6 @@ export class LakewatchAlertConfigSecurityAlertExportConfigOutputReference extend
       this._enabled = undefined;
       this._jira.internalValue = undefined;
       this._serviceNow.internalValue = undefined;
-      this._slack.internalValue = undefined;
       this._tines.internalValue = undefined;
       this._webhook.internalValue = undefined;
       this._workspaceId = undefined;
@@ -1068,7 +931,6 @@ export class LakewatchAlertConfigSecurityAlertExportConfigOutputReference extend
       this._enabled = value.enabled;
       this._jira.internalValue = value.jira;
       this._serviceNow.internalValue = value.serviceNow;
-      this._slack.internalValue = value.slack;
       this._tines.internalValue = value.tines;
       this._webhook.internalValue = value.webhook;
       this._workspaceId = value.workspaceId;
@@ -1123,22 +985,6 @@ export class LakewatchAlertConfigSecurityAlertExportConfigOutputReference extend
     return this._serviceNow.internalValue;
   }
 
-  // slack - computed: false, optional: true, required: false
-  private _slack = new LakewatchAlertConfigSecurityAlertExportConfigSlackOutputReference(this, "slack");
-  public get slack() {
-    return this._slack;
-  }
-  public putSlack(value: LakewatchAlertConfigSecurityAlertExportConfigSlack) {
-    this._slack.internalValue = value;
-  }
-  public resetSlack() {
-    this._slack.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get slackInput() {
-    return this._slack.internalValue;
-  }
-
   // tines - computed: false, optional: true, required: false
   private _tines = new LakewatchAlertConfigSecurityAlertExportConfigTinesOutputReference(this, "tines");
   public get tines() {
@@ -1189,23 +1035,23 @@ export class LakewatchAlertConfigSecurityAlertExportConfigOutputReference extend
 }
 export interface LakewatchAlertConfigSystemAlertExportConfigJira {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#api_token_uc_secret LakewatchAlertConfig#api_token_uc_secret}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#api_token_uc_secret LakewatchAlertConfig#api_token_uc_secret}
   */
   readonly apiTokenUcSecret: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#default_issue_type LakewatchAlertConfig#default_issue_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#default_issue_type LakewatchAlertConfig#default_issue_type}
   */
   readonly defaultIssueType: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#instance_url LakewatchAlertConfig#instance_url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#instance_url LakewatchAlertConfig#instance_url}
   */
   readonly instanceUrl: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#project_key LakewatchAlertConfig#project_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#project_key LakewatchAlertConfig#project_key}
   */
   readonly projectKey: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#user_email LakewatchAlertConfig#user_email}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#user_email LakewatchAlertConfig#user_email}
   */
   readonly userEmail: string;
 }
@@ -1400,15 +1246,15 @@ export class LakewatchAlertConfigSystemAlertExportConfigJiraOutputReference exte
 }
 export interface LakewatchAlertConfigSystemAlertExportConfigServiceNow {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#client_id LakewatchAlertConfig#client_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#client_id LakewatchAlertConfig#client_id}
   */
   readonly clientId: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#client_secret_uc_secret LakewatchAlertConfig#client_secret_uc_secret}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#client_secret_uc_secret LakewatchAlertConfig#client_secret_uc_secret}
   */
   readonly clientSecretUcSecret: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#instance_id LakewatchAlertConfig#instance_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#instance_id LakewatchAlertConfig#instance_id}
   */
   readonly instanceId: string;
 }
@@ -1549,138 +1395,17 @@ export class LakewatchAlertConfigSystemAlertExportConfigServiceNowOutputReferenc
     return this._instanceId;
   }
 }
-export interface LakewatchAlertConfigSystemAlertExportConfigSlack {
-  /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#bot_token_uc_secret LakewatchAlertConfig#bot_token_uc_secret}
-  */
-  readonly botTokenUcSecret: string;
-  /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#channel LakewatchAlertConfig#channel}
-  */
-  readonly channel: string;
-}
-
-export function lakewatchAlertConfigSystemAlertExportConfigSlackToTerraform(struct?: LakewatchAlertConfigSystemAlertExportConfigSlack | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bot_token_uc_secret: cdktn.stringToTerraform(struct!.botTokenUcSecret),
-    channel: cdktn.stringToTerraform(struct!.channel),
-  }
-}
-
-
-export function lakewatchAlertConfigSystemAlertExportConfigSlackToHclTerraform(struct?: LakewatchAlertConfigSystemAlertExportConfigSlack | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bot_token_uc_secret: {
-      value: cdktn.stringToHclTerraform(struct!.botTokenUcSecret),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    channel: {
-      value: cdktn.stringToHclTerraform(struct!.channel),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LakewatchAlertConfigSystemAlertExportConfigSlackOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): LakewatchAlertConfigSystemAlertExportConfigSlack | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._botTokenUcSecret !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.botTokenUcSecret = this._botTokenUcSecret;
-    }
-    if (this._channel !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.channel = this._channel;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LakewatchAlertConfigSystemAlertExportConfigSlack | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._botTokenUcSecret = undefined;
-      this._channel = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._botTokenUcSecret = value.botTokenUcSecret;
-      this._channel = value.channel;
-    }
-  }
-
-  // bot_token_uc_secret - computed: false, optional: false, required: true
-  private _botTokenUcSecret?: string; 
-  public get botTokenUcSecret() {
-    return this.getStringAttribute('bot_token_uc_secret');
-  }
-  public set botTokenUcSecret(value: string) {
-    this._botTokenUcSecret = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get botTokenUcSecretInput() {
-    return this._botTokenUcSecret;
-  }
-
-  // channel - computed: false, optional: false, required: true
-  private _channel?: string; 
-  public get channel() {
-    return this.getStringAttribute('channel');
-  }
-  public set channel(value: string) {
-    this._channel = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get channelInput() {
-    return this._channel;
-  }
-}
 export interface LakewatchAlertConfigSystemAlertExportConfigTines {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#export_updates LakewatchAlertConfig#export_updates}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#export_updates LakewatchAlertConfig#export_updates}
   */
   readonly exportUpdates?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#webhook_secret_uc_secret LakewatchAlertConfig#webhook_secret_uc_secret}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#webhook_secret_uc_secret LakewatchAlertConfig#webhook_secret_uc_secret}
   */
   readonly webhookSecretUcSecret: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#webhook_uri LakewatchAlertConfig#webhook_uri}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#webhook_uri LakewatchAlertConfig#webhook_uri}
   */
   readonly webhookUri: string;
 }
@@ -1826,11 +1551,11 @@ export class LakewatchAlertConfigSystemAlertExportConfigTinesOutputReference ext
 }
 export interface LakewatchAlertConfigSystemAlertExportConfigWebhook {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#export_updates LakewatchAlertConfig#export_updates}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#export_updates LakewatchAlertConfig#export_updates}
   */
   readonly exportUpdates?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#url LakewatchAlertConfig#url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#url LakewatchAlertConfig#url}
   */
   readonly url?: string;
 }
@@ -1953,31 +1678,27 @@ export class LakewatchAlertConfigSystemAlertExportConfigWebhookOutputReference e
 }
 export interface LakewatchAlertConfigSystemAlertExportConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#enabled LakewatchAlertConfig#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#enabled LakewatchAlertConfig#enabled}
   */
   readonly enabled?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#jira LakewatchAlertConfig#jira}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#jira LakewatchAlertConfig#jira}
   */
   readonly jira?: LakewatchAlertConfigSystemAlertExportConfigJira;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#service_now LakewatchAlertConfig#service_now}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#service_now LakewatchAlertConfig#service_now}
   */
   readonly serviceNow?: LakewatchAlertConfigSystemAlertExportConfigServiceNow;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#slack LakewatchAlertConfig#slack}
-  */
-  readonly slack?: LakewatchAlertConfigSystemAlertExportConfigSlack;
-  /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#tines LakewatchAlertConfig#tines}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#tines LakewatchAlertConfig#tines}
   */
   readonly tines?: LakewatchAlertConfigSystemAlertExportConfigTines;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#webhook LakewatchAlertConfig#webhook}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#webhook LakewatchAlertConfig#webhook}
   */
   readonly webhook?: LakewatchAlertConfigSystemAlertExportConfigWebhook;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#workspace_id LakewatchAlertConfig#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#workspace_id LakewatchAlertConfig#workspace_id}
   */
   readonly workspaceId?: string;
 }
@@ -1991,7 +1712,6 @@ export function lakewatchAlertConfigSystemAlertExportConfigToTerraform(struct?: 
     enabled: cdktn.booleanToTerraform(struct!.enabled),
     jira: lakewatchAlertConfigSystemAlertExportConfigJiraToTerraform(struct!.jira),
     service_now: lakewatchAlertConfigSystemAlertExportConfigServiceNowToTerraform(struct!.serviceNow),
-    slack: lakewatchAlertConfigSystemAlertExportConfigSlackToTerraform(struct!.slack),
     tines: lakewatchAlertConfigSystemAlertExportConfigTinesToTerraform(struct!.tines),
     webhook: lakewatchAlertConfigSystemAlertExportConfigWebhookToTerraform(struct!.webhook),
     workspace_id: cdktn.stringToTerraform(struct!.workspaceId),
@@ -2022,12 +1742,6 @@ export function lakewatchAlertConfigSystemAlertExportConfigToHclTerraform(struct
       isBlock: true,
       type: "struct",
       storageClassType: "LakewatchAlertConfigSystemAlertExportConfigServiceNow",
-    },
-    slack: {
-      value: lakewatchAlertConfigSystemAlertExportConfigSlackToHclTerraform(struct!.slack),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "LakewatchAlertConfigSystemAlertExportConfigSlack",
     },
     tines: {
       value: lakewatchAlertConfigSystemAlertExportConfigTinesToHclTerraform(struct!.tines),
@@ -2083,10 +1797,6 @@ export class LakewatchAlertConfigSystemAlertExportConfigOutputReference extends 
       hasAnyValues = true;
       internalValueResult.serviceNow = this._serviceNow?.internalValue;
     }
-    if (this._slack?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.slack = this._slack?.internalValue;
-    }
     if (this._tines?.internalValue !== undefined) {
       hasAnyValues = true;
       internalValueResult.tines = this._tines?.internalValue;
@@ -2109,7 +1819,6 @@ export class LakewatchAlertConfigSystemAlertExportConfigOutputReference extends 
       this._enabled = undefined;
       this._jira.internalValue = undefined;
       this._serviceNow.internalValue = undefined;
-      this._slack.internalValue = undefined;
       this._tines.internalValue = undefined;
       this._webhook.internalValue = undefined;
       this._workspaceId = undefined;
@@ -2124,7 +1833,6 @@ export class LakewatchAlertConfigSystemAlertExportConfigOutputReference extends 
       this._enabled = value.enabled;
       this._jira.internalValue = value.jira;
       this._serviceNow.internalValue = value.serviceNow;
-      this._slack.internalValue = value.slack;
       this._tines.internalValue = value.tines;
       this._webhook.internalValue = value.webhook;
       this._workspaceId = value.workspaceId;
@@ -2179,22 +1887,6 @@ export class LakewatchAlertConfigSystemAlertExportConfigOutputReference extends 
     return this._serviceNow.internalValue;
   }
 
-  // slack - computed: false, optional: true, required: false
-  private _slack = new LakewatchAlertConfigSystemAlertExportConfigSlackOutputReference(this, "slack");
-  public get slack() {
-    return this._slack;
-  }
-  public putSlack(value: LakewatchAlertConfigSystemAlertExportConfigSlack) {
-    this._slack.internalValue = value;
-  }
-  public resetSlack() {
-    this._slack.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get slackInput() {
-    return this._slack.internalValue;
-  }
-
   // tines - computed: false, optional: true, required: false
   private _tines = new LakewatchAlertConfigSystemAlertExportConfigTinesOutputReference(this, "tines");
   public get tines() {
@@ -2245,22 +1937,22 @@ export class LakewatchAlertConfigSystemAlertExportConfigOutputReference extends 
 }
 export interface LakewatchAlertConfigUpdatedBy {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#display_name LakewatchAlertConfig#display_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#display_name LakewatchAlertConfig#display_name}
   */
   readonly displayName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#email LakewatchAlertConfig#email}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#email LakewatchAlertConfig#email}
   */
   readonly email?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#id LakewatchAlertConfig#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#id LakewatchAlertConfig#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#principal_type LakewatchAlertConfig#principal_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#principal_type LakewatchAlertConfig#principal_type}
   */
   readonly principalType?: string;
 }
@@ -2431,7 +2123,7 @@ export class LakewatchAlertConfigUpdatedByOutputReference extends cdktn.ComplexO
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config databricks_lakewatch_alert_config}
+* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config databricks_lakewatch_alert_config}
 */
 export class LakewatchAlertConfig extends cdktn.TerraformResource {
 
@@ -2447,7 +2139,7 @@ export class LakewatchAlertConfig extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a LakewatchAlertConfig resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the LakewatchAlertConfig to import
-  * @param importFromId The id of the existing LakewatchAlertConfig that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing LakewatchAlertConfig that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the LakewatchAlertConfig to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -2459,7 +2151,7 @@ export class LakewatchAlertConfig extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_alert_config databricks_lakewatch_alert_config} Resource
+  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_alert_config databricks_lakewatch_alert_config} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -2470,7 +2162,7 @@ export class LakewatchAlertConfig extends cdktn.TerraformResource {
       terraformResourceType: 'databricks_lakewatch_alert_config',
       terraformGeneratorMetadata: {
         providerName: 'databricks',
-        providerVersion: '1.147.1',
+        providerVersion: '1.148.0',
         providerVersionConstraint: '~> 1.0'
       },
       provider: config.provider,

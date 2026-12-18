@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources
+// https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,41 +13,41 @@ import * as cdktn from 'cdktn';
 
 export interface DataDatabricksLakewatchDatasourcesConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#catalog_name DataDatabricksLakewatchDatasources#catalog_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#catalog_name DataDatabricksLakewatchDatasources#catalog_name}
   */
   readonly catalogName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#filter DataDatabricksLakewatchDatasources#filter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#filter DataDatabricksLakewatchDatasources#filter}
   */
   readonly filter?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#page_size DataDatabricksLakewatchDatasources#page_size}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#page_size DataDatabricksLakewatchDatasources#page_size}
   */
   readonly pageSize?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#provider_config DataDatabricksLakewatchDatasources#provider_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#provider_config DataDatabricksLakewatchDatasources#provider_config}
   */
   readonly providerConfig?: DataDatabricksLakewatchDatasourcesProviderConfig;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#schema_name DataDatabricksLakewatchDatasources#schema_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#schema_name DataDatabricksLakewatchDatasources#schema_name}
   */
   readonly schemaName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#view DataDatabricksLakewatchDatasources#view}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#view DataDatabricksLakewatchDatasources#view}
   */
   readonly view?: string;
 }
 export interface DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEffectiveRawTable {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#catalog_name DataDatabricksLakewatchDatasources#catalog_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#catalog_name DataDatabricksLakewatchDatasources#catalog_name}
   */
   readonly catalogName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#schema_name DataDatabricksLakewatchDatasources#schema_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#schema_name DataDatabricksLakewatchDatasources#schema_name}
   */
   readonly schemaName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#table_name DataDatabricksLakewatchDatasources#table_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#table_name DataDatabricksLakewatchDatasources#table_name}
   */
   readonly tableName: string;
 }
@@ -186,7 +186,7 @@ export class DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEffectiveRaw
 }
 export interface DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCloudWatchLogs {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#header_retention DataDatabricksLakewatchDatasources#header_retention}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#header_retention DataDatabricksLakewatchDatasources#header_retention}
   */
   readonly headerRetention?: boolean | cdktn.IResolvable;
 }
@@ -278,11 +278,624 @@ export class DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeClou
     return this._headerRetention;
   }
 }
+export interface DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatCsv {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#options DataDatabricksLakewatchDatasources#options}
+  */
+  readonly options?: { [key: string]: string };
+}
+
+export function dataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatCsvToTerraform(struct?: DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatCsv | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    options: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.options),
+  }
+}
+
+
+export function dataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatCsvToHclTerraform(struct?: DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatCsv | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    options: {
+      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.options),
+      isBlock: false,
+      type: "map",
+      storageClassType: "stringMap",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatCsvOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatCsv | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._options !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.options = this._options;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatCsv | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._options = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._options = value.options;
+    }
+  }
+
+  // options - computed: true, optional: true, required: false
+  private _options?: { [key: string]: string }; 
+  public get options() {
+    return this.getStringMapAttribute('options');
+  }
+  public set options(value: { [key: string]: string }) {
+    this._options = value;
+  }
+  public resetOptions() {
+    this._options = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get optionsInput() {
+    return this._options;
+  }
+}
+export interface DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatJsonObject {
+}
+
+export function dataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatJsonObjectToTerraform(struct?: DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatJsonObject | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+  }
+}
+
+
+export function dataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatJsonObjectToHclTerraform(struct?: DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatJsonObject | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+  };
+  return attrs;
+}
+
+export class DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatJsonObjectOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatJsonObject | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatJsonObject | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+    }
+  }
+}
+export interface DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatJsonString {
+}
+
+export function dataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatJsonStringToTerraform(struct?: DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatJsonString | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+  }
+}
+
+
+export function dataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatJsonStringToHclTerraform(struct?: DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatJsonString | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+  };
+  return attrs;
+}
+
+export class DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatJsonStringOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatJsonString | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatJsonString | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+    }
+  }
+}
+export interface DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatXml {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#options DataDatabricksLakewatchDatasources#options}
+  */
+  readonly options?: { [key: string]: string };
+}
+
+export function dataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatXmlToTerraform(struct?: DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatXml | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    options: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.options),
+  }
+}
+
+
+export function dataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatXmlToHclTerraform(struct?: DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatXml | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    options: {
+      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.options),
+      isBlock: false,
+      type: "map",
+      storageClassType: "stringMap",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatXmlOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatXml | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._options !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.options = this._options;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatXml | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._options = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._options = value.options;
+    }
+  }
+
+  // options - computed: true, optional: true, required: false
+  private _options?: { [key: string]: string }; 
+  public get options() {
+    return this.getStringMapAttribute('options');
+  }
+  public set options(value: { [key: string]: string }) {
+    this._options = value;
+  }
+  public resetOptions() {
+    this._options = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get optionsInput() {
+    return this._options;
+  }
+}
+export interface DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormat {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#csv DataDatabricksLakewatchDatasources#csv}
+  */
+  readonly csv?: DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatCsv;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#json_object DataDatabricksLakewatchDatasources#json_object}
+  */
+  readonly jsonObject?: DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatJsonObject;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#json_string DataDatabricksLakewatchDatasources#json_string}
+  */
+  readonly jsonString?: DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatJsonString;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#xml DataDatabricksLakewatchDatasources#xml}
+  */
+  readonly xml?: DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatXml;
+}
+
+export function dataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatToTerraform(struct?: DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormat): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    csv: dataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatCsvToTerraform(struct!.csv),
+    json_object: dataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatJsonObjectToTerraform(struct!.jsonObject),
+    json_string: dataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatJsonStringToTerraform(struct!.jsonString),
+    xml: dataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatXmlToTerraform(struct!.xml),
+  }
+}
+
+
+export function dataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatToHclTerraform(struct?: DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormat): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    csv: {
+      value: dataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatCsvToHclTerraform(struct!.csv),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatCsv",
+    },
+    json_object: {
+      value: dataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatJsonObjectToHclTerraform(struct!.jsonObject),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatJsonObject",
+    },
+    json_string: {
+      value: dataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatJsonStringToHclTerraform(struct!.jsonString),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatJsonString",
+    },
+    xml: {
+      value: dataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatXmlToHclTerraform(struct!.xml),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatXml",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormat | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._csv?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.csv = this._csv?.internalValue;
+    }
+    if (this._jsonObject?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.jsonObject = this._jsonObject?.internalValue;
+    }
+    if (this._jsonString?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.jsonString = this._jsonString?.internalValue;
+    }
+    if (this._xml?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.xml = this._xml?.internalValue;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormat | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this._csv.internalValue = undefined;
+      this._jsonObject.internalValue = undefined;
+      this._jsonString.internalValue = undefined;
+      this._xml.internalValue = undefined;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this._csv.internalValue = value.csv;
+      this._jsonObject.internalValue = value.jsonObject;
+      this._jsonString.internalValue = value.jsonString;
+      this._xml.internalValue = value.xml;
+    }
+  }
+
+  // csv - computed: true, optional: true, required: false
+  private _csv = new DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatCsvOutputReference(this, "csv");
+  public get csv() {
+    return this._csv;
+  }
+  public putCsv(value: DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatCsv) {
+    this._csv.internalValue = value;
+  }
+  public resetCsv() {
+    this._csv.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get csvInput() {
+    return this._csv.internalValue;
+  }
+
+  // json_object - computed: true, optional: true, required: false
+  private _jsonObject = new DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatJsonObjectOutputReference(this, "json_object");
+  public get jsonObject() {
+    return this._jsonObject;
+  }
+  public putJsonObject(value: DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatJsonObject) {
+    this._jsonObject.internalValue = value;
+  }
+  public resetJsonObject() {
+    this._jsonObject.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get jsonObjectInput() {
+    return this._jsonObject.internalValue;
+  }
+
+  // json_string - computed: true, optional: true, required: false
+  private _jsonString = new DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatJsonStringOutputReference(this, "json_string");
+  public get jsonString() {
+    return this._jsonString;
+  }
+  public putJsonString(value: DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatJsonString) {
+    this._jsonString.internalValue = value;
+  }
+  public resetJsonString() {
+    this._jsonString.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get jsonStringInput() {
+    return this._jsonString.internalValue;
+  }
+
+  // xml - computed: true, optional: true, required: false
+  private _xml = new DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatXmlOutputReference(this, "xml");
+  public get xml() {
+    return this._xml;
+  }
+  public putXml(value: DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatXml) {
+    this._xml.internalValue = value;
+  }
+  public resetXml() {
+    this._xml.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get xmlInput() {
+    return this._xml.internalValue;
+  }
+}
+export interface DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCribl {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#header_retention DataDatabricksLakewatchDatasources#header_retention}
+  */
+  readonly headerRetention?: boolean | cdktn.IResolvable;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#input_format DataDatabricksLakewatchDatasources#input_format}
+  */
+  readonly inputFormat: DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormat;
+}
+
+export function dataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblToTerraform(struct?: DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCribl | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    header_retention: cdktn.booleanToTerraform(struct!.headerRetention),
+    input_format: dataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatToTerraform(struct!.inputFormat),
+  }
+}
+
+
+export function dataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblToHclTerraform(struct?: DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCribl | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    header_retention: {
+      value: cdktn.booleanToHclTerraform(struct!.headerRetention),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+    input_format: {
+      value: dataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatToHclTerraform(struct!.inputFormat),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormat",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCribl | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._headerRetention !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.headerRetention = this._headerRetention;
+    }
+    if (this._inputFormat?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.inputFormat = this._inputFormat?.internalValue;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCribl | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._headerRetention = undefined;
+      this._inputFormat.internalValue = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._headerRetention = value.headerRetention;
+      this._inputFormat.internalValue = value.inputFormat;
+    }
+  }
+
+  // header_retention - computed: true, optional: true, required: false
+  private _headerRetention?: boolean | cdktn.IResolvable; 
+  public get headerRetention() {
+    return this.getBooleanAttribute('header_retention');
+  }
+  public set headerRetention(value: boolean | cdktn.IResolvable) {
+    this._headerRetention = value;
+  }
+  public resetHeaderRetention() {
+    this._headerRetention = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get headerRetentionInput() {
+    return this._headerRetention;
+  }
+
+  // input_format - computed: true, optional: false, required: true
+  private _inputFormat = new DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormatOutputReference(this, "input_format");
+  public get inputFormat() {
+    return this._inputFormat;
+  }
+  public putInputFormat(value: DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblInputFormat) {
+    this._inputFormat.internalValue = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get inputFormatInput() {
+    return this._inputFormat.internalValue;
+  }
+}
 export interface DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeJsonArray {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#path DataDatabricksLakewatchDatasources#path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#path DataDatabricksLakewatchDatasources#path}
   */
-  readonly path: string;
+  readonly path?: string;
 }
 
 export function dataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeJsonArrayToTerraform(struct?: DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeJsonArray | cdktn.IResolvable): any {
@@ -356,13 +969,16 @@ export class DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeJson
     }
   }
 
-  // path - computed: true, optional: false, required: true
+  // path - computed: true, optional: true, required: false
   private _path?: string; 
   public get path() {
     return this.getStringAttribute('path');
   }
   public set path(value: string) {
     this._path = value;
+  }
+  public resetPath() {
+    this._path = undefined;
   }
   // Temporarily expose input value. Use with caution.
   public get pathInput() {
@@ -371,11 +987,15 @@ export class DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeJson
 }
 export interface DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelope {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#cloud_watch_logs DataDatabricksLakewatchDatasources#cloud_watch_logs}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#cloud_watch_logs DataDatabricksLakewatchDatasources#cloud_watch_logs}
   */
   readonly cloudWatchLogs?: DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCloudWatchLogs;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#json_array DataDatabricksLakewatchDatasources#json_array}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#cribl DataDatabricksLakewatchDatasources#cribl}
+  */
+  readonly cribl?: DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCribl;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#json_array DataDatabricksLakewatchDatasources#json_array}
   */
   readonly jsonArray?: DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeJsonArray;
 }
@@ -387,6 +1007,7 @@ export function dataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeT
   }
   return {
     cloud_watch_logs: dataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCloudWatchLogsToTerraform(struct!.cloudWatchLogs),
+    cribl: dataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblToTerraform(struct!.cribl),
     json_array: dataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeJsonArrayToTerraform(struct!.jsonArray),
   }
 }
@@ -403,6 +1024,12 @@ export function dataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeT
       isBlock: true,
       type: "struct",
       storageClassType: "DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCloudWatchLogs",
+    },
+    cribl: {
+      value: dataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblToHclTerraform(struct!.cribl),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCribl",
     },
     json_array: {
       value: dataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeJsonArrayToHclTerraform(struct!.jsonArray),
@@ -438,6 +1065,10 @@ export class DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeOutp
       hasAnyValues = true;
       internalValueResult.cloudWatchLogs = this._cloudWatchLogs?.internalValue;
     }
+    if (this._cribl?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.cribl = this._cribl?.internalValue;
+    }
     if (this._jsonArray?.internalValue !== undefined) {
       hasAnyValues = true;
       internalValueResult.jsonArray = this._jsonArray?.internalValue;
@@ -450,6 +1081,7 @@ export class DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeOutp
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
       this._cloudWatchLogs.internalValue = undefined;
+      this._cribl.internalValue = undefined;
       this._jsonArray.internalValue = undefined;
     }
     else if (cdktn.Tokenization.isResolvable(value)) {
@@ -460,6 +1092,7 @@ export class DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeOutp
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
       this._cloudWatchLogs.internalValue = value.cloudWatchLogs;
+      this._cribl.internalValue = value.cribl;
       this._jsonArray.internalValue = value.jsonArray;
     }
   }
@@ -480,6 +1113,22 @@ export class DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeOutp
     return this._cloudWatchLogs.internalValue;
   }
 
+  // cribl - computed: true, optional: true, required: false
+  private _cribl = new DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblOutputReference(this, "cribl");
+  public get cribl() {
+    return this._cribl;
+  }
+  public putCribl(value: DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCribl) {
+    this._cribl.internalValue = value;
+  }
+  public resetCribl() {
+    this._cribl.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get criblInput() {
+    return this._cribl.internalValue;
+  }
+
   // json_array - computed: true, optional: true, required: false
   private _jsonArray = new DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeJsonArrayOutputReference(this, "json_array");
   public get jsonArray() {
@@ -498,15 +1147,15 @@ export class DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeOutp
 }
 export interface DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderRawTable {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#catalog_name DataDatabricksLakewatchDatasources#catalog_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#catalog_name DataDatabricksLakewatchDatasources#catalog_name}
   */
   readonly catalogName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#schema_name DataDatabricksLakewatchDatasources#schema_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#schema_name DataDatabricksLakewatchDatasources#schema_name}
   */
   readonly schemaName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#table_name DataDatabricksLakewatchDatasources#table_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#table_name DataDatabricksLakewatchDatasources#table_name}
   */
   readonly tableName: string;
 }
@@ -645,43 +1294,43 @@ export class DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderRawTableOutp
 }
 export interface DataDatabricksLakewatchDatasourcesDatasourcesAutoloader {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#aws_secret_scope DataDatabricksLakewatchDatasources#aws_secret_scope}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#aws_secret_scope DataDatabricksLakewatchDatasources#aws_secret_scope}
   */
   readonly awsSecretScope?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#envelope DataDatabricksLakewatchDatasources#envelope}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#envelope DataDatabricksLakewatchDatasources#envelope}
   */
   readonly envelope?: DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelope;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#format DataDatabricksLakewatchDatasources#format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#format DataDatabricksLakewatchDatasources#format}
   */
   readonly format: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#format_options DataDatabricksLakewatchDatasources#format_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#format_options DataDatabricksLakewatchDatasources#format_options}
   */
   readonly formatOptions?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#include_existing_files DataDatabricksLakewatchDatasources#include_existing_files}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#include_existing_files DataDatabricksLakewatchDatasources#include_existing_files}
   */
   readonly includeExistingFiles?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#location DataDatabricksLakewatchDatasources#location}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#location DataDatabricksLakewatchDatasources#location}
   */
   readonly location: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#override_partition_columns DataDatabricksLakewatchDatasources#override_partition_columns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#override_partition_columns DataDatabricksLakewatchDatasources#override_partition_columns}
   */
   readonly overridePartitionColumns?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#queue_url DataDatabricksLakewatchDatasources#queue_url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#queue_url DataDatabricksLakewatchDatasources#queue_url}
   */
   readonly queueUrl?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#raw_table DataDatabricksLakewatchDatasources#raw_table}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#raw_table DataDatabricksLakewatchDatasources#raw_table}
   */
   readonly rawTable: DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderRawTable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#service_credentials DataDatabricksLakewatchDatasources#service_credentials}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#service_credentials DataDatabricksLakewatchDatasources#service_credentials}
   */
   readonly serviceCredentials?: string;
 }
@@ -1028,22 +1677,22 @@ export class DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderOutputRefere
 }
 export interface DataDatabricksLakewatchDatasourcesDatasourcesCreatedBy {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#display_name DataDatabricksLakewatchDatasources#display_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#display_name DataDatabricksLakewatchDatasources#display_name}
   */
   readonly displayName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#email DataDatabricksLakewatchDatasources#email}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#email DataDatabricksLakewatchDatasources#email}
   */
   readonly email?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#id DataDatabricksLakewatchDatasources#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#id DataDatabricksLakewatchDatasources#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#principal_type DataDatabricksLakewatchDatasources#principal_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#principal_type DataDatabricksLakewatchDatasources#principal_type}
   */
   readonly principalType?: string;
 }
@@ -1214,19 +1863,19 @@ export class DataDatabricksLakewatchDatasourcesDatasourcesCreatedByOutputReferen
 }
 export interface DataDatabricksLakewatchDatasourcesDatasourcesExistingTable {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#catalog DataDatabricksLakewatchDatasources#catalog}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#catalog DataDatabricksLakewatchDatasources#catalog}
   */
   readonly catalog?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#include_existing_rows DataDatabricksLakewatchDatasources#include_existing_rows}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#include_existing_rows DataDatabricksLakewatchDatasources#include_existing_rows}
   */
   readonly includeExistingRows?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#name DataDatabricksLakewatchDatasources#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#name DataDatabricksLakewatchDatasources#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#schema DataDatabricksLakewatchDatasources#schema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#schema DataDatabricksLakewatchDatasources#schema}
   */
   readonly schema?: string;
 }
@@ -1409,22 +2058,22 @@ export class DataDatabricksLakewatchDatasourcesDatasourcesExistingTableOutputRef
 }
 export interface DataDatabricksLakewatchDatasourcesDatasourcesOwner {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#display_name DataDatabricksLakewatchDatasources#display_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#display_name DataDatabricksLakewatchDatasources#display_name}
   */
   readonly displayName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#email DataDatabricksLakewatchDatasources#email}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#email DataDatabricksLakewatchDatasources#email}
   */
   readonly email?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#id DataDatabricksLakewatchDatasources#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#id DataDatabricksLakewatchDatasources#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#principal_type DataDatabricksLakewatchDatasources#principal_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#principal_type DataDatabricksLakewatchDatasources#principal_type}
   */
   readonly principalType?: string;
 }
@@ -1595,15 +2244,15 @@ export class DataDatabricksLakewatchDatasourcesDatasourcesOwnerOutputReference e
 }
 export interface DataDatabricksLakewatchDatasourcesDatasourcesParsersEffectiveTargetTable {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#catalog_name DataDatabricksLakewatchDatasources#catalog_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#catalog_name DataDatabricksLakewatchDatasources#catalog_name}
   */
   readonly catalogName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#schema_name DataDatabricksLakewatchDatasources#schema_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#schema_name DataDatabricksLakewatchDatasources#schema_name}
   */
   readonly schemaName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#table_name DataDatabricksLakewatchDatasources#table_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#table_name DataDatabricksLakewatchDatasources#table_name}
   */
   readonly tableName: string;
 }
@@ -1742,15 +2391,15 @@ export class DataDatabricksLakewatchDatasourcesDatasourcesParsersEffectiveTarget
 }
 export interface DataDatabricksLakewatchDatasourcesDatasourcesParsersTargetTable {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#catalog_name DataDatabricksLakewatchDatasources#catalog_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#catalog_name DataDatabricksLakewatchDatasources#catalog_name}
   */
   readonly catalogName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#schema_name DataDatabricksLakewatchDatasources#schema_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#schema_name DataDatabricksLakewatchDatasources#schema_name}
   */
   readonly schemaName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#table_name DataDatabricksLakewatchDatasources#table_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#table_name DataDatabricksLakewatchDatasources#table_name}
   */
   readonly tableName: string;
 }
@@ -1899,18 +2548,18 @@ export class DataDatabricksLakewatchDatasourcesDatasourcesParsersTargetTableOutp
 }
 export interface DataDatabricksLakewatchDatasourcesDatasourcesParsers {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#id DataDatabricksLakewatchDatasources#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#id DataDatabricksLakewatchDatasources#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#target_table DataDatabricksLakewatchDatasources#target_table}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#target_table DataDatabricksLakewatchDatasources#target_table}
   */
   readonly targetTable?: DataDatabricksLakewatchDatasourcesDatasourcesParsersTargetTable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#version DataDatabricksLakewatchDatasources#version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#version DataDatabricksLakewatchDatasources#version}
   */
   readonly version: string;
 }
@@ -2074,7 +2723,7 @@ export class DataDatabricksLakewatchDatasourcesDatasourcesParsersList extends cd
 }
 export interface DataDatabricksLakewatchDatasourcesDatasourcesProviderConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#workspace_id DataDatabricksLakewatchDatasources#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#workspace_id DataDatabricksLakewatchDatasources#workspace_id}
   */
   readonly workspaceId?: string;
 }
@@ -2166,27 +2815,155 @@ export class DataDatabricksLakewatchDatasourcesDatasourcesProviderConfigOutputRe
     return this._workspaceId;
   }
 }
+export interface DataDatabricksLakewatchDatasourcesDatasourcesScheduleFileArrival {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#min_time_between_triggers DataDatabricksLakewatchDatasources#min_time_between_triggers}
+  */
+  readonly minTimeBetweenTriggers: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#wait_after_last_change DataDatabricksLakewatchDatasources#wait_after_last_change}
+  */
+  readonly waitAfterLastChange?: string;
+}
+
+export function dataDatabricksLakewatchDatasourcesDatasourcesScheduleFileArrivalToTerraform(struct?: DataDatabricksLakewatchDatasourcesDatasourcesScheduleFileArrival | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    min_time_between_triggers: cdktn.stringToTerraform(struct!.minTimeBetweenTriggers),
+    wait_after_last_change: cdktn.stringToTerraform(struct!.waitAfterLastChange),
+  }
+}
+
+
+export function dataDatabricksLakewatchDatasourcesDatasourcesScheduleFileArrivalToHclTerraform(struct?: DataDatabricksLakewatchDatasourcesDatasourcesScheduleFileArrival | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    min_time_between_triggers: {
+      value: cdktn.stringToHclTerraform(struct!.minTimeBetweenTriggers),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    wait_after_last_change: {
+      value: cdktn.stringToHclTerraform(struct!.waitAfterLastChange),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class DataDatabricksLakewatchDatasourcesDatasourcesScheduleFileArrivalOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): DataDatabricksLakewatchDatasourcesDatasourcesScheduleFileArrival | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._minTimeBetweenTriggers !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.minTimeBetweenTriggers = this._minTimeBetweenTriggers;
+    }
+    if (this._waitAfterLastChange !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.waitAfterLastChange = this._waitAfterLastChange;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataDatabricksLakewatchDatasourcesDatasourcesScheduleFileArrival | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._minTimeBetweenTriggers = undefined;
+      this._waitAfterLastChange = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._minTimeBetweenTriggers = value.minTimeBetweenTriggers;
+      this._waitAfterLastChange = value.waitAfterLastChange;
+    }
+  }
+
+  // min_time_between_triggers - computed: true, optional: false, required: true
+  private _minTimeBetweenTriggers?: string; 
+  public get minTimeBetweenTriggers() {
+    return this.getStringAttribute('min_time_between_triggers');
+  }
+  public set minTimeBetweenTriggers(value: string) {
+    this._minTimeBetweenTriggers = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get minTimeBetweenTriggersInput() {
+    return this._minTimeBetweenTriggers;
+  }
+
+  // wait_after_last_change - computed: true, optional: true, required: false
+  private _waitAfterLastChange?: string; 
+  public get waitAfterLastChange() {
+    return this.getStringAttribute('wait_after_last_change');
+  }
+  public set waitAfterLastChange(value: string) {
+    this._waitAfterLastChange = value;
+  }
+  public resetWaitAfterLastChange() {
+    this._waitAfterLastChange = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get waitAfterLastChangeInput() {
+    return this._waitAfterLastChange;
+  }
+}
 export interface DataDatabricksLakewatchDatasourcesDatasourcesSchedule {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#at_least_every DataDatabricksLakewatchDatasources#at_least_every}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#at_least_every DataDatabricksLakewatchDatasources#at_least_every}
   */
   readonly atLeastEvery?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#compute_group DataDatabricksLakewatchDatasources#compute_group}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#compute_group DataDatabricksLakewatchDatasources#compute_group}
   */
   readonly computeGroup?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#continuous DataDatabricksLakewatchDatasources#continuous}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#continuous DataDatabricksLakewatchDatasources#continuous}
   */
   readonly continuous?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#cron_expression DataDatabricksLakewatchDatasources#cron_expression}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#cron_expression DataDatabricksLakewatchDatasources#cron_expression}
   */
   readonly cronExpression?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#enabled DataDatabricksLakewatchDatasources#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#enabled DataDatabricksLakewatchDatasources#enabled}
   */
   readonly enabled?: boolean | cdktn.IResolvable;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#file_arrival DataDatabricksLakewatchDatasources#file_arrival}
+  */
+  readonly fileArrival?: DataDatabricksLakewatchDatasourcesDatasourcesScheduleFileArrival;
 }
 
 export function dataDatabricksLakewatchDatasourcesDatasourcesScheduleToTerraform(struct?: DataDatabricksLakewatchDatasourcesDatasourcesSchedule): any {
@@ -2200,6 +2977,7 @@ export function dataDatabricksLakewatchDatasourcesDatasourcesScheduleToTerraform
     continuous: cdktn.booleanToTerraform(struct!.continuous),
     cron_expression: cdktn.stringToTerraform(struct!.cronExpression),
     enabled: cdktn.booleanToTerraform(struct!.enabled),
+    file_arrival: dataDatabricksLakewatchDatasourcesDatasourcesScheduleFileArrivalToTerraform(struct!.fileArrival),
   }
 }
 
@@ -2239,6 +3017,12 @@ export function dataDatabricksLakewatchDatasourcesDatasourcesScheduleToHclTerraf
       isBlock: false,
       type: "simple",
       storageClassType: "boolean",
+    },
+    file_arrival: {
+      value: dataDatabricksLakewatchDatasourcesDatasourcesScheduleFileArrivalToHclTerraform(struct!.fileArrival),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "DataDatabricksLakewatchDatasourcesDatasourcesScheduleFileArrival",
     },
   };
 
@@ -2280,6 +3064,10 @@ export class DataDatabricksLakewatchDatasourcesDatasourcesScheduleOutputReferenc
       hasAnyValues = true;
       internalValueResult.enabled = this._enabled;
     }
+    if (this._fileArrival?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.fileArrival = this._fileArrival?.internalValue;
+    }
     return hasAnyValues ? internalValueResult : undefined;
   }
 
@@ -2291,6 +3079,7 @@ export class DataDatabricksLakewatchDatasourcesDatasourcesScheduleOutputReferenc
       this._continuous = undefined;
       this._cronExpression = undefined;
       this._enabled = undefined;
+      this._fileArrival.internalValue = undefined;
     }
     else {
       this.isEmptyObject = Object.keys(value).length === 0;
@@ -2299,6 +3088,7 @@ export class DataDatabricksLakewatchDatasourcesDatasourcesScheduleOutputReferenc
       this._continuous = value.continuous;
       this._cronExpression = value.cronExpression;
       this._enabled = value.enabled;
+      this._fileArrival.internalValue = value.fileArrival;
     }
   }
 
@@ -2380,6 +3170,22 @@ export class DataDatabricksLakewatchDatasourcesDatasourcesScheduleOutputReferenc
   // Temporarily expose input value. Use with caution.
   public get enabledInput() {
     return this._enabled;
+  }
+
+  // file_arrival - computed: true, optional: true, required: false
+  private _fileArrival = new DataDatabricksLakewatchDatasourcesDatasourcesScheduleFileArrivalOutputReference(this, "file_arrival");
+  public get fileArrival() {
+    return this._fileArrival;
+  }
+  public putFileArrival(value: DataDatabricksLakewatchDatasourcesDatasourcesScheduleFileArrival) {
+    this._fileArrival.internalValue = value;
+  }
+  public resetFileArrival() {
+    this._fileArrival.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get fileArrivalInput() {
+    return this._fileArrival.internalValue;
   }
 }
 export interface DataDatabricksLakewatchDatasourcesDatasourcesStatusIngestionJob {
@@ -2633,15 +3439,19 @@ export class DataDatabricksLakewatchDatasourcesDatasourcesStatusOutputReference 
 }
 export interface DataDatabricksLakewatchDatasourcesDatasourcesUnityCatalogConnection {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#configuration DataDatabricksLakewatchDatasources#configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#configuration DataDatabricksLakewatchDatasources#configuration}
   */
   readonly configuration?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#connection_name DataDatabricksLakewatchDatasources#connection_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#connection_name DataDatabricksLakewatchDatasources#connection_name}
   */
   readonly connectionName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#start_time DataDatabricksLakewatchDatasources#start_time}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#ingest_historical_data DataDatabricksLakewatchDatasources#ingest_historical_data}
+  */
+  readonly ingestHistoricalData?: boolean | cdktn.IResolvable;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#start_time DataDatabricksLakewatchDatasources#start_time}
   */
   readonly startTime?: string;
 }
@@ -2654,6 +3464,7 @@ export function dataDatabricksLakewatchDatasourcesDatasourcesUnityCatalogConnect
   return {
     configuration: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.configuration),
     connection_name: cdktn.stringToTerraform(struct!.connectionName),
+    ingest_historical_data: cdktn.booleanToTerraform(struct!.ingestHistoricalData),
     start_time: cdktn.stringToTerraform(struct!.startTime),
   }
 }
@@ -2676,6 +3487,12 @@ export function dataDatabricksLakewatchDatasourcesDatasourcesUnityCatalogConnect
       isBlock: false,
       type: "simple",
       storageClassType: "string",
+    },
+    ingest_historical_data: {
+      value: cdktn.booleanToHclTerraform(struct!.ingestHistoricalData),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
     },
     start_time: {
       value: cdktn.stringToHclTerraform(struct!.startTime),
@@ -2711,6 +3528,10 @@ export class DataDatabricksLakewatchDatasourcesDatasourcesUnityCatalogConnection
       hasAnyValues = true;
       internalValueResult.connectionName = this._connectionName;
     }
+    if (this._ingestHistoricalData !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.ingestHistoricalData = this._ingestHistoricalData;
+    }
     if (this._startTime !== undefined) {
       hasAnyValues = true;
       internalValueResult.startTime = this._startTime;
@@ -2723,12 +3544,14 @@ export class DataDatabricksLakewatchDatasourcesDatasourcesUnityCatalogConnection
       this.isEmptyObject = false;
       this._configuration = undefined;
       this._connectionName = undefined;
+      this._ingestHistoricalData = undefined;
       this._startTime = undefined;
     }
     else {
       this.isEmptyObject = Object.keys(value).length === 0;
       this._configuration = value.configuration;
       this._connectionName = value.connectionName;
+      this._ingestHistoricalData = value.ingestHistoricalData;
       this._startTime = value.startTime;
     }
   }
@@ -2772,6 +3595,22 @@ export class DataDatabricksLakewatchDatasourcesDatasourcesUnityCatalogConnection
     return this.getStringAttribute('effective_start_time');
   }
 
+  // ingest_historical_data - computed: true, optional: true, required: false
+  private _ingestHistoricalData?: boolean | cdktn.IResolvable; 
+  public get ingestHistoricalData() {
+    return this.getBooleanAttribute('ingest_historical_data');
+  }
+  public set ingestHistoricalData(value: boolean | cdktn.IResolvable) {
+    this._ingestHistoricalData = value;
+  }
+  public resetIngestHistoricalData() {
+    this._ingestHistoricalData = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get ingestHistoricalDataInput() {
+    return this._ingestHistoricalData;
+  }
+
   // start_time - computed: true, optional: true, required: false
   private _startTime?: string; 
   public get startTime() {
@@ -2790,22 +3629,22 @@ export class DataDatabricksLakewatchDatasourcesDatasourcesUnityCatalogConnection
 }
 export interface DataDatabricksLakewatchDatasourcesDatasourcesUpdatedBy {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#display_name DataDatabricksLakewatchDatasources#display_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#display_name DataDatabricksLakewatchDatasources#display_name}
   */
   readonly displayName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#email DataDatabricksLakewatchDatasources#email}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#email DataDatabricksLakewatchDatasources#email}
   */
   readonly email?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#id DataDatabricksLakewatchDatasources#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#id DataDatabricksLakewatchDatasources#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#principal_type DataDatabricksLakewatchDatasources#principal_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#principal_type DataDatabricksLakewatchDatasources#principal_type}
   */
   readonly principalType?: string;
 }
@@ -2976,11 +3815,11 @@ export class DataDatabricksLakewatchDatasourcesDatasourcesUpdatedByOutputReferen
 }
 export interface DataDatabricksLakewatchDatasourcesDatasources {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#name DataDatabricksLakewatchDatasources#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#name DataDatabricksLakewatchDatasources#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#provider_config DataDatabricksLakewatchDatasources#provider_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#provider_config DataDatabricksLakewatchDatasources#provider_config}
   */
   readonly providerConfig?: DataDatabricksLakewatchDatasourcesDatasourcesProviderConfig;
 }
@@ -3257,7 +4096,7 @@ export class DataDatabricksLakewatchDatasourcesDatasourcesList extends cdktn.Com
 }
 export interface DataDatabricksLakewatchDatasourcesProviderConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#workspace_id DataDatabricksLakewatchDatasources#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#workspace_id DataDatabricksLakewatchDatasources#workspace_id}
   */
   readonly workspaceId?: string;
 }
@@ -3351,7 +4190,7 @@ export class DataDatabricksLakewatchDatasourcesProviderConfigOutputReference ext
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources databricks_lakewatch_datasources}
+* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources databricks_lakewatch_datasources}
 */
 export class DataDatabricksLakewatchDatasources extends cdktn.TerraformDataSource {
 
@@ -3367,7 +4206,7 @@ export class DataDatabricksLakewatchDatasources extends cdktn.TerraformDataSourc
   * Generates CDKTN code for importing a DataDatabricksLakewatchDatasources resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataDatabricksLakewatchDatasources to import
-  * @param importFromId The id of the existing DataDatabricksLakewatchDatasources that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataDatabricksLakewatchDatasources that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataDatabricksLakewatchDatasources to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -3379,7 +4218,7 @@ export class DataDatabricksLakewatchDatasources extends cdktn.TerraformDataSourc
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasources databricks_lakewatch_datasources} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasources databricks_lakewatch_datasources} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -3390,7 +4229,7 @@ export class DataDatabricksLakewatchDatasources extends cdktn.TerraformDataSourc
       terraformResourceType: 'databricks_lakewatch_datasources',
       terraformGeneratorMetadata: {
         providerName: 'databricks',
-        providerVersion: '1.147.1',
+        providerVersion: '1.148.0',
         providerVersionConstraint: '~> 1.0'
       },
       provider: config.provider,

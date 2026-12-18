@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient
+// https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,68 +13,84 @@ import * as cdktn from 'cdktn';
 
 export interface RecipientConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#authentication_type Recipient#authentication_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#allowed_acceptance_types Recipient#allowed_acceptance_types}
+  */
+  readonly allowedAcceptanceTypes?: string[];
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#allowed_data_recipient_global_metastore_ids Recipient#allowed_data_recipient_global_metastore_ids}
+  */
+  readonly allowedDataRecipientGlobalMetastoreIds?: string[];
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#authentication_type Recipient#authentication_type}
   */
   readonly authenticationType: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#comment Recipient#comment}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#comment Recipient#comment}
   */
   readonly comment?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#data_recipient_global_metastore_id Recipient#data_recipient_global_metastore_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#data_recipient_global_metastore_id Recipient#data_recipient_global_metastore_id}
   */
   readonly dataRecipientGlobalMetastoreId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#expiration_time Recipient#expiration_time}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#email Recipient#email}
+  */
+  readonly email?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#expiration_time Recipient#expiration_time}
   */
   readonly expirationTime?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#id Recipient#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#id Recipient#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#name Recipient#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#name Recipient#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#owner Recipient#owner}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#owner Recipient#owner}
   */
   readonly owner?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#sharing_code Recipient#sharing_code}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#secure_connect_enablement Recipient#secure_connect_enablement}
+  */
+  readonly secureConnectEnablement?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#sharing_code Recipient#sharing_code}
   */
   readonly sharingCode?: string;
   /**
   * ip_access_list block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#ip_access_list Recipient#ip_access_list}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#ip_access_list Recipient#ip_access_list}
   */
   readonly ipAccessList?: RecipientIpAccessListStruct;
   /**
   * properties_kvpairs block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#properties_kvpairs Recipient#properties_kvpairs}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#properties_kvpairs Recipient#properties_kvpairs}
   */
   readonly propertiesKvpairs?: RecipientPropertiesKvpairs;
   /**
   * provider_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#provider_config Recipient#provider_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#provider_config Recipient#provider_config}
   */
   readonly providerConfig?: RecipientProviderConfig;
   /**
   * tokens block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#tokens Recipient#tokens}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#tokens Recipient#tokens}
   */
   readonly tokens?: RecipientTokens[] | cdktn.IResolvable;
 }
 export interface RecipientIpAccessListStruct {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#allowed_ip_addresses Recipient#allowed_ip_addresses}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#allowed_ip_addresses Recipient#allowed_ip_addresses}
   */
   readonly allowedIpAddresses?: string[];
 }
@@ -158,7 +174,7 @@ export class RecipientIpAccessListStructOutputReference extends cdktn.ComplexObj
 }
 export interface RecipientPropertiesKvpairs {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#properties Recipient#properties}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#properties Recipient#properties}
   */
   readonly properties: { [key: string]: string };
 }
@@ -239,7 +255,7 @@ export class RecipientPropertiesKvpairsOutputReference extends cdktn.ComplexObje
 }
 export interface RecipientProviderConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#workspace_id Recipient#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#workspace_id Recipient#workspace_id}
   */
   readonly workspaceId?: string;
 }
@@ -439,7 +455,7 @@ export class RecipientTokensList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient databricks_recipient}
+* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient databricks_recipient}
 */
 export class Recipient extends cdktn.TerraformResource {
 
@@ -455,7 +471,7 @@ export class Recipient extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a Recipient resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the Recipient to import
-  * @param importFromId The id of the existing Recipient that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing Recipient that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the Recipient to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -467,7 +483,7 @@ export class Recipient extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient databricks_recipient} Resource
+  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient databricks_recipient} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -478,7 +494,7 @@ export class Recipient extends cdktn.TerraformResource {
       terraformResourceType: 'databricks_recipient',
       terraformGeneratorMetadata: {
         providerName: 'databricks',
-        providerVersion: '1.147.1',
+        providerVersion: '1.148.0',
         providerVersionConstraint: '~> 1.0'
       },
       provider: config.provider,
@@ -489,13 +505,17 @@ export class Recipient extends cdktn.TerraformResource {
       connection: config.connection,
       forEach: config.forEach
     });
+    this._allowedAcceptanceTypes = config.allowedAcceptanceTypes;
+    this._allowedDataRecipientGlobalMetastoreIds = config.allowedDataRecipientGlobalMetastoreIds;
     this._authenticationType = config.authenticationType;
     this._comment = config.comment;
     this._dataRecipientGlobalMetastoreId = config.dataRecipientGlobalMetastoreId;
+    this._email = config.email;
     this._expirationTime = config.expirationTime;
     this._id = config.id;
     this._name = config.name;
     this._owner = config.owner;
+    this._secureConnectEnablement = config.secureConnectEnablement;
     this._sharingCode = config.sharingCode;
     this._ipAccessList.internalValue = config.ipAccessList;
     this._propertiesKvpairs.internalValue = config.propertiesKvpairs;
@@ -515,6 +535,38 @@ export class Recipient extends cdktn.TerraformResource {
   // activation_url - computed: true, optional: false, required: false
   public get activationUrl() {
     return this.getStringAttribute('activation_url');
+  }
+
+  // allowed_acceptance_types - computed: false, optional: true, required: false
+  private _allowedAcceptanceTypes?: string[]; 
+  public get allowedAcceptanceTypes() {
+    return cdktn.Fn.tolist(this.getListAttribute('allowed_acceptance_types'));
+  }
+  public set allowedAcceptanceTypes(value: string[]) {
+    this._allowedAcceptanceTypes = value;
+  }
+  public resetAllowedAcceptanceTypes() {
+    this._allowedAcceptanceTypes = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get allowedAcceptanceTypesInput() {
+    return this._allowedAcceptanceTypes;
+  }
+
+  // allowed_data_recipient_global_metastore_ids - computed: false, optional: true, required: false
+  private _allowedDataRecipientGlobalMetastoreIds?: string[]; 
+  public get allowedDataRecipientGlobalMetastoreIds() {
+    return cdktn.Fn.tolist(this.getListAttribute('allowed_data_recipient_global_metastore_ids'));
+  }
+  public set allowedDataRecipientGlobalMetastoreIds(value: string[]) {
+    this._allowedDataRecipientGlobalMetastoreIds = value;
+  }
+  public resetAllowedDataRecipientGlobalMetastoreIds() {
+    this._allowedDataRecipientGlobalMetastoreIds = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get allowedDataRecipientGlobalMetastoreIdsInput() {
+    return this._allowedDataRecipientGlobalMetastoreIds;
   }
 
   // authentication_type - computed: false, optional: false, required: true
@@ -575,6 +627,22 @@ export class Recipient extends cdktn.TerraformResource {
   // Temporarily expose input value. Use with caution.
   public get dataRecipientGlobalMetastoreIdInput() {
     return this._dataRecipientGlobalMetastoreId;
+  }
+
+  // email - computed: false, optional: true, required: false
+  private _email?: string; 
+  public get email() {
+    return this.getStringAttribute('email');
+  }
+  public set email(value: string) {
+    this._email = value;
+  }
+  public resetEmail() {
+    this._email = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get emailInput() {
+    return this._email;
   }
 
   // expiration_time - computed: false, optional: true, required: false
@@ -646,6 +714,22 @@ export class Recipient extends cdktn.TerraformResource {
   // region - computed: true, optional: false, required: false
   public get region() {
     return this.getStringAttribute('region');
+  }
+
+  // secure_connect_enablement - computed: false, optional: true, required: false
+  private _secureConnectEnablement?: string; 
+  public get secureConnectEnablement() {
+    return this.getStringAttribute('secure_connect_enablement');
+  }
+  public set secureConnectEnablement(value: string) {
+    this._secureConnectEnablement = value;
+  }
+  public resetSecureConnectEnablement() {
+    this._secureConnectEnablement = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get secureConnectEnablementInput() {
+    return this._secureConnectEnablement;
   }
 
   // sharing_code - computed: false, optional: true, required: false
@@ -744,13 +828,17 @@ export class Recipient extends cdktn.TerraformResource {
 
   protected synthesizeAttributes(): { [name: string]: any } {
     return {
+      allowed_acceptance_types: cdktn.listMapper(cdktn.stringToTerraform, false)(this._allowedAcceptanceTypes),
+      allowed_data_recipient_global_metastore_ids: cdktn.listMapper(cdktn.stringToTerraform, false)(this._allowedDataRecipientGlobalMetastoreIds),
       authentication_type: cdktn.stringToTerraform(this._authenticationType),
       comment: cdktn.stringToTerraform(this._comment),
       data_recipient_global_metastore_id: cdktn.stringToTerraform(this._dataRecipientGlobalMetastoreId),
+      email: cdktn.stringToTerraform(this._email),
       expiration_time: cdktn.numberToTerraform(this._expirationTime),
       id: cdktn.stringToTerraform(this._id),
       name: cdktn.stringToTerraform(this._name),
       owner: cdktn.stringToTerraform(this._owner),
+      secure_connect_enablement: cdktn.stringToTerraform(this._secureConnectEnablement),
       sharing_code: cdktn.stringToTerraform(this._sharingCode),
       ip_access_list: recipientIpAccessListStructToTerraform(this._ipAccessList.internalValue),
       properties_kvpairs: recipientPropertiesKvpairsToTerraform(this._propertiesKvpairs.internalValue),
@@ -761,6 +849,18 @@ export class Recipient extends cdktn.TerraformResource {
 
   protected synthesizeHclAttributes(): { [name: string]: any } {
     const attrs = {
+      allowed_acceptance_types: {
+        value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(this._allowedAcceptanceTypes),
+        isBlock: false,
+        type: "set",
+        storageClassType: "stringList",
+      },
+      allowed_data_recipient_global_metastore_ids: {
+        value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(this._allowedDataRecipientGlobalMetastoreIds),
+        isBlock: false,
+        type: "set",
+        storageClassType: "stringList",
+      },
       authentication_type: {
         value: cdktn.stringToHclTerraform(this._authenticationType),
         isBlock: false,
@@ -775,6 +875,12 @@ export class Recipient extends cdktn.TerraformResource {
       },
       data_recipient_global_metastore_id: {
         value: cdktn.stringToHclTerraform(this._dataRecipientGlobalMetastoreId),
+        isBlock: false,
+        type: "simple",
+        storageClassType: "string",
+      },
+      email: {
+        value: cdktn.stringToHclTerraform(this._email),
         isBlock: false,
         type: "simple",
         storageClassType: "string",
@@ -799,6 +905,12 @@ export class Recipient extends cdktn.TerraformResource {
       },
       owner: {
         value: cdktn.stringToHclTerraform(this._owner),
+        isBlock: false,
+        type: "simple",
+        storageClassType: "string",
+      },
+      secure_connect_enablement: {
+        value: cdktn.stringToHclTerraform(this._secureConnectEnablement),
         isBlock: false,
         type: "simple",
         storageClassType: "string",

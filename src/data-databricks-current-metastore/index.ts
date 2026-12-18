@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/current_metastore
+// https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/current_metastore
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,7 +13,7 @@ import * as cdktn from 'cdktn';
 
 export interface DataDatabricksCurrentMetastoreConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/current_metastore#id DataDatabricksCurrentMetastore#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/current_metastore#id DataDatabricksCurrentMetastore#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -22,91 +22,99 @@ export interface DataDatabricksCurrentMetastoreConfig extends cdktn.TerraformMet
   /**
   * metastore_info block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/current_metastore#metastore_info DataDatabricksCurrentMetastore#metastore_info}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/current_metastore#metastore_info DataDatabricksCurrentMetastore#metastore_info}
   */
   readonly metastoreInfo?: DataDatabricksCurrentMetastoreMetastoreInfo;
   /**
   * provider_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/current_metastore#provider_config DataDatabricksCurrentMetastore#provider_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/current_metastore#provider_config DataDatabricksCurrentMetastore#provider_config}
   */
   readonly providerConfig?: DataDatabricksCurrentMetastoreProviderConfig;
 }
 export interface DataDatabricksCurrentMetastoreMetastoreInfo {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/current_metastore#cloud DataDatabricksCurrentMetastore#cloud}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/current_metastore#clean_room_secure_connect_enablement DataDatabricksCurrentMetastore#clean_room_secure_connect_enablement}
+  */
+  readonly cleanRoomSecureConnectEnablement?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/current_metastore#cloud DataDatabricksCurrentMetastore#cloud}
   */
   readonly cloud?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/current_metastore#created_at DataDatabricksCurrentMetastore#created_at}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/current_metastore#created_at DataDatabricksCurrentMetastore#created_at}
   */
   readonly createdAt?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/current_metastore#created_by DataDatabricksCurrentMetastore#created_by}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/current_metastore#created_by DataDatabricksCurrentMetastore#created_by}
   */
   readonly createdBy?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/current_metastore#default_data_access_config_id DataDatabricksCurrentMetastore#default_data_access_config_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/current_metastore#default_data_access_config_id DataDatabricksCurrentMetastore#default_data_access_config_id}
   */
   readonly defaultDataAccessConfigId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/current_metastore#delta_sharing_organization_name DataDatabricksCurrentMetastore#delta_sharing_organization_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/current_metastore#delta_sharing_organization_name DataDatabricksCurrentMetastore#delta_sharing_organization_name}
   */
   readonly deltaSharingOrganizationName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/current_metastore#delta_sharing_recipient_token_lifetime_in_seconds DataDatabricksCurrentMetastore#delta_sharing_recipient_token_lifetime_in_seconds}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/current_metastore#delta_sharing_recipient_token_lifetime_in_seconds DataDatabricksCurrentMetastore#delta_sharing_recipient_token_lifetime_in_seconds}
   */
   readonly deltaSharingRecipientTokenLifetimeInSeconds?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/current_metastore#delta_sharing_scope DataDatabricksCurrentMetastore#delta_sharing_scope}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/current_metastore#delta_sharing_scope DataDatabricksCurrentMetastore#delta_sharing_scope}
   */
   readonly deltaSharingScope?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/current_metastore#external_access_enabled DataDatabricksCurrentMetastore#external_access_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/current_metastore#delta_sharing_secure_connect_enablement DataDatabricksCurrentMetastore#delta_sharing_secure_connect_enablement}
+  */
+  readonly deltaSharingSecureConnectEnablement?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/current_metastore#external_access_enabled DataDatabricksCurrentMetastore#external_access_enabled}
   */
   readonly externalAccessEnabled?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/current_metastore#global_metastore_id DataDatabricksCurrentMetastore#global_metastore_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/current_metastore#global_metastore_id DataDatabricksCurrentMetastore#global_metastore_id}
   */
   readonly globalMetastoreId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/current_metastore#metastore_id DataDatabricksCurrentMetastore#metastore_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/current_metastore#metastore_id DataDatabricksCurrentMetastore#metastore_id}
   */
   readonly metastoreId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/current_metastore#name DataDatabricksCurrentMetastore#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/current_metastore#name DataDatabricksCurrentMetastore#name}
   */
   readonly name?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/current_metastore#owner DataDatabricksCurrentMetastore#owner}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/current_metastore#owner DataDatabricksCurrentMetastore#owner}
   */
   readonly owner?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/current_metastore#privilege_model_version DataDatabricksCurrentMetastore#privilege_model_version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/current_metastore#privilege_model_version DataDatabricksCurrentMetastore#privilege_model_version}
   */
   readonly privilegeModelVersion?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/current_metastore#region DataDatabricksCurrentMetastore#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/current_metastore#region DataDatabricksCurrentMetastore#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/current_metastore#storage_root DataDatabricksCurrentMetastore#storage_root}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/current_metastore#storage_root DataDatabricksCurrentMetastore#storage_root}
   */
   readonly storageRoot?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/current_metastore#storage_root_credential_id DataDatabricksCurrentMetastore#storage_root_credential_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/current_metastore#storage_root_credential_id DataDatabricksCurrentMetastore#storage_root_credential_id}
   */
   readonly storageRootCredentialId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/current_metastore#storage_root_credential_name DataDatabricksCurrentMetastore#storage_root_credential_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/current_metastore#storage_root_credential_name DataDatabricksCurrentMetastore#storage_root_credential_name}
   */
   readonly storageRootCredentialName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/current_metastore#updated_at DataDatabricksCurrentMetastore#updated_at}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/current_metastore#updated_at DataDatabricksCurrentMetastore#updated_at}
   */
   readonly updatedAt?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/current_metastore#updated_by DataDatabricksCurrentMetastore#updated_by}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/current_metastore#updated_by DataDatabricksCurrentMetastore#updated_by}
   */
   readonly updatedBy?: string;
 }
@@ -117,6 +125,7 @@ export function dataDatabricksCurrentMetastoreMetastoreInfoToTerraform(struct?: 
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
+    clean_room_secure_connect_enablement: cdktn.stringToTerraform(struct!.cleanRoomSecureConnectEnablement),
     cloud: cdktn.stringToTerraform(struct!.cloud),
     created_at: cdktn.numberToTerraform(struct!.createdAt),
     created_by: cdktn.stringToTerraform(struct!.createdBy),
@@ -124,6 +133,7 @@ export function dataDatabricksCurrentMetastoreMetastoreInfoToTerraform(struct?: 
     delta_sharing_organization_name: cdktn.stringToTerraform(struct!.deltaSharingOrganizationName),
     delta_sharing_recipient_token_lifetime_in_seconds: cdktn.numberToTerraform(struct!.deltaSharingRecipientTokenLifetimeInSeconds),
     delta_sharing_scope: cdktn.stringToTerraform(struct!.deltaSharingScope),
+    delta_sharing_secure_connect_enablement: cdktn.stringToTerraform(struct!.deltaSharingSecureConnectEnablement),
     external_access_enabled: cdktn.booleanToTerraform(struct!.externalAccessEnabled),
     global_metastore_id: cdktn.stringToTerraform(struct!.globalMetastoreId),
     metastore_id: cdktn.stringToTerraform(struct!.metastoreId),
@@ -146,6 +156,12 @@ export function dataDatabricksCurrentMetastoreMetastoreInfoToHclTerraform(struct
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   const attrs = {
+    clean_room_secure_connect_enablement: {
+      value: cdktn.stringToHclTerraform(struct!.cleanRoomSecureConnectEnablement),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
     cloud: {
       value: cdktn.stringToHclTerraform(struct!.cloud),
       isBlock: false,
@@ -184,6 +200,12 @@ export function dataDatabricksCurrentMetastoreMetastoreInfoToHclTerraform(struct
     },
     delta_sharing_scope: {
       value: cdktn.stringToHclTerraform(struct!.deltaSharingScope),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    delta_sharing_secure_connect_enablement: {
+      value: cdktn.stringToHclTerraform(struct!.deltaSharingSecureConnectEnablement),
       isBlock: false,
       type: "simple",
       storageClassType: "string",
@@ -280,6 +302,10 @@ export class DataDatabricksCurrentMetastoreMetastoreInfoOutputReference extends 
   public get internalValue(): DataDatabricksCurrentMetastoreMetastoreInfo | undefined {
     let hasAnyValues = this.isEmptyObject;
     const internalValueResult: any = {};
+    if (this._cleanRoomSecureConnectEnablement !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.cleanRoomSecureConnectEnablement = this._cleanRoomSecureConnectEnablement;
+    }
     if (this._cloud !== undefined) {
       hasAnyValues = true;
       internalValueResult.cloud = this._cloud;
@@ -307,6 +333,10 @@ export class DataDatabricksCurrentMetastoreMetastoreInfoOutputReference extends 
     if (this._deltaSharingScope !== undefined) {
       hasAnyValues = true;
       internalValueResult.deltaSharingScope = this._deltaSharingScope;
+    }
+    if (this._deltaSharingSecureConnectEnablement !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.deltaSharingSecureConnectEnablement = this._deltaSharingSecureConnectEnablement;
     }
     if (this._externalAccessEnabled !== undefined) {
       hasAnyValues = true;
@@ -362,6 +392,7 @@ export class DataDatabricksCurrentMetastoreMetastoreInfoOutputReference extends 
   public set internalValue(value: DataDatabricksCurrentMetastoreMetastoreInfo | undefined) {
     if (value === undefined) {
       this.isEmptyObject = false;
+      this._cleanRoomSecureConnectEnablement = undefined;
       this._cloud = undefined;
       this._createdAt = undefined;
       this._createdBy = undefined;
@@ -369,6 +400,7 @@ export class DataDatabricksCurrentMetastoreMetastoreInfoOutputReference extends 
       this._deltaSharingOrganizationName = undefined;
       this._deltaSharingRecipientTokenLifetimeInSeconds = undefined;
       this._deltaSharingScope = undefined;
+      this._deltaSharingSecureConnectEnablement = undefined;
       this._externalAccessEnabled = undefined;
       this._globalMetastoreId = undefined;
       this._metastoreId = undefined;
@@ -384,6 +416,7 @@ export class DataDatabricksCurrentMetastoreMetastoreInfoOutputReference extends 
     }
     else {
       this.isEmptyObject = Object.keys(value).length === 0;
+      this._cleanRoomSecureConnectEnablement = value.cleanRoomSecureConnectEnablement;
       this._cloud = value.cloud;
       this._createdAt = value.createdAt;
       this._createdBy = value.createdBy;
@@ -391,6 +424,7 @@ export class DataDatabricksCurrentMetastoreMetastoreInfoOutputReference extends 
       this._deltaSharingOrganizationName = value.deltaSharingOrganizationName;
       this._deltaSharingRecipientTokenLifetimeInSeconds = value.deltaSharingRecipientTokenLifetimeInSeconds;
       this._deltaSharingScope = value.deltaSharingScope;
+      this._deltaSharingSecureConnectEnablement = value.deltaSharingSecureConnectEnablement;
       this._externalAccessEnabled = value.externalAccessEnabled;
       this._globalMetastoreId = value.globalMetastoreId;
       this._metastoreId = value.metastoreId;
@@ -404,6 +438,22 @@ export class DataDatabricksCurrentMetastoreMetastoreInfoOutputReference extends 
       this._updatedAt = value.updatedAt;
       this._updatedBy = value.updatedBy;
     }
+  }
+
+  // clean_room_secure_connect_enablement - computed: false, optional: true, required: false
+  private _cleanRoomSecureConnectEnablement?: string; 
+  public get cleanRoomSecureConnectEnablement() {
+    return this.getStringAttribute('clean_room_secure_connect_enablement');
+  }
+  public set cleanRoomSecureConnectEnablement(value: string) {
+    this._cleanRoomSecureConnectEnablement = value;
+  }
+  public resetCleanRoomSecureConnectEnablement() {
+    this._cleanRoomSecureConnectEnablement = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get cleanRoomSecureConnectEnablementInput() {
+    return this._cleanRoomSecureConnectEnablement;
   }
 
   // cloud - computed: false, optional: true, required: false
@@ -516,6 +566,22 @@ export class DataDatabricksCurrentMetastoreMetastoreInfoOutputReference extends 
   // Temporarily expose input value. Use with caution.
   public get deltaSharingScopeInput() {
     return this._deltaSharingScope;
+  }
+
+  // delta_sharing_secure_connect_enablement - computed: false, optional: true, required: false
+  private _deltaSharingSecureConnectEnablement?: string; 
+  public get deltaSharingSecureConnectEnablement() {
+    return this.getStringAttribute('delta_sharing_secure_connect_enablement');
+  }
+  public set deltaSharingSecureConnectEnablement(value: string) {
+    this._deltaSharingSecureConnectEnablement = value;
+  }
+  public resetDeltaSharingSecureConnectEnablement() {
+    this._deltaSharingSecureConnectEnablement = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get deltaSharingSecureConnectEnablementInput() {
+    return this._deltaSharingSecureConnectEnablement;
   }
 
   // external_access_enabled - computed: false, optional: true, required: false
@@ -712,7 +778,7 @@ export class DataDatabricksCurrentMetastoreMetastoreInfoOutputReference extends 
 }
 export interface DataDatabricksCurrentMetastoreProviderConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/current_metastore#workspace_id DataDatabricksCurrentMetastore#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/current_metastore#workspace_id DataDatabricksCurrentMetastore#workspace_id}
   */
   readonly workspaceId?: string;
 }
@@ -796,7 +862,7 @@ export class DataDatabricksCurrentMetastoreProviderConfigOutputReference extends
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/current_metastore databricks_current_metastore}
+* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/current_metastore databricks_current_metastore}
 */
 export class DataDatabricksCurrentMetastore extends cdktn.TerraformDataSource {
 
@@ -812,7 +878,7 @@ export class DataDatabricksCurrentMetastore extends cdktn.TerraformDataSource {
   * Generates CDKTN code for importing a DataDatabricksCurrentMetastore resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataDatabricksCurrentMetastore to import
-  * @param importFromId The id of the existing DataDatabricksCurrentMetastore that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/current_metastore#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataDatabricksCurrentMetastore that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/current_metastore#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataDatabricksCurrentMetastore to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -824,7 +890,7 @@ export class DataDatabricksCurrentMetastore extends cdktn.TerraformDataSource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/current_metastore databricks_current_metastore} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/current_metastore databricks_current_metastore} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -835,7 +901,7 @@ export class DataDatabricksCurrentMetastore extends cdktn.TerraformDataSource {
       terraformResourceType: 'databricks_current_metastore',
       terraformGeneratorMetadata: {
         providerName: 'databricks',
-        providerVersion: '1.147.1',
+        providerVersion: '1.148.0',
         providerVersionConstraint: '~> 1.0'
       },
       provider: config.provider,
