@@ -4,7 +4,7 @@
 
 ### LakewatchDatasource <a name="LakewatchDatasource" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource"></a>
 
-Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource databricks_lakewatch_datasource}.
+Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource databricks_lakewatch_datasource}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.Initializer"></a>
 
@@ -77,7 +77,9 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.moveTo">moveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
 | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.moveToId">moveToId</a></code> | Moves this resource to the resource corresponding to "id". |
 | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.putAutoloader">putAutoloader</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.putEventRecoveryQueue">putEventRecoveryQueue</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.putExistingTable">putExistingTable</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.putHealthChecks">putHealthChecks</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.putParsers">putParsers</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.putProviderConfig">putProviderConfig</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.putSchedule">putSchedule</a></code> | *No description.* |
@@ -86,7 +88,9 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.resetAutoloader">resetAutoloader</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.resetComputeMode">resetComputeMode</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.resetDescription">resetDescription</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.resetEventRecoveryQueue">resetEventRecoveryQueue</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.resetExistingTable">resetExistingTable</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.resetHealthChecks">resetHealthChecks</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.resetParsers">resetParsers</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.resetProviderConfig">resetProviderConfig</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.resetRunAsPrincipal">resetRunAsPrincipal</a></code> | *No description.* |
@@ -449,6 +453,18 @@ public putAutoloader(value: LakewatchDatasourceAutoloader): void
 
 ---
 
+##### `putEventRecoveryQueue` <a name="putEventRecoveryQueue" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.putEventRecoveryQueue"></a>
+
+```typescript
+public putEventRecoveryQueue(value: LakewatchDatasourceEventRecoveryQueue): void
+```
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.putEventRecoveryQueue.parameter.value"></a>
+
+- *Type:* <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueue">LakewatchDatasourceEventRecoveryQueue</a>
+
+---
+
 ##### `putExistingTable` <a name="putExistingTable" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.putExistingTable"></a>
 
 ```typescript
@@ -458,6 +474,18 @@ public putExistingTable(value: LakewatchDatasourceExistingTable): void
 ###### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.putExistingTable.parameter.value"></a>
 
 - *Type:* <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceExistingTable">LakewatchDatasourceExistingTable</a>
+
+---
+
+##### `putHealthChecks` <a name="putHealthChecks" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.putHealthChecks"></a>
+
+```typescript
+public putHealthChecks(value: LakewatchDatasourceHealthChecks): void
+```
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.putHealthChecks.parameter.value"></a>
+
+- *Type:* <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecks">LakewatchDatasourceHealthChecks</a>
 
 ---
 
@@ -533,10 +561,22 @@ public resetComputeMode(): void
 public resetDescription(): void
 ```
 
+##### `resetEventRecoveryQueue` <a name="resetEventRecoveryQueue" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.resetEventRecoveryQueue"></a>
+
+```typescript
+public resetEventRecoveryQueue(): void
+```
+
 ##### `resetExistingTable` <a name="resetExistingTable" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.resetExistingTable"></a>
 
 ```typescript
 public resetExistingTable(): void
+```
+
+##### `resetHealthChecks` <a name="resetHealthChecks" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.resetHealthChecks"></a>
+
+```typescript
+public resetHealthChecks(): void
 ```
 
 ##### `resetParsers` <a name="resetParsers" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.resetParsers"></a>
@@ -672,7 +712,7 @@ The construct id used in the generated config for the LakewatchDatasource to imp
 
 The id of the existing LakewatchDatasource that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -709,10 +749,14 @@ Refer to the {@link https://registry.terraform.io/providers/databricks/databrick
 | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.property.datasourceId">datasourceId</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.property.effectiveCatalogName">effectiveCatalogName</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.property.effectiveDatasourceName">effectiveDatasourceName</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.property.effectiveEventRecoveryQueue">effectiveEventRecoveryQueue</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference">LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.property.effectiveHealthChecks">effectiveHealthChecks</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference">LakewatchDatasourceEffectiveHealthChecksOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.property.effectiveRunAsPrincipal">effectiveRunAsPrincipal</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.property.effectiveSchemaName">effectiveSchemaName</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.property.etag">etag</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.property.eventRecoveryQueue">eventRecoveryQueue</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference">LakewatchDatasourceEventRecoveryQueueOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.property.existingTable">existingTable</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceExistingTableOutputReference">LakewatchDatasourceExistingTableOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.property.healthChecks">healthChecks</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference">LakewatchDatasourceHealthChecksOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.property.name">name</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.property.owner">owner</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceOwnerOutputReference">LakewatchDatasourceOwnerOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.property.parsers">parsers</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceParsersList">LakewatchDatasourceParsersList</a></code> | *No description.* |
@@ -729,7 +773,9 @@ Refer to the {@link https://registry.terraform.io/providers/databricks/databrick
 | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.property.computeModeInput">computeModeInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.property.datasourceNameInput">datasourceNameInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.property.descriptionInput">descriptionInput</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.property.eventRecoveryQueueInput">eventRecoveryQueueInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueue">LakewatchDatasourceEventRecoveryQueue</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.property.existingTableInput">existingTableInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceExistingTable">LakewatchDatasourceExistingTable</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.property.healthChecksInput">healthChecksInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecks">LakewatchDatasourceHealthChecks</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.property.parsersInput">parsersInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceParsers">LakewatchDatasourceParsers</a>[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.property.providerConfigInput">providerConfigInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceProviderConfig">LakewatchDatasourceProviderConfig</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.property.runAsPrincipalInput">runAsPrincipalInput</a></code> | <code>string</code> | *No description.* |
@@ -960,6 +1006,26 @@ public readonly effectiveDatasourceName: string;
 
 ---
 
+##### `effectiveEventRecoveryQueue`<sup>Required</sup> <a name="effectiveEventRecoveryQueue" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.property.effectiveEventRecoveryQueue"></a>
+
+```typescript
+public readonly effectiveEventRecoveryQueue: LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference;
+```
+
+- *Type:* <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference">LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference</a>
+
+---
+
+##### `effectiveHealthChecks`<sup>Required</sup> <a name="effectiveHealthChecks" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.property.effectiveHealthChecks"></a>
+
+```typescript
+public readonly effectiveHealthChecks: LakewatchDatasourceEffectiveHealthChecksOutputReference;
+```
+
+- *Type:* <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference">LakewatchDatasourceEffectiveHealthChecksOutputReference</a>
+
+---
+
 ##### `effectiveRunAsPrincipal`<sup>Required</sup> <a name="effectiveRunAsPrincipal" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.property.effectiveRunAsPrincipal"></a>
 
 ```typescript
@@ -990,6 +1056,16 @@ public readonly etag: string;
 
 ---
 
+##### `eventRecoveryQueue`<sup>Required</sup> <a name="eventRecoveryQueue" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.property.eventRecoveryQueue"></a>
+
+```typescript
+public readonly eventRecoveryQueue: LakewatchDatasourceEventRecoveryQueueOutputReference;
+```
+
+- *Type:* <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference">LakewatchDatasourceEventRecoveryQueueOutputReference</a>
+
+---
+
 ##### `existingTable`<sup>Required</sup> <a name="existingTable" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.property.existingTable"></a>
 
 ```typescript
@@ -997,6 +1073,16 @@ public readonly existingTable: LakewatchDatasourceExistingTableOutputReference;
 ```
 
 - *Type:* <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceExistingTableOutputReference">LakewatchDatasourceExistingTableOutputReference</a>
+
+---
+
+##### `healthChecks`<sup>Required</sup> <a name="healthChecks" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.property.healthChecks"></a>
+
+```typescript
+public readonly healthChecks: LakewatchDatasourceHealthChecksOutputReference;
+```
+
+- *Type:* <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference">LakewatchDatasourceHealthChecksOutputReference</a>
 
 ---
 
@@ -1160,6 +1246,16 @@ public readonly descriptionInput: string;
 
 ---
 
+##### `eventRecoveryQueueInput`<sup>Optional</sup> <a name="eventRecoveryQueueInput" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.property.eventRecoveryQueueInput"></a>
+
+```typescript
+public readonly eventRecoveryQueueInput: IResolvable | LakewatchDatasourceEventRecoveryQueue;
+```
+
+- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueue">LakewatchDatasourceEventRecoveryQueue</a>
+
+---
+
 ##### `existingTableInput`<sup>Optional</sup> <a name="existingTableInput" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.property.existingTableInput"></a>
 
 ```typescript
@@ -1167,6 +1263,16 @@ public readonly existingTableInput: IResolvable | LakewatchDatasourceExistingTab
 ```
 
 - *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceExistingTable">LakewatchDatasourceExistingTable</a>
+
+---
+
+##### `healthChecksInput`<sup>Optional</sup> <a name="healthChecksInput" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasource.property.healthChecksInput"></a>
+
+```typescript
+public readonly healthChecksInput: IResolvable | LakewatchDatasourceHealthChecks;
+```
+
+- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecks">LakewatchDatasourceHealthChecks</a>
 
 ---
 
@@ -1354,16 +1460,16 @@ const lakewatchDatasourceAutoloader: lakewatchDatasource.LakewatchDatasourceAuto
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloader.property.format">format</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#format LakewatchDatasource#format}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloader.property.location">location</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#location LakewatchDatasource#location}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloader.property.rawTable">rawTable</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderRawTable">LakewatchDatasourceAutoloaderRawTable</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#raw_table LakewatchDatasource#raw_table}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloader.property.awsSecretScope">awsSecretScope</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#aws_secret_scope LakewatchDatasource#aws_secret_scope}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloader.property.envelope">envelope</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelope">LakewatchDatasourceAutoloaderEnvelope</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#envelope LakewatchDatasource#envelope}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloader.property.formatOptions">formatOptions</a></code> | <code>{[ key: string ]: string}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#format_options LakewatchDatasource#format_options}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloader.property.includeExistingFiles">includeExistingFiles</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#include_existing_files LakewatchDatasource#include_existing_files}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloader.property.overridePartitionColumns">overridePartitionColumns</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#override_partition_columns LakewatchDatasource#override_partition_columns}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloader.property.queueUrl">queueUrl</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#queue_url LakewatchDatasource#queue_url}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloader.property.serviceCredentials">serviceCredentials</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#service_credentials LakewatchDatasource#service_credentials}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloader.property.format">format</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#format LakewatchDatasource#format}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloader.property.location">location</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#location LakewatchDatasource#location}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloader.property.rawTable">rawTable</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderRawTable">LakewatchDatasourceAutoloaderRawTable</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#raw_table LakewatchDatasource#raw_table}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloader.property.awsSecretScope">awsSecretScope</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#aws_secret_scope LakewatchDatasource#aws_secret_scope}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloader.property.envelope">envelope</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelope">LakewatchDatasourceAutoloaderEnvelope</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#envelope LakewatchDatasource#envelope}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloader.property.formatOptions">formatOptions</a></code> | <code>{[ key: string ]: string}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#format_options LakewatchDatasource#format_options}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloader.property.includeExistingFiles">includeExistingFiles</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#include_existing_files LakewatchDatasource#include_existing_files}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloader.property.overridePartitionColumns">overridePartitionColumns</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#override_partition_columns LakewatchDatasource#override_partition_columns}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloader.property.queueUrl">queueUrl</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#queue_url LakewatchDatasource#queue_url}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloader.property.serviceCredentials">serviceCredentials</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#service_credentials LakewatchDatasource#service_credentials}. |
 
 ---
 
@@ -1375,7 +1481,7 @@ public readonly format: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#format LakewatchDatasource#format}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#format LakewatchDatasource#format}.
 
 ---
 
@@ -1387,7 +1493,7 @@ public readonly location: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#location LakewatchDatasource#location}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#location LakewatchDatasource#location}.
 
 ---
 
@@ -1399,7 +1505,7 @@ public readonly rawTable: LakewatchDatasourceAutoloaderRawTable;
 
 - *Type:* <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderRawTable">LakewatchDatasourceAutoloaderRawTable</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#raw_table LakewatchDatasource#raw_table}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#raw_table LakewatchDatasource#raw_table}.
 
 ---
 
@@ -1411,7 +1517,7 @@ public readonly awsSecretScope: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#aws_secret_scope LakewatchDatasource#aws_secret_scope}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#aws_secret_scope LakewatchDatasource#aws_secret_scope}.
 
 ---
 
@@ -1423,7 +1529,7 @@ public readonly envelope: LakewatchDatasourceAutoloaderEnvelope;
 
 - *Type:* <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelope">LakewatchDatasourceAutoloaderEnvelope</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#envelope LakewatchDatasource#envelope}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#envelope LakewatchDatasource#envelope}.
 
 ---
 
@@ -1435,7 +1541,7 @@ public readonly formatOptions: {[ key: string ]: string};
 
 - *Type:* {[ key: string ]: string}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#format_options LakewatchDatasource#format_options}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#format_options LakewatchDatasource#format_options}.
 
 ---
 
@@ -1447,7 +1553,7 @@ public readonly includeExistingFiles: boolean | IResolvable;
 
 - *Type:* boolean | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#include_existing_files LakewatchDatasource#include_existing_files}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#include_existing_files LakewatchDatasource#include_existing_files}.
 
 ---
 
@@ -1459,7 +1565,7 @@ public readonly overridePartitionColumns: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#override_partition_columns LakewatchDatasource#override_partition_columns}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#override_partition_columns LakewatchDatasource#override_partition_columns}.
 
 ---
 
@@ -1471,7 +1577,7 @@ public readonly queueUrl: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#queue_url LakewatchDatasource#queue_url}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#queue_url LakewatchDatasource#queue_url}.
 
 ---
 
@@ -1483,7 +1589,7 @@ public readonly serviceCredentials: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#service_credentials LakewatchDatasource#service_credentials}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#service_credentials LakewatchDatasource#service_credentials}.
 
 ---
 
@@ -1501,9 +1607,9 @@ const lakewatchDatasourceAutoloaderEffectiveRawTable: lakewatchDatasource.Lakewa
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEffectiveRawTable.property.tableName">tableName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#table_name LakewatchDatasource#table_name}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEffectiveRawTable.property.catalogName">catalogName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#catalog_name LakewatchDatasource#catalog_name}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEffectiveRawTable.property.schemaName">schemaName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#schema_name LakewatchDatasource#schema_name}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEffectiveRawTable.property.tableName">tableName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#table_name LakewatchDatasource#table_name}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEffectiveRawTable.property.catalogName">catalogName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#catalog_name LakewatchDatasource#catalog_name}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEffectiveRawTable.property.schemaName">schemaName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#schema_name LakewatchDatasource#schema_name}. |
 
 ---
 
@@ -1515,7 +1621,7 @@ public readonly tableName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#table_name LakewatchDatasource#table_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#table_name LakewatchDatasource#table_name}.
 
 ---
 
@@ -1527,7 +1633,7 @@ public readonly catalogName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#catalog_name LakewatchDatasource#catalog_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#catalog_name LakewatchDatasource#catalog_name}.
 
 ---
 
@@ -1539,7 +1645,7 @@ public readonly schemaName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#schema_name LakewatchDatasource#schema_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#schema_name LakewatchDatasource#schema_name}.
 
 ---
 
@@ -1557,9 +1663,9 @@ const lakewatchDatasourceAutoloaderEnvelope: lakewatchDatasource.LakewatchDataso
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelope.property.cloudWatchLogs">cloudWatchLogs</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCloudWatchLogs">LakewatchDatasourceAutoloaderEnvelopeCloudWatchLogs</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#cloud_watch_logs LakewatchDatasource#cloud_watch_logs}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelope.property.cribl">cribl</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCribl">LakewatchDatasourceAutoloaderEnvelopeCribl</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#cribl LakewatchDatasource#cribl}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelope.property.jsonArray">jsonArray</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeJsonArray">LakewatchDatasourceAutoloaderEnvelopeJsonArray</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#json_array LakewatchDatasource#json_array}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelope.property.cloudWatchLogs">cloudWatchLogs</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCloudWatchLogs">LakewatchDatasourceAutoloaderEnvelopeCloudWatchLogs</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#cloud_watch_logs LakewatchDatasource#cloud_watch_logs}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelope.property.cribl">cribl</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCribl">LakewatchDatasourceAutoloaderEnvelopeCribl</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#cribl LakewatchDatasource#cribl}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelope.property.jsonArray">jsonArray</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeJsonArray">LakewatchDatasourceAutoloaderEnvelopeJsonArray</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#json_array LakewatchDatasource#json_array}. |
 
 ---
 
@@ -1571,7 +1677,7 @@ public readonly cloudWatchLogs: LakewatchDatasourceAutoloaderEnvelopeCloudWatchL
 
 - *Type:* <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCloudWatchLogs">LakewatchDatasourceAutoloaderEnvelopeCloudWatchLogs</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#cloud_watch_logs LakewatchDatasource#cloud_watch_logs}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#cloud_watch_logs LakewatchDatasource#cloud_watch_logs}.
 
 ---
 
@@ -1583,7 +1689,7 @@ public readonly cribl: LakewatchDatasourceAutoloaderEnvelopeCribl;
 
 - *Type:* <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCribl">LakewatchDatasourceAutoloaderEnvelopeCribl</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#cribl LakewatchDatasource#cribl}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#cribl LakewatchDatasource#cribl}.
 
 ---
 
@@ -1595,7 +1701,7 @@ public readonly jsonArray: LakewatchDatasourceAutoloaderEnvelopeJsonArray;
 
 - *Type:* <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeJsonArray">LakewatchDatasourceAutoloaderEnvelopeJsonArray</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#json_array LakewatchDatasource#json_array}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#json_array LakewatchDatasource#json_array}.
 
 ---
 
@@ -1613,7 +1719,7 @@ const lakewatchDatasourceAutoloaderEnvelopeCloudWatchLogs: lakewatchDatasource.L
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCloudWatchLogs.property.headerRetention">headerRetention</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#header_retention LakewatchDatasource#header_retention}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCloudWatchLogs.property.headerRetention">headerRetention</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#header_retention LakewatchDatasource#header_retention}. |
 
 ---
 
@@ -1625,7 +1731,7 @@ public readonly headerRetention: boolean | IResolvable;
 
 - *Type:* boolean | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#header_retention LakewatchDatasource#header_retention}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#header_retention LakewatchDatasource#header_retention}.
 
 ---
 
@@ -1643,8 +1749,8 @@ const lakewatchDatasourceAutoloaderEnvelopeCribl: lakewatchDatasource.LakewatchD
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCribl.property.inputFormat">inputFormat</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCriblInputFormat">LakewatchDatasourceAutoloaderEnvelopeCriblInputFormat</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#input_format LakewatchDatasource#input_format}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCribl.property.headerRetention">headerRetention</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#header_retention LakewatchDatasource#header_retention}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCribl.property.inputFormat">inputFormat</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCriblInputFormat">LakewatchDatasourceAutoloaderEnvelopeCriblInputFormat</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#input_format LakewatchDatasource#input_format}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCribl.property.headerRetention">headerRetention</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#header_retention LakewatchDatasource#header_retention}. |
 
 ---
 
@@ -1656,7 +1762,7 @@ public readonly inputFormat: LakewatchDatasourceAutoloaderEnvelopeCriblInputForm
 
 - *Type:* <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCriblInputFormat">LakewatchDatasourceAutoloaderEnvelopeCriblInputFormat</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#input_format LakewatchDatasource#input_format}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#input_format LakewatchDatasource#input_format}.
 
 ---
 
@@ -1668,7 +1774,7 @@ public readonly headerRetention: boolean | IResolvable;
 
 - *Type:* boolean | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#header_retention LakewatchDatasource#header_retention}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#header_retention LakewatchDatasource#header_retention}.
 
 ---
 
@@ -1686,10 +1792,10 @@ const lakewatchDatasourceAutoloaderEnvelopeCriblInputFormat: lakewatchDatasource
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCriblInputFormat.property.csv">csv</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCriblInputFormatCsv">LakewatchDatasourceAutoloaderEnvelopeCriblInputFormatCsv</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#csv LakewatchDatasource#csv}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCriblInputFormat.property.jsonObject">jsonObject</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCriblInputFormatJsonObject">LakewatchDatasourceAutoloaderEnvelopeCriblInputFormatJsonObject</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#json_object LakewatchDatasource#json_object}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCriblInputFormat.property.jsonString">jsonString</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCriblInputFormatJsonString">LakewatchDatasourceAutoloaderEnvelopeCriblInputFormatJsonString</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#json_string LakewatchDatasource#json_string}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCriblInputFormat.property.xml">xml</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCriblInputFormatXml">LakewatchDatasourceAutoloaderEnvelopeCriblInputFormatXml</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#xml LakewatchDatasource#xml}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCriblInputFormat.property.csv">csv</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCriblInputFormatCsv">LakewatchDatasourceAutoloaderEnvelopeCriblInputFormatCsv</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#csv LakewatchDatasource#csv}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCriblInputFormat.property.jsonObject">jsonObject</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCriblInputFormatJsonObject">LakewatchDatasourceAutoloaderEnvelopeCriblInputFormatJsonObject</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#json_object LakewatchDatasource#json_object}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCriblInputFormat.property.jsonString">jsonString</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCriblInputFormatJsonString">LakewatchDatasourceAutoloaderEnvelopeCriblInputFormatJsonString</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#json_string LakewatchDatasource#json_string}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCriblInputFormat.property.xml">xml</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCriblInputFormatXml">LakewatchDatasourceAutoloaderEnvelopeCriblInputFormatXml</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#xml LakewatchDatasource#xml}. |
 
 ---
 
@@ -1701,7 +1807,7 @@ public readonly csv: LakewatchDatasourceAutoloaderEnvelopeCriblInputFormatCsv;
 
 - *Type:* <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCriblInputFormatCsv">LakewatchDatasourceAutoloaderEnvelopeCriblInputFormatCsv</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#csv LakewatchDatasource#csv}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#csv LakewatchDatasource#csv}.
 
 ---
 
@@ -1713,7 +1819,7 @@ public readonly jsonObject: LakewatchDatasourceAutoloaderEnvelopeCriblInputForma
 
 - *Type:* <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCriblInputFormatJsonObject">LakewatchDatasourceAutoloaderEnvelopeCriblInputFormatJsonObject</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#json_object LakewatchDatasource#json_object}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#json_object LakewatchDatasource#json_object}.
 
 ---
 
@@ -1725,7 +1831,7 @@ public readonly jsonString: LakewatchDatasourceAutoloaderEnvelopeCriblInputForma
 
 - *Type:* <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCriblInputFormatJsonString">LakewatchDatasourceAutoloaderEnvelopeCriblInputFormatJsonString</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#json_string LakewatchDatasource#json_string}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#json_string LakewatchDatasource#json_string}.
 
 ---
 
@@ -1737,7 +1843,7 @@ public readonly xml: LakewatchDatasourceAutoloaderEnvelopeCriblInputFormatXml;
 
 - *Type:* <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCriblInputFormatXml">LakewatchDatasourceAutoloaderEnvelopeCriblInputFormatXml</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#xml LakewatchDatasource#xml}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#xml LakewatchDatasource#xml}.
 
 ---
 
@@ -1755,7 +1861,7 @@ const lakewatchDatasourceAutoloaderEnvelopeCriblInputFormatCsv: lakewatchDatasou
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCriblInputFormatCsv.property.options">options</a></code> | <code>{[ key: string ]: string}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#options LakewatchDatasource#options}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCriblInputFormatCsv.property.options">options</a></code> | <code>{[ key: string ]: string}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#options LakewatchDatasource#options}. |
 
 ---
 
@@ -1767,7 +1873,7 @@ public readonly options: {[ key: string ]: string};
 
 - *Type:* {[ key: string ]: string}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#options LakewatchDatasource#options}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#options LakewatchDatasource#options}.
 
 ---
 
@@ -1807,7 +1913,7 @@ const lakewatchDatasourceAutoloaderEnvelopeCriblInputFormatXml: lakewatchDatasou
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCriblInputFormatXml.property.options">options</a></code> | <code>{[ key: string ]: string}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#options LakewatchDatasource#options}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeCriblInputFormatXml.property.options">options</a></code> | <code>{[ key: string ]: string}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#options LakewatchDatasource#options}. |
 
 ---
 
@@ -1819,7 +1925,7 @@ public readonly options: {[ key: string ]: string};
 
 - *Type:* {[ key: string ]: string}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#options LakewatchDatasource#options}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#options LakewatchDatasource#options}.
 
 ---
 
@@ -1837,7 +1943,7 @@ const lakewatchDatasourceAutoloaderEnvelopeJsonArray: lakewatchDatasource.Lakewa
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeJsonArray.property.path">path</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#path LakewatchDatasource#path}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderEnvelopeJsonArray.property.path">path</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#path LakewatchDatasource#path}. |
 
 ---
 
@@ -1849,7 +1955,7 @@ public readonly path: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#path LakewatchDatasource#path}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#path LakewatchDatasource#path}.
 
 ---
 
@@ -1867,9 +1973,9 @@ const lakewatchDatasourceAutoloaderRawTable: lakewatchDatasource.LakewatchDataso
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderRawTable.property.tableName">tableName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#table_name LakewatchDatasource#table_name}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderRawTable.property.catalogName">catalogName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#catalog_name LakewatchDatasource#catalog_name}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderRawTable.property.schemaName">schemaName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#schema_name LakewatchDatasource#schema_name}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderRawTable.property.tableName">tableName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#table_name LakewatchDatasource#table_name}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderRawTable.property.catalogName">catalogName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#catalog_name LakewatchDatasource#catalog_name}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloaderRawTable.property.schemaName">schemaName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#schema_name LakewatchDatasource#schema_name}. |
 
 ---
 
@@ -1881,7 +1987,7 @@ public readonly tableName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#table_name LakewatchDatasource#table_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#table_name LakewatchDatasource#table_name}.
 
 ---
 
@@ -1893,7 +1999,7 @@ public readonly catalogName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#catalog_name LakewatchDatasource#catalog_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#catalog_name LakewatchDatasource#catalog_name}.
 
 ---
 
@@ -1905,7 +2011,7 @@ public readonly schemaName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#schema_name LakewatchDatasource#schema_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#schema_name LakewatchDatasource#schema_name}.
 
 ---
 
@@ -1930,20 +2036,22 @@ const lakewatchDatasourceConfig: lakewatchDatasource.LakewatchDatasourceConfig =
 | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceConfig.property.catalogName">catalogName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#catalog_name LakewatchDatasource#catalog_name}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceConfig.property.datasourceName">datasourceName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#datasource_name LakewatchDatasource#datasource_name}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceConfig.property.schedule">schedule</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceSchedule">LakewatchDatasourceSchedule</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#schedule LakewatchDatasource#schedule}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceConfig.property.schemaName">schemaName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#schema_name LakewatchDatasource#schema_name}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceConfig.property.annotations">annotations</a></code> | <code>{[ key: string ]: string}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#annotations LakewatchDatasource#annotations}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceConfig.property.autoloader">autoloader</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloader">LakewatchDatasourceAutoloader</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#autoloader LakewatchDatasource#autoloader}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceConfig.property.computeMode">computeMode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#compute_mode LakewatchDatasource#compute_mode}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceConfig.property.description">description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#description LakewatchDatasource#description}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceConfig.property.existingTable">existingTable</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceExistingTable">LakewatchDatasourceExistingTable</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#existing_table LakewatchDatasource#existing_table}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceConfig.property.parsers">parsers</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceParsers">LakewatchDatasourceParsers</a>[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#parsers LakewatchDatasource#parsers}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceConfig.property.providerConfig">providerConfig</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceProviderConfig">LakewatchDatasourceProviderConfig</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#provider_config LakewatchDatasource#provider_config}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceConfig.property.runAsPrincipal">runAsPrincipal</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#run_as_principal LakewatchDatasource#run_as_principal}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceConfig.property.unityCatalogConnection">unityCatalogConnection</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceUnityCatalogConnection">LakewatchDatasourceUnityCatalogConnection</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#unity_catalog_connection LakewatchDatasource#unity_catalog_connection}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceConfig.property.warehouseId">warehouseId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#warehouse_id LakewatchDatasource#warehouse_id}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceConfig.property.catalogName">catalogName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#catalog_name LakewatchDatasource#catalog_name}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceConfig.property.datasourceName">datasourceName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#datasource_name LakewatchDatasource#datasource_name}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceConfig.property.schedule">schedule</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceSchedule">LakewatchDatasourceSchedule</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#schedule LakewatchDatasource#schedule}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceConfig.property.schemaName">schemaName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#schema_name LakewatchDatasource#schema_name}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceConfig.property.annotations">annotations</a></code> | <code>{[ key: string ]: string}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#annotations LakewatchDatasource#annotations}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceConfig.property.autoloader">autoloader</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloader">LakewatchDatasourceAutoloader</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#autoloader LakewatchDatasource#autoloader}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceConfig.property.computeMode">computeMode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#compute_mode LakewatchDatasource#compute_mode}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceConfig.property.description">description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#description LakewatchDatasource#description}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceConfig.property.eventRecoveryQueue">eventRecoveryQueue</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueue">LakewatchDatasourceEventRecoveryQueue</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#event_recovery_queue LakewatchDatasource#event_recovery_queue}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceConfig.property.existingTable">existingTable</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceExistingTable">LakewatchDatasourceExistingTable</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#existing_table LakewatchDatasource#existing_table}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceConfig.property.healthChecks">healthChecks</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecks">LakewatchDatasourceHealthChecks</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#health_checks LakewatchDatasource#health_checks}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceConfig.property.parsers">parsers</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceParsers">LakewatchDatasourceParsers</a>[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#parsers LakewatchDatasource#parsers}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceConfig.property.providerConfig">providerConfig</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceProviderConfig">LakewatchDatasourceProviderConfig</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#provider_config LakewatchDatasource#provider_config}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceConfig.property.runAsPrincipal">runAsPrincipal</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#run_as_principal LakewatchDatasource#run_as_principal}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceConfig.property.unityCatalogConnection">unityCatalogConnection</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceUnityCatalogConnection">LakewatchDatasourceUnityCatalogConnection</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#unity_catalog_connection LakewatchDatasource#unity_catalog_connection}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceConfig.property.warehouseId">warehouseId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#warehouse_id LakewatchDatasource#warehouse_id}. |
 
 ---
 
@@ -2025,7 +2133,7 @@ public readonly catalogName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#catalog_name LakewatchDatasource#catalog_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#catalog_name LakewatchDatasource#catalog_name}.
 
 ---
 
@@ -2037,7 +2145,7 @@ public readonly datasourceName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#datasource_name LakewatchDatasource#datasource_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#datasource_name LakewatchDatasource#datasource_name}.
 
 ---
 
@@ -2049,7 +2157,7 @@ public readonly schedule: LakewatchDatasourceSchedule;
 
 - *Type:* <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceSchedule">LakewatchDatasourceSchedule</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#schedule LakewatchDatasource#schedule}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#schedule LakewatchDatasource#schedule}.
 
 ---
 
@@ -2061,7 +2169,7 @@ public readonly schemaName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#schema_name LakewatchDatasource#schema_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#schema_name LakewatchDatasource#schema_name}.
 
 ---
 
@@ -2073,7 +2181,7 @@ public readonly annotations: {[ key: string ]: string};
 
 - *Type:* {[ key: string ]: string}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#annotations LakewatchDatasource#annotations}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#annotations LakewatchDatasource#annotations}.
 
 ---
 
@@ -2085,7 +2193,7 @@ public readonly autoloader: LakewatchDatasourceAutoloader;
 
 - *Type:* <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceAutoloader">LakewatchDatasourceAutoloader</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#autoloader LakewatchDatasource#autoloader}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#autoloader LakewatchDatasource#autoloader}.
 
 ---
 
@@ -2097,7 +2205,7 @@ public readonly computeMode: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#compute_mode LakewatchDatasource#compute_mode}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#compute_mode LakewatchDatasource#compute_mode}.
 
 ---
 
@@ -2109,7 +2217,19 @@ public readonly description: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#description LakewatchDatasource#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#description LakewatchDatasource#description}.
+
+---
+
+##### `eventRecoveryQueue`<sup>Optional</sup> <a name="eventRecoveryQueue" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceConfig.property.eventRecoveryQueue"></a>
+
+```typescript
+public readonly eventRecoveryQueue: LakewatchDatasourceEventRecoveryQueue;
+```
+
+- *Type:* <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueue">LakewatchDatasourceEventRecoveryQueue</a>
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#event_recovery_queue LakewatchDatasource#event_recovery_queue}.
 
 ---
 
@@ -2121,7 +2241,19 @@ public readonly existingTable: LakewatchDatasourceExistingTable;
 
 - *Type:* <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceExistingTable">LakewatchDatasourceExistingTable</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#existing_table LakewatchDatasource#existing_table}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#existing_table LakewatchDatasource#existing_table}.
+
+---
+
+##### `healthChecks`<sup>Optional</sup> <a name="healthChecks" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceConfig.property.healthChecks"></a>
+
+```typescript
+public readonly healthChecks: LakewatchDatasourceHealthChecks;
+```
+
+- *Type:* <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecks">LakewatchDatasourceHealthChecks</a>
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#health_checks LakewatchDatasource#health_checks}.
 
 ---
 
@@ -2133,7 +2265,7 @@ public readonly parsers: IResolvable | LakewatchDatasourceParsers[];
 
 - *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceParsers">LakewatchDatasourceParsers</a>[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#parsers LakewatchDatasource#parsers}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#parsers LakewatchDatasource#parsers}.
 
 ---
 
@@ -2145,7 +2277,7 @@ public readonly providerConfig: LakewatchDatasourceProviderConfig;
 
 - *Type:* <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceProviderConfig">LakewatchDatasourceProviderConfig</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#provider_config LakewatchDatasource#provider_config}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#provider_config LakewatchDatasource#provider_config}.
 
 ---
 
@@ -2157,7 +2289,7 @@ public readonly runAsPrincipal: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#run_as_principal LakewatchDatasource#run_as_principal}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#run_as_principal LakewatchDatasource#run_as_principal}.
 
 ---
 
@@ -2169,7 +2301,7 @@ public readonly unityCatalogConnection: LakewatchDatasourceUnityCatalogConnectio
 
 - *Type:* <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceUnityCatalogConnection">LakewatchDatasourceUnityCatalogConnection</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#unity_catalog_connection LakewatchDatasource#unity_catalog_connection}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#unity_catalog_connection LakewatchDatasource#unity_catalog_connection}.
 
 ---
 
@@ -2181,7 +2313,7 @@ public readonly warehouseId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#warehouse_id LakewatchDatasource#warehouse_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#warehouse_id LakewatchDatasource#warehouse_id}.
 
 ---
 
@@ -2199,10 +2331,10 @@ const lakewatchDatasourceCreatedBy: lakewatchDatasource.LakewatchDatasourceCreat
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceCreatedBy.property.displayName">displayName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#display_name LakewatchDatasource#display_name}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceCreatedBy.property.email">email</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#email LakewatchDatasource#email}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceCreatedBy.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#id LakewatchDatasource#id}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceCreatedBy.property.principalType">principalType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#principal_type LakewatchDatasource#principal_type}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceCreatedBy.property.displayName">displayName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#display_name LakewatchDatasource#display_name}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceCreatedBy.property.email">email</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#email LakewatchDatasource#email}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceCreatedBy.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#id LakewatchDatasource#id}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceCreatedBy.property.principalType">principalType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#principal_type LakewatchDatasource#principal_type}. |
 
 ---
 
@@ -2214,7 +2346,7 @@ public readonly displayName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#display_name LakewatchDatasource#display_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#display_name LakewatchDatasource#display_name}.
 
 ---
 
@@ -2226,7 +2358,7 @@ public readonly email: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#email LakewatchDatasource#email}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#email LakewatchDatasource#email}.
 
 ---
 
@@ -2238,7 +2370,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#id LakewatchDatasource#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#id LakewatchDatasource#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2253,7 +2385,126 @@ public readonly principalType: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#principal_type LakewatchDatasource#principal_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#principal_type LakewatchDatasource#principal_type}.
+
+---
+
+### LakewatchDatasourceEffectiveEventRecoveryQueue <a name="LakewatchDatasourceEffectiveEventRecoveryQueue" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueue"></a>
+
+#### Initializer <a name="Initializer" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueue.Initializer"></a>
+
+```typescript
+import { lakewatchDatasource } from '@cdktn/provider-databricks'
+
+const lakewatchDatasourceEffectiveEventRecoveryQueue: lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueue = { ... }
+```
+
+
+### LakewatchDatasourceEffectiveEventRecoveryQueueTable <a name="LakewatchDatasourceEffectiveEventRecoveryQueueTable" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTable"></a>
+
+#### Initializer <a name="Initializer" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTable.Initializer"></a>
+
+```typescript
+import { lakewatchDatasource } from '@cdktn/provider-databricks'
+
+const lakewatchDatasourceEffectiveEventRecoveryQueueTable: lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTable = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTable.property.tableName">tableName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#table_name LakewatchDatasource#table_name}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTable.property.catalogName">catalogName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#catalog_name LakewatchDatasource#catalog_name}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTable.property.schemaName">schemaName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#schema_name LakewatchDatasource#schema_name}. |
+
+---
+
+##### `tableName`<sup>Required</sup> <a name="tableName" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTable.property.tableName"></a>
+
+```typescript
+public readonly tableName: string;
+```
+
+- *Type:* string
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#table_name LakewatchDatasource#table_name}.
+
+---
+
+##### `catalogName`<sup>Optional</sup> <a name="catalogName" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTable.property.catalogName"></a>
+
+```typescript
+public readonly catalogName: string;
+```
+
+- *Type:* string
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#catalog_name LakewatchDatasource#catalog_name}.
+
+---
+
+##### `schemaName`<sup>Optional</sup> <a name="schemaName" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTable.property.schemaName"></a>
+
+```typescript
+public readonly schemaName: string;
+```
+
+- *Type:* string
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#schema_name LakewatchDatasource#schema_name}.
+
+---
+
+### LakewatchDatasourceEffectiveHealthChecks <a name="LakewatchDatasourceEffectiveHealthChecks" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecks"></a>
+
+#### Initializer <a name="Initializer" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecks.Initializer"></a>
+
+```typescript
+import { lakewatchDatasource } from '@cdktn/provider-databricks'
+
+const lakewatchDatasourceEffectiveHealthChecks: lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecks = { ... }
+```
+
+
+### LakewatchDatasourceEffectiveHealthChecksNoDataCheck <a name="LakewatchDatasourceEffectiveHealthChecksNoDataCheck" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheck"></a>
+
+#### Initializer <a name="Initializer" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheck.Initializer"></a>
+
+```typescript
+import { lakewatchDatasource } from '@cdktn/provider-databricks'
+
+const lakewatchDatasourceEffectiveHealthChecksNoDataCheck: lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheck = { ... }
+```
+
+
+### LakewatchDatasourceEventRecoveryQueue <a name="LakewatchDatasourceEventRecoveryQueue" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueue"></a>
+
+#### Initializer <a name="Initializer" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueue.Initializer"></a>
+
+```typescript
+import { lakewatchDatasource } from '@cdktn/provider-databricks'
+
+const lakewatchDatasourceEventRecoveryQueue: lakewatchDatasource.LakewatchDatasourceEventRecoveryQueue = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueue.property.enabled">enabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#enabled LakewatchDatasource#enabled}. |
+
+---
+
+##### `enabled`<sup>Optional</sup> <a name="enabled" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueue.property.enabled"></a>
+
+```typescript
+public readonly enabled: boolean | IResolvable;
+```
+
+- *Type:* boolean | cdktn.IResolvable
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#enabled LakewatchDatasource#enabled}.
 
 ---
 
@@ -2271,10 +2522,10 @@ const lakewatchDatasourceExistingTable: lakewatchDatasource.LakewatchDatasourceE
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceExistingTable.property.name">name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#name LakewatchDatasource#name}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceExistingTable.property.catalog">catalog</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#catalog LakewatchDatasource#catalog}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceExistingTable.property.includeExistingRows">includeExistingRows</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#include_existing_rows LakewatchDatasource#include_existing_rows}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceExistingTable.property.schema">schema</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#schema LakewatchDatasource#schema}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceExistingTable.property.name">name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#name LakewatchDatasource#name}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceExistingTable.property.catalog">catalog</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#catalog LakewatchDatasource#catalog}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceExistingTable.property.includeExistingRows">includeExistingRows</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#include_existing_rows LakewatchDatasource#include_existing_rows}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceExistingTable.property.schema">schema</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#schema LakewatchDatasource#schema}. |
 
 ---
 
@@ -2286,7 +2537,7 @@ public readonly name: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#name LakewatchDatasource#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#name LakewatchDatasource#name}.
 
 ---
 
@@ -2298,7 +2549,7 @@ public readonly catalog: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#catalog LakewatchDatasource#catalog}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#catalog LakewatchDatasource#catalog}.
 
 ---
 
@@ -2310,7 +2561,7 @@ public readonly includeExistingRows: boolean | IResolvable;
 
 - *Type:* boolean | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#include_existing_rows LakewatchDatasource#include_existing_rows}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#include_existing_rows LakewatchDatasource#include_existing_rows}.
 
 ---
 
@@ -2322,7 +2573,80 @@ public readonly schema: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#schema LakewatchDatasource#schema}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#schema LakewatchDatasource#schema}.
+
+---
+
+### LakewatchDatasourceHealthChecks <a name="LakewatchDatasourceHealthChecks" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecks"></a>
+
+#### Initializer <a name="Initializer" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecks.Initializer"></a>
+
+```typescript
+import { lakewatchDatasource } from '@cdktn/provider-databricks'
+
+const lakewatchDatasourceHealthChecks: lakewatchDatasource.LakewatchDatasourceHealthChecks = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecks.property.noDataCheck">noDataCheck</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheck">LakewatchDatasourceHealthChecksNoDataCheck</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#no_data_check LakewatchDatasource#no_data_check}. |
+
+---
+
+##### `noDataCheck`<sup>Optional</sup> <a name="noDataCheck" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecks.property.noDataCheck"></a>
+
+```typescript
+public readonly noDataCheck: LakewatchDatasourceHealthChecksNoDataCheck;
+```
+
+- *Type:* <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheck">LakewatchDatasourceHealthChecksNoDataCheck</a>
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#no_data_check LakewatchDatasource#no_data_check}.
+
+---
+
+### LakewatchDatasourceHealthChecksNoDataCheck <a name="LakewatchDatasourceHealthChecksNoDataCheck" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheck"></a>
+
+#### Initializer <a name="Initializer" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheck.Initializer"></a>
+
+```typescript
+import { lakewatchDatasource } from '@cdktn/provider-databricks'
+
+const lakewatchDatasourceHealthChecksNoDataCheck: lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheck = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheck.property.enabled">enabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#enabled LakewatchDatasource#enabled}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheck.property.threshold">threshold</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#threshold LakewatchDatasource#threshold}. |
+
+---
+
+##### `enabled`<sup>Optional</sup> <a name="enabled" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheck.property.enabled"></a>
+
+```typescript
+public readonly enabled: boolean | IResolvable;
+```
+
+- *Type:* boolean | cdktn.IResolvable
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#enabled LakewatchDatasource#enabled}.
+
+---
+
+##### `threshold`<sup>Optional</sup> <a name="threshold" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheck.property.threshold"></a>
+
+```typescript
+public readonly threshold: string;
+```
+
+- *Type:* string
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#threshold LakewatchDatasource#threshold}.
 
 ---
 
@@ -2340,10 +2664,10 @@ const lakewatchDatasourceOwner: lakewatchDatasource.LakewatchDatasourceOwner = {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceOwner.property.displayName">displayName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#display_name LakewatchDatasource#display_name}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceOwner.property.email">email</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#email LakewatchDatasource#email}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceOwner.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#id LakewatchDatasource#id}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceOwner.property.principalType">principalType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#principal_type LakewatchDatasource#principal_type}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceOwner.property.displayName">displayName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#display_name LakewatchDatasource#display_name}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceOwner.property.email">email</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#email LakewatchDatasource#email}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceOwner.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#id LakewatchDatasource#id}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceOwner.property.principalType">principalType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#principal_type LakewatchDatasource#principal_type}. |
 
 ---
 
@@ -2355,7 +2679,7 @@ public readonly displayName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#display_name LakewatchDatasource#display_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#display_name LakewatchDatasource#display_name}.
 
 ---
 
@@ -2367,7 +2691,7 @@ public readonly email: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#email LakewatchDatasource#email}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#email LakewatchDatasource#email}.
 
 ---
 
@@ -2379,7 +2703,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#id LakewatchDatasource#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#id LakewatchDatasource#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2394,7 +2718,7 @@ public readonly principalType: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#principal_type LakewatchDatasource#principal_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#principal_type LakewatchDatasource#principal_type}.
 
 ---
 
@@ -2412,9 +2736,9 @@ const lakewatchDatasourceParsers: lakewatchDatasource.LakewatchDatasourceParsers
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceParsers.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#id LakewatchDatasource#id}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceParsers.property.version">version</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#version LakewatchDatasource#version}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceParsers.property.targetTable">targetTable</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceParsersTargetTable">LakewatchDatasourceParsersTargetTable</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#target_table LakewatchDatasource#target_table}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceParsers.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#id LakewatchDatasource#id}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceParsers.property.version">version</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#version LakewatchDatasource#version}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceParsers.property.targetTable">targetTable</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceParsersTargetTable">LakewatchDatasourceParsersTargetTable</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#target_table LakewatchDatasource#target_table}. |
 
 ---
 
@@ -2426,7 +2750,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#id LakewatchDatasource#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#id LakewatchDatasource#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2441,7 +2765,7 @@ public readonly version: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#version LakewatchDatasource#version}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#version LakewatchDatasource#version}.
 
 ---
 
@@ -2453,7 +2777,7 @@ public readonly targetTable: LakewatchDatasourceParsersTargetTable;
 
 - *Type:* <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceParsersTargetTable">LakewatchDatasourceParsersTargetTable</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#target_table LakewatchDatasource#target_table}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#target_table LakewatchDatasource#target_table}.
 
 ---
 
@@ -2471,9 +2795,9 @@ const lakewatchDatasourceParsersEffectiveTargetTable: lakewatchDatasource.Lakewa
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceParsersEffectiveTargetTable.property.tableName">tableName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#table_name LakewatchDatasource#table_name}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceParsersEffectiveTargetTable.property.catalogName">catalogName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#catalog_name LakewatchDatasource#catalog_name}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceParsersEffectiveTargetTable.property.schemaName">schemaName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#schema_name LakewatchDatasource#schema_name}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceParsersEffectiveTargetTable.property.tableName">tableName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#table_name LakewatchDatasource#table_name}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceParsersEffectiveTargetTable.property.catalogName">catalogName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#catalog_name LakewatchDatasource#catalog_name}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceParsersEffectiveTargetTable.property.schemaName">schemaName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#schema_name LakewatchDatasource#schema_name}. |
 
 ---
 
@@ -2485,7 +2809,7 @@ public readonly tableName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#table_name LakewatchDatasource#table_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#table_name LakewatchDatasource#table_name}.
 
 ---
 
@@ -2497,7 +2821,7 @@ public readonly catalogName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#catalog_name LakewatchDatasource#catalog_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#catalog_name LakewatchDatasource#catalog_name}.
 
 ---
 
@@ -2509,7 +2833,7 @@ public readonly schemaName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#schema_name LakewatchDatasource#schema_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#schema_name LakewatchDatasource#schema_name}.
 
 ---
 
@@ -2527,9 +2851,9 @@ const lakewatchDatasourceParsersTargetTable: lakewatchDatasource.LakewatchDataso
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceParsersTargetTable.property.tableName">tableName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#table_name LakewatchDatasource#table_name}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceParsersTargetTable.property.catalogName">catalogName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#catalog_name LakewatchDatasource#catalog_name}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceParsersTargetTable.property.schemaName">schemaName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#schema_name LakewatchDatasource#schema_name}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceParsersTargetTable.property.tableName">tableName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#table_name LakewatchDatasource#table_name}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceParsersTargetTable.property.catalogName">catalogName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#catalog_name LakewatchDatasource#catalog_name}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceParsersTargetTable.property.schemaName">schemaName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#schema_name LakewatchDatasource#schema_name}. |
 
 ---
 
@@ -2541,7 +2865,7 @@ public readonly tableName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#table_name LakewatchDatasource#table_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#table_name LakewatchDatasource#table_name}.
 
 ---
 
@@ -2553,7 +2877,7 @@ public readonly catalogName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#catalog_name LakewatchDatasource#catalog_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#catalog_name LakewatchDatasource#catalog_name}.
 
 ---
 
@@ -2565,7 +2889,7 @@ public readonly schemaName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#schema_name LakewatchDatasource#schema_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#schema_name LakewatchDatasource#schema_name}.
 
 ---
 
@@ -2583,7 +2907,7 @@ const lakewatchDatasourceProviderConfig: lakewatchDatasource.LakewatchDatasource
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceProviderConfig.property.workspaceId">workspaceId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#workspace_id LakewatchDatasource#workspace_id}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceProviderConfig.property.workspaceId">workspaceId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#workspace_id LakewatchDatasource#workspace_id}. |
 
 ---
 
@@ -2595,7 +2919,7 @@ public readonly workspaceId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#workspace_id LakewatchDatasource#workspace_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#workspace_id LakewatchDatasource#workspace_id}.
 
 ---
 
@@ -2613,12 +2937,12 @@ const lakewatchDatasourceSchedule: lakewatchDatasource.LakewatchDatasourceSchedu
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceSchedule.property.atLeastEvery">atLeastEvery</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#at_least_every LakewatchDatasource#at_least_every}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceSchedule.property.computeGroup">computeGroup</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#compute_group LakewatchDatasource#compute_group}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceSchedule.property.continuous">continuous</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#continuous LakewatchDatasource#continuous}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceSchedule.property.cronExpression">cronExpression</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#cron_expression LakewatchDatasource#cron_expression}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceSchedule.property.enabled">enabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#enabled LakewatchDatasource#enabled}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceSchedule.property.fileArrival">fileArrival</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceScheduleFileArrival">LakewatchDatasourceScheduleFileArrival</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#file_arrival LakewatchDatasource#file_arrival}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceSchedule.property.atLeastEvery">atLeastEvery</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#at_least_every LakewatchDatasource#at_least_every}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceSchedule.property.computeGroup">computeGroup</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#compute_group LakewatchDatasource#compute_group}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceSchedule.property.continuous">continuous</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#continuous LakewatchDatasource#continuous}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceSchedule.property.cronExpression">cronExpression</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#cron_expression LakewatchDatasource#cron_expression}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceSchedule.property.enabled">enabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#enabled LakewatchDatasource#enabled}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceSchedule.property.fileArrival">fileArrival</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceScheduleFileArrival">LakewatchDatasourceScheduleFileArrival</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#file_arrival LakewatchDatasource#file_arrival}. |
 
 ---
 
@@ -2630,7 +2954,7 @@ public readonly atLeastEvery: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#at_least_every LakewatchDatasource#at_least_every}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#at_least_every LakewatchDatasource#at_least_every}.
 
 ---
 
@@ -2642,7 +2966,7 @@ public readonly computeGroup: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#compute_group LakewatchDatasource#compute_group}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#compute_group LakewatchDatasource#compute_group}.
 
 ---
 
@@ -2654,7 +2978,7 @@ public readonly continuous: boolean | IResolvable;
 
 - *Type:* boolean | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#continuous LakewatchDatasource#continuous}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#continuous LakewatchDatasource#continuous}.
 
 ---
 
@@ -2666,7 +2990,7 @@ public readonly cronExpression: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#cron_expression LakewatchDatasource#cron_expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#cron_expression LakewatchDatasource#cron_expression}.
 
 ---
 
@@ -2678,7 +3002,7 @@ public readonly enabled: boolean | IResolvable;
 
 - *Type:* boolean | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#enabled LakewatchDatasource#enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#enabled LakewatchDatasource#enabled}.
 
 ---
 
@@ -2690,7 +3014,7 @@ public readonly fileArrival: LakewatchDatasourceScheduleFileArrival;
 
 - *Type:* <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceScheduleFileArrival">LakewatchDatasourceScheduleFileArrival</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#file_arrival LakewatchDatasource#file_arrival}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#file_arrival LakewatchDatasource#file_arrival}.
 
 ---
 
@@ -2708,8 +3032,8 @@ const lakewatchDatasourceScheduleFileArrival: lakewatchDatasource.LakewatchDatas
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceScheduleFileArrival.property.minTimeBetweenTriggers">minTimeBetweenTriggers</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#min_time_between_triggers LakewatchDatasource#min_time_between_triggers}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceScheduleFileArrival.property.waitAfterLastChange">waitAfterLastChange</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#wait_after_last_change LakewatchDatasource#wait_after_last_change}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceScheduleFileArrival.property.minTimeBetweenTriggers">minTimeBetweenTriggers</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#min_time_between_triggers LakewatchDatasource#min_time_between_triggers}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceScheduleFileArrival.property.waitAfterLastChange">waitAfterLastChange</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#wait_after_last_change LakewatchDatasource#wait_after_last_change}. |
 
 ---
 
@@ -2721,7 +3045,7 @@ public readonly minTimeBetweenTriggers: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#min_time_between_triggers LakewatchDatasource#min_time_between_triggers}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#min_time_between_triggers LakewatchDatasource#min_time_between_triggers}.
 
 ---
 
@@ -2733,7 +3057,7 @@ public readonly waitAfterLastChange: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#wait_after_last_change LakewatchDatasource#wait_after_last_change}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#wait_after_last_change LakewatchDatasource#wait_after_last_change}.
 
 ---
 
@@ -2784,10 +3108,10 @@ const lakewatchDatasourceUnityCatalogConnection: lakewatchDatasource.LakewatchDa
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceUnityCatalogConnection.property.connectionName">connectionName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#connection_name LakewatchDatasource#connection_name}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceUnityCatalogConnection.property.configuration">configuration</a></code> | <code>{[ key: string ]: string}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#configuration LakewatchDatasource#configuration}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceUnityCatalogConnection.property.ingestHistoricalData">ingestHistoricalData</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#ingest_historical_data LakewatchDatasource#ingest_historical_data}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceUnityCatalogConnection.property.startTime">startTime</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#start_time LakewatchDatasource#start_time}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceUnityCatalogConnection.property.connectionName">connectionName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#connection_name LakewatchDatasource#connection_name}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceUnityCatalogConnection.property.configuration">configuration</a></code> | <code>{[ key: string ]: string}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#configuration LakewatchDatasource#configuration}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceUnityCatalogConnection.property.ingestHistoricalData">ingestHistoricalData</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#ingest_historical_data LakewatchDatasource#ingest_historical_data}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceUnityCatalogConnection.property.startTime">startTime</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#start_time LakewatchDatasource#start_time}. |
 
 ---
 
@@ -2799,7 +3123,7 @@ public readonly connectionName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#connection_name LakewatchDatasource#connection_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#connection_name LakewatchDatasource#connection_name}.
 
 ---
 
@@ -2811,7 +3135,7 @@ public readonly configuration: {[ key: string ]: string};
 
 - *Type:* {[ key: string ]: string}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#configuration LakewatchDatasource#configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#configuration LakewatchDatasource#configuration}.
 
 ---
 
@@ -2823,7 +3147,7 @@ public readonly ingestHistoricalData: boolean | IResolvable;
 
 - *Type:* boolean | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#ingest_historical_data LakewatchDatasource#ingest_historical_data}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#ingest_historical_data LakewatchDatasource#ingest_historical_data}.
 
 ---
 
@@ -2835,7 +3159,7 @@ public readonly startTime: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#start_time LakewatchDatasource#start_time}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#start_time LakewatchDatasource#start_time}.
 
 ---
 
@@ -2853,10 +3177,10 @@ const lakewatchDatasourceUpdatedBy: lakewatchDatasource.LakewatchDatasourceUpdat
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceUpdatedBy.property.displayName">displayName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#display_name LakewatchDatasource#display_name}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceUpdatedBy.property.email">email</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#email LakewatchDatasource#email}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceUpdatedBy.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#id LakewatchDatasource#id}. |
-| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceUpdatedBy.property.principalType">principalType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#principal_type LakewatchDatasource#principal_type}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceUpdatedBy.property.displayName">displayName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#display_name LakewatchDatasource#display_name}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceUpdatedBy.property.email">email</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#email LakewatchDatasource#email}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceUpdatedBy.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#id LakewatchDatasource#id}. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceUpdatedBy.property.principalType">principalType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#principal_type LakewatchDatasource#principal_type}. |
 
 ---
 
@@ -2868,7 +3192,7 @@ public readonly displayName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#display_name LakewatchDatasource#display_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#display_name LakewatchDatasource#display_name}.
 
 ---
 
@@ -2880,7 +3204,7 @@ public readonly email: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#email LakewatchDatasource#email}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#email LakewatchDatasource#email}.
 
 ---
 
@@ -2892,7 +3216,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#id LakewatchDatasource#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#id LakewatchDatasource#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2907,7 +3231,7 @@ public readonly principalType: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#principal_type LakewatchDatasource#principal_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#principal_type LakewatchDatasource#principal_type}.
 
 ---
 
@@ -7217,6 +7541,1415 @@ public readonly internalValue: LakewatchDatasourceCreatedBy;
 ---
 
 
+### LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference <a name="LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.Initializer"></a>
+
+```typescript
+import { lakewatchDatasource } from '@cdktn/provider-databricks'
+
+new lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference(terraformResource: IInterpolatingParent, terraformAttribute: string)
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
+
+---
+
+##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.Initializer.parameter.terraformResource"></a>
+
+- *Type:* cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
+
+---
+
+##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.computeFqn"></a>
+
+```typescript
+public computeFqn(): string
+```
+
+##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.getAnyMapAttribute"></a>
+
+```typescript
+public getAnyMapAttribute(terraformAttribute: string): {[ key: string ]: any}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.getBooleanAttribute"></a>
+
+```typescript
+public getBooleanAttribute(terraformAttribute: string): IResolvable
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.getBooleanMapAttribute"></a>
+
+```typescript
+public getBooleanMapAttribute(terraformAttribute: string): {[ key: string ]: boolean}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.getListAttribute"></a>
+
+```typescript
+public getListAttribute(terraformAttribute: string): string[]
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.getListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.getNumberAttribute"></a>
+
+```typescript
+public getNumberAttribute(terraformAttribute: string): number
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.getNumberListAttribute"></a>
+
+```typescript
+public getNumberListAttribute(terraformAttribute: string): number[]
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.getNumberMapAttribute"></a>
+
+```typescript
+public getNumberMapAttribute(terraformAttribute: string): {[ key: string ]: number}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.getStringAttribute"></a>
+
+```typescript
+public getStringAttribute(terraformAttribute: string): string
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.getStringMapAttribute"></a>
+
+```typescript
+public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: string}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.interpolationForAttribute"></a>
+
+```typescript
+public interpolationForAttribute(property: string): IResolvable
+```
+
+###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.interpolationForAttribute.parameter.property"></a>
+
+- *Type:* string
+
+---
+
+##### `resolve` <a name="resolve" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.resolve"></a>
+
+```typescript
+public resolve(_context: IResolveContext): any
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.resolve.parameter._context"></a>
+
+- *Type:* cdktn.IResolveContext
+
+---
+
+##### `toString` <a name="toString" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.toString"></a>
+
+```typescript
+public toString(): string
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.property.enabled">enabled</a></code> | <code>cdktn.IResolvable</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.property.table">table</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference">LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.property.internalValue">internalValue</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueue">LakewatchDatasourceEffectiveEventRecoveryQueue</a></code> | *No description.* |
+
+---
+
+##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.property.creationStack"></a>
+
+```typescript
+public readonly creationStack: string[];
+```
+
+- *Type:* string[]
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.property.fqn"></a>
+
+```typescript
+public readonly fqn: string;
+```
+
+- *Type:* string
+
+---
+
+##### `enabled`<sup>Required</sup> <a name="enabled" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.property.enabled"></a>
+
+```typescript
+public readonly enabled: IResolvable;
+```
+
+- *Type:* cdktn.IResolvable
+
+---
+
+##### `table`<sup>Required</sup> <a name="table" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.property.table"></a>
+
+```typescript
+public readonly table: LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference;
+```
+
+- *Type:* <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference">LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference</a>
+
+---
+
+##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference.property.internalValue"></a>
+
+```typescript
+public readonly internalValue: LakewatchDatasourceEffectiveEventRecoveryQueue;
+```
+
+- *Type:* <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueue">LakewatchDatasourceEffectiveEventRecoveryQueue</a>
+
+---
+
+
+### LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference <a name="LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.Initializer"></a>
+
+```typescript
+import { lakewatchDatasource } from '@cdktn/provider-databricks'
+
+new lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference(terraformResource: IInterpolatingParent, terraformAttribute: string)
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
+
+---
+
+##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.Initializer.parameter.terraformResource"></a>
+
+- *Type:* cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.resetCatalogName">resetCatalogName</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.resetSchemaName">resetSchemaName</a></code> | *No description.* |
+
+---
+
+##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.computeFqn"></a>
+
+```typescript
+public computeFqn(): string
+```
+
+##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.getAnyMapAttribute"></a>
+
+```typescript
+public getAnyMapAttribute(terraformAttribute: string): {[ key: string ]: any}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.getBooleanAttribute"></a>
+
+```typescript
+public getBooleanAttribute(terraformAttribute: string): IResolvable
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.getBooleanMapAttribute"></a>
+
+```typescript
+public getBooleanMapAttribute(terraformAttribute: string): {[ key: string ]: boolean}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.getListAttribute"></a>
+
+```typescript
+public getListAttribute(terraformAttribute: string): string[]
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.getListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.getNumberAttribute"></a>
+
+```typescript
+public getNumberAttribute(terraformAttribute: string): number
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.getNumberListAttribute"></a>
+
+```typescript
+public getNumberListAttribute(terraformAttribute: string): number[]
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.getNumberMapAttribute"></a>
+
+```typescript
+public getNumberMapAttribute(terraformAttribute: string): {[ key: string ]: number}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.getStringAttribute"></a>
+
+```typescript
+public getStringAttribute(terraformAttribute: string): string
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.getStringMapAttribute"></a>
+
+```typescript
+public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: string}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.interpolationForAttribute"></a>
+
+```typescript
+public interpolationForAttribute(property: string): IResolvable
+```
+
+###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.interpolationForAttribute.parameter.property"></a>
+
+- *Type:* string
+
+---
+
+##### `resolve` <a name="resolve" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.resolve"></a>
+
+```typescript
+public resolve(_context: IResolveContext): any
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.resolve.parameter._context"></a>
+
+- *Type:* cdktn.IResolveContext
+
+---
+
+##### `toString` <a name="toString" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.toString"></a>
+
+```typescript
+public toString(): string
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+##### `resetCatalogName` <a name="resetCatalogName" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.resetCatalogName"></a>
+
+```typescript
+public resetCatalogName(): void
+```
+
+##### `resetSchemaName` <a name="resetSchemaName" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.resetSchemaName"></a>
+
+```typescript
+public resetSchemaName(): void
+```
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.property.catalogNameInput">catalogNameInput</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.property.schemaNameInput">schemaNameInput</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.property.tableNameInput">tableNameInput</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.property.catalogName">catalogName</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.property.schemaName">schemaName</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.property.tableName">tableName</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.property.internalValue">internalValue</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTable">LakewatchDatasourceEffectiveEventRecoveryQueueTable</a></code> | *No description.* |
+
+---
+
+##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.property.creationStack"></a>
+
+```typescript
+public readonly creationStack: string[];
+```
+
+- *Type:* string[]
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.property.fqn"></a>
+
+```typescript
+public readonly fqn: string;
+```
+
+- *Type:* string
+
+---
+
+##### `catalogNameInput`<sup>Optional</sup> <a name="catalogNameInput" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.property.catalogNameInput"></a>
+
+```typescript
+public readonly catalogNameInput: string;
+```
+
+- *Type:* string
+
+---
+
+##### `schemaNameInput`<sup>Optional</sup> <a name="schemaNameInput" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.property.schemaNameInput"></a>
+
+```typescript
+public readonly schemaNameInput: string;
+```
+
+- *Type:* string
+
+---
+
+##### `tableNameInput`<sup>Optional</sup> <a name="tableNameInput" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.property.tableNameInput"></a>
+
+```typescript
+public readonly tableNameInput: string;
+```
+
+- *Type:* string
+
+---
+
+##### `catalogName`<sup>Required</sup> <a name="catalogName" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.property.catalogName"></a>
+
+```typescript
+public readonly catalogName: string;
+```
+
+- *Type:* string
+
+---
+
+##### `schemaName`<sup>Required</sup> <a name="schemaName" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.property.schemaName"></a>
+
+```typescript
+public readonly schemaName: string;
+```
+
+- *Type:* string
+
+---
+
+##### `tableName`<sup>Required</sup> <a name="tableName" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.property.tableName"></a>
+
+```typescript
+public readonly tableName: string;
+```
+
+- *Type:* string
+
+---
+
+##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTableOutputReference.property.internalValue"></a>
+
+```typescript
+public readonly internalValue: LakewatchDatasourceEffectiveEventRecoveryQueueTable;
+```
+
+- *Type:* <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveEventRecoveryQueueTable">LakewatchDatasourceEffectiveEventRecoveryQueueTable</a>
+
+---
+
+
+### LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference <a name="LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.Initializer"></a>
+
+```typescript
+import { lakewatchDatasource } from '@cdktn/provider-databricks'
+
+new lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference(terraformResource: IInterpolatingParent, terraformAttribute: string)
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
+
+---
+
+##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.Initializer.parameter.terraformResource"></a>
+
+- *Type:* cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
+
+---
+
+##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.computeFqn"></a>
+
+```typescript
+public computeFqn(): string
+```
+
+##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.getAnyMapAttribute"></a>
+
+```typescript
+public getAnyMapAttribute(terraformAttribute: string): {[ key: string ]: any}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.getBooleanAttribute"></a>
+
+```typescript
+public getBooleanAttribute(terraformAttribute: string): IResolvable
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.getBooleanMapAttribute"></a>
+
+```typescript
+public getBooleanMapAttribute(terraformAttribute: string): {[ key: string ]: boolean}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.getListAttribute"></a>
+
+```typescript
+public getListAttribute(terraformAttribute: string): string[]
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.getListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.getNumberAttribute"></a>
+
+```typescript
+public getNumberAttribute(terraformAttribute: string): number
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.getNumberListAttribute"></a>
+
+```typescript
+public getNumberListAttribute(terraformAttribute: string): number[]
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.getNumberMapAttribute"></a>
+
+```typescript
+public getNumberMapAttribute(terraformAttribute: string): {[ key: string ]: number}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.getStringAttribute"></a>
+
+```typescript
+public getStringAttribute(terraformAttribute: string): string
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.getStringMapAttribute"></a>
+
+```typescript
+public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: string}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.interpolationForAttribute"></a>
+
+```typescript
+public interpolationForAttribute(property: string): IResolvable
+```
+
+###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.interpolationForAttribute.parameter.property"></a>
+
+- *Type:* string
+
+---
+
+##### `resolve` <a name="resolve" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.resolve"></a>
+
+```typescript
+public resolve(_context: IResolveContext): any
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.resolve.parameter._context"></a>
+
+- *Type:* cdktn.IResolveContext
+
+---
+
+##### `toString` <a name="toString" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.toString"></a>
+
+```typescript
+public toString(): string
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.property.enabled">enabled</a></code> | <code>cdktn.IResolvable</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.property.threshold">threshold</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.property.internalValue">internalValue</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheck">LakewatchDatasourceEffectiveHealthChecksNoDataCheck</a></code> | *No description.* |
+
+---
+
+##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.property.creationStack"></a>
+
+```typescript
+public readonly creationStack: string[];
+```
+
+- *Type:* string[]
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.property.fqn"></a>
+
+```typescript
+public readonly fqn: string;
+```
+
+- *Type:* string
+
+---
+
+##### `enabled`<sup>Required</sup> <a name="enabled" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.property.enabled"></a>
+
+```typescript
+public readonly enabled: IResolvable;
+```
+
+- *Type:* cdktn.IResolvable
+
+---
+
+##### `threshold`<sup>Required</sup> <a name="threshold" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.property.threshold"></a>
+
+```typescript
+public readonly threshold: string;
+```
+
+- *Type:* string
+
+---
+
+##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference.property.internalValue"></a>
+
+```typescript
+public readonly internalValue: LakewatchDatasourceEffectiveHealthChecksNoDataCheck;
+```
+
+- *Type:* <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheck">LakewatchDatasourceEffectiveHealthChecksNoDataCheck</a>
+
+---
+
+
+### LakewatchDatasourceEffectiveHealthChecksOutputReference <a name="LakewatchDatasourceEffectiveHealthChecksOutputReference" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.Initializer"></a>
+
+```typescript
+import { lakewatchDatasource } from '@cdktn/provider-databricks'
+
+new lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference(terraformResource: IInterpolatingParent, terraformAttribute: string)
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
+
+---
+
+##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.Initializer.parameter.terraformResource"></a>
+
+- *Type:* cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
+
+---
+
+##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.computeFqn"></a>
+
+```typescript
+public computeFqn(): string
+```
+
+##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.getAnyMapAttribute"></a>
+
+```typescript
+public getAnyMapAttribute(terraformAttribute: string): {[ key: string ]: any}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.getBooleanAttribute"></a>
+
+```typescript
+public getBooleanAttribute(terraformAttribute: string): IResolvable
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.getBooleanMapAttribute"></a>
+
+```typescript
+public getBooleanMapAttribute(terraformAttribute: string): {[ key: string ]: boolean}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.getListAttribute"></a>
+
+```typescript
+public getListAttribute(terraformAttribute: string): string[]
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.getListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.getNumberAttribute"></a>
+
+```typescript
+public getNumberAttribute(terraformAttribute: string): number
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.getNumberListAttribute"></a>
+
+```typescript
+public getNumberListAttribute(terraformAttribute: string): number[]
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.getNumberMapAttribute"></a>
+
+```typescript
+public getNumberMapAttribute(terraformAttribute: string): {[ key: string ]: number}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.getStringAttribute"></a>
+
+```typescript
+public getStringAttribute(terraformAttribute: string): string
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.getStringMapAttribute"></a>
+
+```typescript
+public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: string}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.interpolationForAttribute"></a>
+
+```typescript
+public interpolationForAttribute(property: string): IResolvable
+```
+
+###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.interpolationForAttribute.parameter.property"></a>
+
+- *Type:* string
+
+---
+
+##### `resolve` <a name="resolve" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.resolve"></a>
+
+```typescript
+public resolve(_context: IResolveContext): any
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.resolve.parameter._context"></a>
+
+- *Type:* cdktn.IResolveContext
+
+---
+
+##### `toString` <a name="toString" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.toString"></a>
+
+```typescript
+public toString(): string
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.property.noDataCheck">noDataCheck</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference">LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.property.internalValue">internalValue</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecks">LakewatchDatasourceEffectiveHealthChecks</a></code> | *No description.* |
+
+---
+
+##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.property.creationStack"></a>
+
+```typescript
+public readonly creationStack: string[];
+```
+
+- *Type:* string[]
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.property.fqn"></a>
+
+```typescript
+public readonly fqn: string;
+```
+
+- *Type:* string
+
+---
+
+##### `noDataCheck`<sup>Required</sup> <a name="noDataCheck" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.property.noDataCheck"></a>
+
+```typescript
+public readonly noDataCheck: LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference;
+```
+
+- *Type:* <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference">LakewatchDatasourceEffectiveHealthChecksNoDataCheckOutputReference</a>
+
+---
+
+##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecksOutputReference.property.internalValue"></a>
+
+```typescript
+public readonly internalValue: LakewatchDatasourceEffectiveHealthChecks;
+```
+
+- *Type:* <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEffectiveHealthChecks">LakewatchDatasourceEffectiveHealthChecks</a>
+
+---
+
+
+### LakewatchDatasourceEventRecoveryQueueOutputReference <a name="LakewatchDatasourceEventRecoveryQueueOutputReference" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.Initializer"></a>
+
+```typescript
+import { lakewatchDatasource } from '@cdktn/provider-databricks'
+
+new lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference(terraformResource: IInterpolatingParent, terraformAttribute: string)
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
+
+---
+
+##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.Initializer.parameter.terraformResource"></a>
+
+- *Type:* cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.resetEnabled">resetEnabled</a></code> | *No description.* |
+
+---
+
+##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.computeFqn"></a>
+
+```typescript
+public computeFqn(): string
+```
+
+##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.getAnyMapAttribute"></a>
+
+```typescript
+public getAnyMapAttribute(terraformAttribute: string): {[ key: string ]: any}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.getBooleanAttribute"></a>
+
+```typescript
+public getBooleanAttribute(terraformAttribute: string): IResolvable
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.getBooleanMapAttribute"></a>
+
+```typescript
+public getBooleanMapAttribute(terraformAttribute: string): {[ key: string ]: boolean}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.getListAttribute"></a>
+
+```typescript
+public getListAttribute(terraformAttribute: string): string[]
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.getListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.getNumberAttribute"></a>
+
+```typescript
+public getNumberAttribute(terraformAttribute: string): number
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.getNumberListAttribute"></a>
+
+```typescript
+public getNumberListAttribute(terraformAttribute: string): number[]
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.getNumberMapAttribute"></a>
+
+```typescript
+public getNumberMapAttribute(terraformAttribute: string): {[ key: string ]: number}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.getStringAttribute"></a>
+
+```typescript
+public getStringAttribute(terraformAttribute: string): string
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.getStringMapAttribute"></a>
+
+```typescript
+public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: string}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.interpolationForAttribute"></a>
+
+```typescript
+public interpolationForAttribute(property: string): IResolvable
+```
+
+###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.interpolationForAttribute.parameter.property"></a>
+
+- *Type:* string
+
+---
+
+##### `resolve` <a name="resolve" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.resolve"></a>
+
+```typescript
+public resolve(_context: IResolveContext): any
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.resolve.parameter._context"></a>
+
+- *Type:* cdktn.IResolveContext
+
+---
+
+##### `toString` <a name="toString" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.toString"></a>
+
+```typescript
+public toString(): string
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+##### `resetEnabled` <a name="resetEnabled" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.resetEnabled"></a>
+
+```typescript
+public resetEnabled(): void
+```
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.property.enabledInput">enabledInput</a></code> | <code>boolean \| cdktn.IResolvable</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.property.enabled">enabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueue">LakewatchDatasourceEventRecoveryQueue</a></code> | *No description.* |
+
+---
+
+##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.property.creationStack"></a>
+
+```typescript
+public readonly creationStack: string[];
+```
+
+- *Type:* string[]
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.property.fqn"></a>
+
+```typescript
+public readonly fqn: string;
+```
+
+- *Type:* string
+
+---
+
+##### `enabledInput`<sup>Optional</sup> <a name="enabledInput" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.property.enabledInput"></a>
+
+```typescript
+public readonly enabledInput: boolean | IResolvable;
+```
+
+- *Type:* boolean | cdktn.IResolvable
+
+---
+
+##### `enabled`<sup>Required</sup> <a name="enabled" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.property.enabled"></a>
+
+```typescript
+public readonly enabled: boolean | IResolvable;
+```
+
+- *Type:* boolean | cdktn.IResolvable
+
+---
+
+##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueueOutputReference.property.internalValue"></a>
+
+```typescript
+public readonly internalValue: IResolvable | LakewatchDatasourceEventRecoveryQueue;
+```
+
+- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceEventRecoveryQueue">LakewatchDatasourceEventRecoveryQueue</a>
+
+---
+
+
 ### LakewatchDatasourceExistingTableOutputReference <a name="LakewatchDatasourceExistingTableOutputReference" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceExistingTableOutputReference"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceExistingTableOutputReference.Initializer"></a>
@@ -7604,6 +9337,604 @@ public readonly internalValue: IResolvable | LakewatchDatasourceExistingTable;
 ```
 
 - *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceExistingTable">LakewatchDatasourceExistingTable</a>
+
+---
+
+
+### LakewatchDatasourceHealthChecksNoDataCheckOutputReference <a name="LakewatchDatasourceHealthChecksNoDataCheckOutputReference" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.Initializer"></a>
+
+```typescript
+import { lakewatchDatasource } from '@cdktn/provider-databricks'
+
+new lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference(terraformResource: IInterpolatingParent, terraformAttribute: string)
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
+
+---
+
+##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.Initializer.parameter.terraformResource"></a>
+
+- *Type:* cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.resetEnabled">resetEnabled</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.resetThreshold">resetThreshold</a></code> | *No description.* |
+
+---
+
+##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.computeFqn"></a>
+
+```typescript
+public computeFqn(): string
+```
+
+##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.getAnyMapAttribute"></a>
+
+```typescript
+public getAnyMapAttribute(terraformAttribute: string): {[ key: string ]: any}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.getBooleanAttribute"></a>
+
+```typescript
+public getBooleanAttribute(terraformAttribute: string): IResolvable
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.getBooleanMapAttribute"></a>
+
+```typescript
+public getBooleanMapAttribute(terraformAttribute: string): {[ key: string ]: boolean}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.getListAttribute"></a>
+
+```typescript
+public getListAttribute(terraformAttribute: string): string[]
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.getListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.getNumberAttribute"></a>
+
+```typescript
+public getNumberAttribute(terraformAttribute: string): number
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.getNumberListAttribute"></a>
+
+```typescript
+public getNumberListAttribute(terraformAttribute: string): number[]
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.getNumberMapAttribute"></a>
+
+```typescript
+public getNumberMapAttribute(terraformAttribute: string): {[ key: string ]: number}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.getStringAttribute"></a>
+
+```typescript
+public getStringAttribute(terraformAttribute: string): string
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.getStringMapAttribute"></a>
+
+```typescript
+public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: string}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.interpolationForAttribute"></a>
+
+```typescript
+public interpolationForAttribute(property: string): IResolvable
+```
+
+###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.interpolationForAttribute.parameter.property"></a>
+
+- *Type:* string
+
+---
+
+##### `resolve` <a name="resolve" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.resolve"></a>
+
+```typescript
+public resolve(_context: IResolveContext): any
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.resolve.parameter._context"></a>
+
+- *Type:* cdktn.IResolveContext
+
+---
+
+##### `toString` <a name="toString" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.toString"></a>
+
+```typescript
+public toString(): string
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+##### `resetEnabled` <a name="resetEnabled" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.resetEnabled"></a>
+
+```typescript
+public resetEnabled(): void
+```
+
+##### `resetThreshold` <a name="resetThreshold" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.resetThreshold"></a>
+
+```typescript
+public resetThreshold(): void
+```
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.property.enabledInput">enabledInput</a></code> | <code>boolean \| cdktn.IResolvable</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.property.thresholdInput">thresholdInput</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.property.enabled">enabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.property.threshold">threshold</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheck">LakewatchDatasourceHealthChecksNoDataCheck</a></code> | *No description.* |
+
+---
+
+##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.property.creationStack"></a>
+
+```typescript
+public readonly creationStack: string[];
+```
+
+- *Type:* string[]
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.property.fqn"></a>
+
+```typescript
+public readonly fqn: string;
+```
+
+- *Type:* string
+
+---
+
+##### `enabledInput`<sup>Optional</sup> <a name="enabledInput" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.property.enabledInput"></a>
+
+```typescript
+public readonly enabledInput: boolean | IResolvable;
+```
+
+- *Type:* boolean | cdktn.IResolvable
+
+---
+
+##### `thresholdInput`<sup>Optional</sup> <a name="thresholdInput" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.property.thresholdInput"></a>
+
+```typescript
+public readonly thresholdInput: string;
+```
+
+- *Type:* string
+
+---
+
+##### `enabled`<sup>Required</sup> <a name="enabled" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.property.enabled"></a>
+
+```typescript
+public readonly enabled: boolean | IResolvable;
+```
+
+- *Type:* boolean | cdktn.IResolvable
+
+---
+
+##### `threshold`<sup>Required</sup> <a name="threshold" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.property.threshold"></a>
+
+```typescript
+public readonly threshold: string;
+```
+
+- *Type:* string
+
+---
+
+##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference.property.internalValue"></a>
+
+```typescript
+public readonly internalValue: IResolvable | LakewatchDatasourceHealthChecksNoDataCheck;
+```
+
+- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheck">LakewatchDatasourceHealthChecksNoDataCheck</a>
+
+---
+
+
+### LakewatchDatasourceHealthChecksOutputReference <a name="LakewatchDatasourceHealthChecksOutputReference" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.Initializer"></a>
+
+```typescript
+import { lakewatchDatasource } from '@cdktn/provider-databricks'
+
+new lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference(terraformResource: IInterpolatingParent, terraformAttribute: string)
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
+
+---
+
+##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.Initializer.parameter.terraformResource"></a>
+
+- *Type:* cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.putNoDataCheck">putNoDataCheck</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.resetNoDataCheck">resetNoDataCheck</a></code> | *No description.* |
+
+---
+
+##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.computeFqn"></a>
+
+```typescript
+public computeFqn(): string
+```
+
+##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.getAnyMapAttribute"></a>
+
+```typescript
+public getAnyMapAttribute(terraformAttribute: string): {[ key: string ]: any}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.getBooleanAttribute"></a>
+
+```typescript
+public getBooleanAttribute(terraformAttribute: string): IResolvable
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.getBooleanMapAttribute"></a>
+
+```typescript
+public getBooleanMapAttribute(terraformAttribute: string): {[ key: string ]: boolean}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.getListAttribute"></a>
+
+```typescript
+public getListAttribute(terraformAttribute: string): string[]
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.getListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.getNumberAttribute"></a>
+
+```typescript
+public getNumberAttribute(terraformAttribute: string): number
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.getNumberListAttribute"></a>
+
+```typescript
+public getNumberListAttribute(terraformAttribute: string): number[]
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.getNumberMapAttribute"></a>
+
+```typescript
+public getNumberMapAttribute(terraformAttribute: string): {[ key: string ]: number}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.getStringAttribute"></a>
+
+```typescript
+public getStringAttribute(terraformAttribute: string): string
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.getStringMapAttribute"></a>
+
+```typescript
+public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: string}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.interpolationForAttribute"></a>
+
+```typescript
+public interpolationForAttribute(property: string): IResolvable
+```
+
+###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.interpolationForAttribute.parameter.property"></a>
+
+- *Type:* string
+
+---
+
+##### `resolve` <a name="resolve" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.resolve"></a>
+
+```typescript
+public resolve(_context: IResolveContext): any
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.resolve.parameter._context"></a>
+
+- *Type:* cdktn.IResolveContext
+
+---
+
+##### `toString` <a name="toString" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.toString"></a>
+
+```typescript
+public toString(): string
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+##### `putNoDataCheck` <a name="putNoDataCheck" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.putNoDataCheck"></a>
+
+```typescript
+public putNoDataCheck(value: LakewatchDatasourceHealthChecksNoDataCheck): void
+```
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.putNoDataCheck.parameter.value"></a>
+
+- *Type:* <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheck">LakewatchDatasourceHealthChecksNoDataCheck</a>
+
+---
+
+##### `resetNoDataCheck` <a name="resetNoDataCheck" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.resetNoDataCheck"></a>
+
+```typescript
+public resetNoDataCheck(): void
+```
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.property.noDataCheck">noDataCheck</a></code> | <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference">LakewatchDatasourceHealthChecksNoDataCheckOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.property.noDataCheckInput">noDataCheckInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheck">LakewatchDatasourceHealthChecksNoDataCheck</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecks">LakewatchDatasourceHealthChecks</a></code> | *No description.* |
+
+---
+
+##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.property.creationStack"></a>
+
+```typescript
+public readonly creationStack: string[];
+```
+
+- *Type:* string[]
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.property.fqn"></a>
+
+```typescript
+public readonly fqn: string;
+```
+
+- *Type:* string
+
+---
+
+##### `noDataCheck`<sup>Required</sup> <a name="noDataCheck" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.property.noDataCheck"></a>
+
+```typescript
+public readonly noDataCheck: LakewatchDatasourceHealthChecksNoDataCheckOutputReference;
+```
+
+- *Type:* <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheckOutputReference">LakewatchDatasourceHealthChecksNoDataCheckOutputReference</a>
+
+---
+
+##### `noDataCheckInput`<sup>Optional</sup> <a name="noDataCheckInput" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.property.noDataCheckInput"></a>
+
+```typescript
+public readonly noDataCheckInput: IResolvable | LakewatchDatasourceHealthChecksNoDataCheck;
+```
+
+- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksNoDataCheck">LakewatchDatasourceHealthChecksNoDataCheck</a>
+
+---
+
+##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecksOutputReference.property.internalValue"></a>
+
+```typescript
+public readonly internalValue: IResolvable | LakewatchDatasourceHealthChecks;
+```
+
+- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-databricks.lakewatchDatasource.LakewatchDatasourceHealthChecks">LakewatchDatasourceHealthChecks</a>
 
 ---
 

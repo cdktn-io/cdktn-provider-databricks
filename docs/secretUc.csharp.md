@@ -4,7 +4,7 @@
 
 ### SecretUc <a name="SecretUc" id="@cdktn/provider-databricks.secretUc.SecretUc"></a>
 
-Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/secret_uc databricks_secret_uc}.
+Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/secret_uc databricks_secret_uc}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.secretUc.SecretUc.Initializer"></a>
 
@@ -565,7 +565,7 @@ The construct id used in the generated config for the SecretUc to import.
 
 The id of the existing SecretUc that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/secret_uc#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/secret_uc#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1061,14 +1061,14 @@ new SecretUcConfig {
 | <code><a href="#@cdktn/provider-databricks.secretUc.SecretUcConfig.property.lifecycle">Lifecycle</a></code> | <code>Io.Cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.secretUc.SecretUcConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.secretUc.SecretUcConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-databricks.secretUc.SecretUcConfig.property.catalogName">CatalogName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/secret_uc#catalog_name SecretUc#catalog_name}. |
-| <code><a href="#@cdktn/provider-databricks.secretUc.SecretUcConfig.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/secret_uc#name SecretUc#name}. |
-| <code><a href="#@cdktn/provider-databricks.secretUc.SecretUcConfig.property.schemaName">SchemaName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/secret_uc#schema_name SecretUc#schema_name}. |
-| <code><a href="#@cdktn/provider-databricks.secretUc.SecretUcConfig.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/secret_uc#value SecretUc#value}. |
-| <code><a href="#@cdktn/provider-databricks.secretUc.SecretUcConfig.property.comment">Comment</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/secret_uc#comment SecretUc#comment}. |
-| <code><a href="#@cdktn/provider-databricks.secretUc.SecretUcConfig.property.expireTime">ExpireTime</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/secret_uc#expire_time SecretUc#expire_time}. |
-| <code><a href="#@cdktn/provider-databricks.secretUc.SecretUcConfig.property.owner">Owner</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/secret_uc#owner SecretUc#owner}. |
-| <code><a href="#@cdktn/provider-databricks.secretUc.SecretUcConfig.property.providerConfig">ProviderConfig</a></code> | <code><a href="#@cdktn/provider-databricks.secretUc.SecretUcProviderConfig">SecretUcProviderConfig</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/secret_uc#provider_config SecretUc#provider_config}. |
+| <code><a href="#@cdktn/provider-databricks.secretUc.SecretUcConfig.property.catalogName">CatalogName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/secret_uc#catalog_name SecretUc#catalog_name}. |
+| <code><a href="#@cdktn/provider-databricks.secretUc.SecretUcConfig.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/secret_uc#name SecretUc#name}. |
+| <code><a href="#@cdktn/provider-databricks.secretUc.SecretUcConfig.property.schemaName">SchemaName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/secret_uc#schema_name SecretUc#schema_name}. |
+| <code><a href="#@cdktn/provider-databricks.secretUc.SecretUcConfig.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/secret_uc#value SecretUc#value}. |
+| <code><a href="#@cdktn/provider-databricks.secretUc.SecretUcConfig.property.comment">Comment</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/secret_uc#comment SecretUc#comment}. |
+| <code><a href="#@cdktn/provider-databricks.secretUc.SecretUcConfig.property.expireTime">ExpireTime</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/secret_uc#expire_time SecretUc#expire_time}. |
+| <code><a href="#@cdktn/provider-databricks.secretUc.SecretUcConfig.property.owner">Owner</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/secret_uc#owner SecretUc#owner}. |
+| <code><a href="#@cdktn/provider-databricks.secretUc.SecretUcConfig.property.providerConfig">ProviderConfig</a></code> | <code><a href="#@cdktn/provider-databricks.secretUc.SecretUcProviderConfig">SecretUcProviderConfig</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/secret_uc#provider_config SecretUc#provider_config}. |
 
 ---
 
@@ -1150,7 +1150,7 @@ public string CatalogName { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/secret_uc#catalog_name SecretUc#catalog_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/secret_uc#catalog_name SecretUc#catalog_name}.
 
 ---
 
@@ -1162,7 +1162,7 @@ public string Name { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/secret_uc#name SecretUc#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/secret_uc#name SecretUc#name}.
 
 ---
 
@@ -1174,7 +1174,7 @@ public string SchemaName { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/secret_uc#schema_name SecretUc#schema_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/secret_uc#schema_name SecretUc#schema_name}.
 
 ---
 
@@ -1186,7 +1186,7 @@ public string Value { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/secret_uc#value SecretUc#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/secret_uc#value SecretUc#value}.
 
 ---
 
@@ -1198,7 +1198,7 @@ public string Comment { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/secret_uc#comment SecretUc#comment}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/secret_uc#comment SecretUc#comment}.
 
 ---
 
@@ -1210,7 +1210,7 @@ public string ExpireTime { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/secret_uc#expire_time SecretUc#expire_time}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/secret_uc#expire_time SecretUc#expire_time}.
 
 ---
 
@@ -1222,7 +1222,7 @@ public string Owner { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/secret_uc#owner SecretUc#owner}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/secret_uc#owner SecretUc#owner}.
 
 ---
 
@@ -1234,7 +1234,7 @@ public SecretUcProviderConfig ProviderConfig { get; set; }
 
 - *Type:* <a href="#@cdktn/provider-databricks.secretUc.SecretUcProviderConfig">SecretUcProviderConfig</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/secret_uc#provider_config SecretUc#provider_config}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/secret_uc#provider_config SecretUc#provider_config}.
 
 ---
 
@@ -1254,7 +1254,7 @@ new SecretUcProviderConfig {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.secretUc.SecretUcProviderConfig.property.workspaceId">WorkspaceId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/secret_uc#workspace_id SecretUc#workspace_id}. |
+| <code><a href="#@cdktn/provider-databricks.secretUc.SecretUcProviderConfig.property.workspaceId">WorkspaceId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/secret_uc#workspace_id SecretUc#workspace_id}. |
 
 ---
 
@@ -1266,7 +1266,7 @@ public string WorkspaceId { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/secret_uc#workspace_id SecretUc#workspace_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/secret_uc#workspace_id SecretUc#workspace_id}.
 
 ---
 
