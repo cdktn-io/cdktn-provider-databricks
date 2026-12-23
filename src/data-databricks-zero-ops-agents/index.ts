@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents
+// https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,17 +13,17 @@ import * as cdktn from 'cdktn';
 
 export interface DataDatabricksZeroOpsAgentsConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents#page_size DataDatabricksZeroOpsAgents#page_size}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents#page_size DataDatabricksZeroOpsAgents#page_size}
   */
   readonly pageSize?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents#provider_config DataDatabricksZeroOpsAgents#provider_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents#provider_config DataDatabricksZeroOpsAgents#provider_config}
   */
   readonly providerConfig?: DataDatabricksZeroOpsAgentsProviderConfig;
 }
 export interface DataDatabricksZeroOpsAgentsProviderConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents#workspace_id DataDatabricksZeroOpsAgents#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents#workspace_id DataDatabricksZeroOpsAgents#workspace_id}
   */
   readonly workspaceId?: string;
 }
@@ -117,7 +117,7 @@ export class DataDatabricksZeroOpsAgentsProviderConfigOutputReference extends cd
 }
 export interface DataDatabricksZeroOpsAgentsZeroOpsAgentsAutomaticMaintenance {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents#mode DataDatabricksZeroOpsAgents#mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents#mode DataDatabricksZeroOpsAgents#mode}
   */
   readonly mode?: string;
 }
@@ -201,7 +201,7 @@ export class DataDatabricksZeroOpsAgentsZeroOpsAgentsAutomaticMaintenanceOutputR
 }
 export interface DataDatabricksZeroOpsAgentsZeroOpsAgentsProviderConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents#workspace_id DataDatabricksZeroOpsAgents#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents#workspace_id DataDatabricksZeroOpsAgents#workspace_id}
   */
   readonly workspaceId?: string;
 }
@@ -295,11 +295,11 @@ export class DataDatabricksZeroOpsAgentsZeroOpsAgentsProviderConfigOutputReferen
 }
 export interface DataDatabricksZeroOpsAgentsZeroOpsAgentsRunAs {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents#service_principal_name DataDatabricksZeroOpsAgents#service_principal_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents#service_principal_name DataDatabricksZeroOpsAgents#service_principal_name}
   */
   readonly servicePrincipalName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents#user_name DataDatabricksZeroOpsAgents#user_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents#user_name DataDatabricksZeroOpsAgents#user_name}
   */
   readonly userName?: string;
 }
@@ -412,7 +412,7 @@ export class DataDatabricksZeroOpsAgentsZeroOpsAgentsRunAsOutputReference extend
 }
 export interface DataDatabricksZeroOpsAgentsZeroOpsAgentsScopeExclude {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents#job_id DataDatabricksZeroOpsAgents#job_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents#job_id DataDatabricksZeroOpsAgents#job_id}
   */
   readonly jobId?: string;
 }
@@ -528,7 +528,7 @@ export class DataDatabricksZeroOpsAgentsZeroOpsAgentsScopeExcludeList extends cd
 }
 export interface DataDatabricksZeroOpsAgentsZeroOpsAgentsScopeIncludeAllAccessible {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents#resource_types DataDatabricksZeroOpsAgents#resource_types}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents#resource_types DataDatabricksZeroOpsAgents#resource_types}
   */
   readonly resourceTypes?: string[];
 }
@@ -622,15 +622,15 @@ export class DataDatabricksZeroOpsAgentsZeroOpsAgentsScopeIncludeAllAccessibleOu
 }
 export interface DataDatabricksZeroOpsAgentsZeroOpsAgentsScopeIncludeOwner {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents#resource_types DataDatabricksZeroOpsAgents#resource_types}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents#resource_types DataDatabricksZeroOpsAgents#resource_types}
   */
   readonly resourceTypes?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents#service_principal_name DataDatabricksZeroOpsAgents#service_principal_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents#service_principal_name DataDatabricksZeroOpsAgents#service_principal_name}
   */
   readonly servicePrincipalName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents#user_name DataDatabricksZeroOpsAgents#user_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents#user_name DataDatabricksZeroOpsAgents#user_name}
   */
   readonly userName?: string;
 }
@@ -782,15 +782,15 @@ export class DataDatabricksZeroOpsAgentsZeroOpsAgentsScopeIncludeOwnerOutputRefe
 }
 export interface DataDatabricksZeroOpsAgentsZeroOpsAgentsScopeIncludeRunAs {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents#resource_types DataDatabricksZeroOpsAgents#resource_types}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents#resource_types DataDatabricksZeroOpsAgents#resource_types}
   */
   readonly resourceTypes?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents#service_principal_name DataDatabricksZeroOpsAgents#service_principal_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents#service_principal_name DataDatabricksZeroOpsAgents#service_principal_name}
   */
   readonly servicePrincipalName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents#user_name DataDatabricksZeroOpsAgents#user_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents#user_name DataDatabricksZeroOpsAgents#user_name}
   */
   readonly userName?: string;
 }
@@ -942,15 +942,15 @@ export class DataDatabricksZeroOpsAgentsZeroOpsAgentsScopeIncludeRunAsOutputRefe
 }
 export interface DataDatabricksZeroOpsAgentsZeroOpsAgentsScopeIncludeTag {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents#key DataDatabricksZeroOpsAgents#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents#key DataDatabricksZeroOpsAgents#key}
   */
   readonly key: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents#resource_types DataDatabricksZeroOpsAgents#resource_types}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents#resource_types DataDatabricksZeroOpsAgents#resource_types}
   */
   readonly resourceTypes?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents#value DataDatabricksZeroOpsAgents#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents#value DataDatabricksZeroOpsAgents#value}
   */
   readonly value?: string;
 }
@@ -1099,27 +1099,27 @@ export class DataDatabricksZeroOpsAgentsZeroOpsAgentsScopeIncludeTagOutputRefere
 }
 export interface DataDatabricksZeroOpsAgentsZeroOpsAgentsScopeInclude {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents#all_accessible DataDatabricksZeroOpsAgents#all_accessible}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents#all_accessible DataDatabricksZeroOpsAgents#all_accessible}
   */
   readonly allAccessible?: DataDatabricksZeroOpsAgentsZeroOpsAgentsScopeIncludeAllAccessible;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents#job_id DataDatabricksZeroOpsAgents#job_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents#job_id DataDatabricksZeroOpsAgents#job_id}
   */
   readonly jobId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents#owner DataDatabricksZeroOpsAgents#owner}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents#owner DataDatabricksZeroOpsAgents#owner}
   */
   readonly owner?: DataDatabricksZeroOpsAgentsZeroOpsAgentsScopeIncludeOwner;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents#run_as DataDatabricksZeroOpsAgents#run_as}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents#run_as DataDatabricksZeroOpsAgents#run_as}
   */
   readonly runAs?: DataDatabricksZeroOpsAgentsZeroOpsAgentsScopeIncludeRunAs;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents#schema DataDatabricksZeroOpsAgents#schema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents#schema DataDatabricksZeroOpsAgents#schema}
   */
   readonly schema?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents#tag DataDatabricksZeroOpsAgents#tag}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents#tag DataDatabricksZeroOpsAgents#tag}
   */
   readonly tag?: DataDatabricksZeroOpsAgentsZeroOpsAgentsScopeIncludeTag;
 }
@@ -1380,11 +1380,11 @@ export class DataDatabricksZeroOpsAgentsZeroOpsAgentsScopeIncludeList extends cd
 }
 export interface DataDatabricksZeroOpsAgentsZeroOpsAgentsScope {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents#exclude DataDatabricksZeroOpsAgents#exclude}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents#exclude DataDatabricksZeroOpsAgents#exclude}
   */
   readonly exclude?: DataDatabricksZeroOpsAgentsZeroOpsAgentsScopeExclude[] | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents#include DataDatabricksZeroOpsAgents#include}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents#include DataDatabricksZeroOpsAgents#include}
   */
   readonly include?: DataDatabricksZeroOpsAgentsZeroOpsAgentsScopeInclude[] | cdktn.IResolvable;
 }
@@ -1497,11 +1497,11 @@ export class DataDatabricksZeroOpsAgentsZeroOpsAgentsScopeOutputReference extend
 }
 export interface DataDatabricksZeroOpsAgentsZeroOpsAgents {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents#name DataDatabricksZeroOpsAgents#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents#name DataDatabricksZeroOpsAgents#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents#provider_config DataDatabricksZeroOpsAgents#provider_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents#provider_config DataDatabricksZeroOpsAgents#provider_config}
   */
   readonly providerConfig?: DataDatabricksZeroOpsAgentsZeroOpsAgentsProviderConfig;
 }
@@ -1681,7 +1681,7 @@ export class DataDatabricksZeroOpsAgentsZeroOpsAgentsList extends cdktn.ComplexL
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents databricks_zero_ops_agents}
+* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents databricks_zero_ops_agents}
 */
 export class DataDatabricksZeroOpsAgents extends cdktn.TerraformDataSource {
 
@@ -1697,7 +1697,7 @@ export class DataDatabricksZeroOpsAgents extends cdktn.TerraformDataSource {
   * Generates CDKTN code for importing a DataDatabricksZeroOpsAgents resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataDatabricksZeroOpsAgents to import
-  * @param importFromId The id of the existing DataDatabricksZeroOpsAgents that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataDatabricksZeroOpsAgents that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataDatabricksZeroOpsAgents to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -1709,7 +1709,7 @@ export class DataDatabricksZeroOpsAgents extends cdktn.TerraformDataSource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents databricks_zero_ops_agents} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents databricks_zero_ops_agents} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -1720,7 +1720,7 @@ export class DataDatabricksZeroOpsAgents extends cdktn.TerraformDataSource {
       terraformResourceType: 'databricks_zero_ops_agents',
       terraformGeneratorMetadata: {
         providerName: 'databricks',
-        providerVersion: '1.148.0',
+        providerVersion: '1.149.0',
         providerVersionConstraint: '~> 1.0'
       },
       provider: config.provider,

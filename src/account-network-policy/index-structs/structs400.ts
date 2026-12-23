@@ -4,18 +4,38 @@
  */
 
 import * as cdktn from 'cdktn';
-import { AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesOriginEndpoints,
-accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesOriginEndpointsToTerraform,
-accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesOriginEndpointsToHclTerraform,
-AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesOriginEndpointsOutputReference,
+import { AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAccountApi,
+accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAccountApiToTerraform,
+accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAccountApiToHclTerraform,
+AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAccountApiOutputReference,
+AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAccountDatabricksOne,
+accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAccountDatabricksOneToTerraform,
+accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAccountDatabricksOneToHclTerraform,
+AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAccountDatabricksOneOutputReference,
+AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAccountUi,
+accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAccountUiToTerraform,
+accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAccountUiToHclTerraform,
+AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAccountUiOutputReference,
+AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAppsRuntime,
+accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAppsRuntimeToTerraform,
+accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAppsRuntimeToHclTerraform,
+AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAppsRuntimeOutputReference,
+AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationLakebaseRuntime,
+accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationLakebaseRuntimeToTerraform,
+accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationLakebaseRuntimeToHclTerraform,
+AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationLakebaseRuntimeOutputReference,
+AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationWorkspaceApi,
+accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationWorkspaceApiToTerraform,
+accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationWorkspaceApiToHclTerraform,
+AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationWorkspaceApiOutputReference,
+AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationWorkspaceUi,
+accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationWorkspaceUiToTerraform,
+accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationWorkspaceUiToHclTerraform,
+AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationWorkspaceUiOutputReference,
 AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesAuthentication,
 accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesAuthenticationToTerraform,
 accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesAuthenticationToHclTerraform,
 AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesAuthenticationOutputReference,
-AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestination,
-accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationToTerraform,
-accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationToHclTerraform,
-AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationOutputReference,
 AccountNetworkPolicyIngressDryRunPrivateAccessAllowRules,
 accountNetworkPolicyIngressDryRunPrivateAccessAllowRulesToTerraform,
 accountNetworkPolicyIngressDryRunPrivateAccessAllowRulesToHclTerraform,
@@ -24,21 +44,440 @@ AccountNetworkPolicyIngressDryRunCrossWorkspaceAccess,
 accountNetworkPolicyIngressDryRunCrossWorkspaceAccessToTerraform,
 accountNetworkPolicyIngressDryRunCrossWorkspaceAccessToHclTerraform,
 AccountNetworkPolicyIngressDryRunCrossWorkspaceAccessOutputReference } from './structs0';
+export interface AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestination {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#account_api AccountNetworkPolicy#account_api}
+  */
+  readonly accountApi?: AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAccountApi;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#account_databricks_one AccountNetworkPolicy#account_databricks_one}
+  */
+  readonly accountDatabricksOne?: AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAccountDatabricksOne;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#account_ui AccountNetworkPolicy#account_ui}
+  */
+  readonly accountUi?: AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAccountUi;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#all_destinations AccountNetworkPolicy#all_destinations}
+  */
+  readonly allDestinations?: boolean | cdktn.IResolvable;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#apps_runtime AccountNetworkPolicy#apps_runtime}
+  */
+  readonly appsRuntime?: AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAppsRuntime;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#lakebase_runtime AccountNetworkPolicy#lakebase_runtime}
+  */
+  readonly lakebaseRuntime?: AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationLakebaseRuntime;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#workspace_api AccountNetworkPolicy#workspace_api}
+  */
+  readonly workspaceApi?: AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationWorkspaceApi;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#workspace_ui AccountNetworkPolicy#workspace_ui}
+  */
+  readonly workspaceUi?: AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationWorkspaceUi;
+}
+
+export function accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationToTerraform(struct?: AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestination | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    account_api: accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAccountApiToTerraform(struct!.accountApi),
+    account_databricks_one: accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAccountDatabricksOneToTerraform(struct!.accountDatabricksOne),
+    account_ui: accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAccountUiToTerraform(struct!.accountUi),
+    all_destinations: cdktn.booleanToTerraform(struct!.allDestinations),
+    apps_runtime: accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAppsRuntimeToTerraform(struct!.appsRuntime),
+    lakebase_runtime: accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationLakebaseRuntimeToTerraform(struct!.lakebaseRuntime),
+    workspace_api: accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationWorkspaceApiToTerraform(struct!.workspaceApi),
+    workspace_ui: accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationWorkspaceUiToTerraform(struct!.workspaceUi),
+  }
+}
+
+
+export function accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationToHclTerraform(struct?: AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestination | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    account_api: {
+      value: accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAccountApiToHclTerraform(struct!.accountApi),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAccountApi",
+    },
+    account_databricks_one: {
+      value: accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAccountDatabricksOneToHclTerraform(struct!.accountDatabricksOne),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAccountDatabricksOne",
+    },
+    account_ui: {
+      value: accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAccountUiToHclTerraform(struct!.accountUi),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAccountUi",
+    },
+    all_destinations: {
+      value: cdktn.booleanToHclTerraform(struct!.allDestinations),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+    apps_runtime: {
+      value: accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAppsRuntimeToHclTerraform(struct!.appsRuntime),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAppsRuntime",
+    },
+    lakebase_runtime: {
+      value: accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationLakebaseRuntimeToHclTerraform(struct!.lakebaseRuntime),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationLakebaseRuntime",
+    },
+    workspace_api: {
+      value: accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationWorkspaceApiToHclTerraform(struct!.workspaceApi),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationWorkspaceApi",
+    },
+    workspace_ui: {
+      value: accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationWorkspaceUiToHclTerraform(struct!.workspaceUi),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationWorkspaceUi",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestination | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._accountApi?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.accountApi = this._accountApi?.internalValue;
+    }
+    if (this._accountDatabricksOne?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.accountDatabricksOne = this._accountDatabricksOne?.internalValue;
+    }
+    if (this._accountUi?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.accountUi = this._accountUi?.internalValue;
+    }
+    if (this._allDestinations !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.allDestinations = this._allDestinations;
+    }
+    if (this._appsRuntime?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.appsRuntime = this._appsRuntime?.internalValue;
+    }
+    if (this._lakebaseRuntime?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.lakebaseRuntime = this._lakebaseRuntime?.internalValue;
+    }
+    if (this._workspaceApi?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.workspaceApi = this._workspaceApi?.internalValue;
+    }
+    if (this._workspaceUi?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.workspaceUi = this._workspaceUi?.internalValue;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestination | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._accountApi.internalValue = undefined;
+      this._accountDatabricksOne.internalValue = undefined;
+      this._accountUi.internalValue = undefined;
+      this._allDestinations = undefined;
+      this._appsRuntime.internalValue = undefined;
+      this._lakebaseRuntime.internalValue = undefined;
+      this._workspaceApi.internalValue = undefined;
+      this._workspaceUi.internalValue = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._accountApi.internalValue = value.accountApi;
+      this._accountDatabricksOne.internalValue = value.accountDatabricksOne;
+      this._accountUi.internalValue = value.accountUi;
+      this._allDestinations = value.allDestinations;
+      this._appsRuntime.internalValue = value.appsRuntime;
+      this._lakebaseRuntime.internalValue = value.lakebaseRuntime;
+      this._workspaceApi.internalValue = value.workspaceApi;
+      this._workspaceUi.internalValue = value.workspaceUi;
+    }
+  }
+
+  // account_api - computed: false, optional: true, required: false
+  private _accountApi = new AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAccountApiOutputReference(this, "account_api");
+  public get accountApi() {
+    return this._accountApi;
+  }
+  public putAccountApi(value: AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAccountApi) {
+    this._accountApi.internalValue = value;
+  }
+  public resetAccountApi() {
+    this._accountApi.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get accountApiInput() {
+    return this._accountApi.internalValue;
+  }
+
+  // account_databricks_one - computed: false, optional: true, required: false
+  private _accountDatabricksOne = new AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAccountDatabricksOneOutputReference(this, "account_databricks_one");
+  public get accountDatabricksOne() {
+    return this._accountDatabricksOne;
+  }
+  public putAccountDatabricksOne(value: AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAccountDatabricksOne) {
+    this._accountDatabricksOne.internalValue = value;
+  }
+  public resetAccountDatabricksOne() {
+    this._accountDatabricksOne.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get accountDatabricksOneInput() {
+    return this._accountDatabricksOne.internalValue;
+  }
+
+  // account_ui - computed: false, optional: true, required: false
+  private _accountUi = new AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAccountUiOutputReference(this, "account_ui");
+  public get accountUi() {
+    return this._accountUi;
+  }
+  public putAccountUi(value: AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAccountUi) {
+    this._accountUi.internalValue = value;
+  }
+  public resetAccountUi() {
+    this._accountUi.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get accountUiInput() {
+    return this._accountUi.internalValue;
+  }
+
+  // all_destinations - computed: false, optional: true, required: false
+  private _allDestinations?: boolean | cdktn.IResolvable; 
+  public get allDestinations() {
+    return this.getBooleanAttribute('all_destinations');
+  }
+  public set allDestinations(value: boolean | cdktn.IResolvable) {
+    this._allDestinations = value;
+  }
+  public resetAllDestinations() {
+    this._allDestinations = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get allDestinationsInput() {
+    return this._allDestinations;
+  }
+
+  // apps_runtime - computed: false, optional: true, required: false
+  private _appsRuntime = new AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAppsRuntimeOutputReference(this, "apps_runtime");
+  public get appsRuntime() {
+    return this._appsRuntime;
+  }
+  public putAppsRuntime(value: AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationAppsRuntime) {
+    this._appsRuntime.internalValue = value;
+  }
+  public resetAppsRuntime() {
+    this._appsRuntime.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get appsRuntimeInput() {
+    return this._appsRuntime.internalValue;
+  }
+
+  // lakebase_runtime - computed: false, optional: true, required: false
+  private _lakebaseRuntime = new AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationLakebaseRuntimeOutputReference(this, "lakebase_runtime");
+  public get lakebaseRuntime() {
+    return this._lakebaseRuntime;
+  }
+  public putLakebaseRuntime(value: AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationLakebaseRuntime) {
+    this._lakebaseRuntime.internalValue = value;
+  }
+  public resetLakebaseRuntime() {
+    this._lakebaseRuntime.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get lakebaseRuntimeInput() {
+    return this._lakebaseRuntime.internalValue;
+  }
+
+  // workspace_api - computed: false, optional: true, required: false
+  private _workspaceApi = new AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationWorkspaceApiOutputReference(this, "workspace_api");
+  public get workspaceApi() {
+    return this._workspaceApi;
+  }
+  public putWorkspaceApi(value: AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationWorkspaceApi) {
+    this._workspaceApi.internalValue = value;
+  }
+  public resetWorkspaceApi() {
+    this._workspaceApi.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get workspaceApiInput() {
+    return this._workspaceApi.internalValue;
+  }
+
+  // workspace_ui - computed: false, optional: true, required: false
+  private _workspaceUi = new AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationWorkspaceUiOutputReference(this, "workspace_ui");
+  public get workspaceUi() {
+    return this._workspaceUi;
+  }
+  public putWorkspaceUi(value: AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestinationWorkspaceUi) {
+    this._workspaceUi.internalValue = value;
+  }
+  public resetWorkspaceUi() {
+    this._workspaceUi.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get workspaceUiInput() {
+    return this._workspaceUi.internalValue;
+  }
+}
+export interface AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesOriginEndpoints {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#endpoint_ids AccountNetworkPolicy#endpoint_ids}
+  */
+  readonly endpointIds?: string[];
+}
+
+export function accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesOriginEndpointsToTerraform(struct?: AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesOriginEndpoints | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    endpoint_ids: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.endpointIds),
+  }
+}
+
+
+export function accountNetworkPolicyIngressDryRunPrivateAccessDenyRulesOriginEndpointsToHclTerraform(struct?: AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesOriginEndpoints | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    endpoint_ids: {
+      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.endpointIds),
+      isBlock: false,
+      type: "list",
+      storageClassType: "stringList",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesOriginEndpointsOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesOriginEndpoints | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._endpointIds !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.endpointIds = this._endpointIds;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesOriginEndpoints | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._endpointIds = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._endpointIds = value.endpointIds;
+    }
+  }
+
+  // endpoint_ids - computed: false, optional: true, required: false
+  private _endpointIds?: string[]; 
+  public get endpointIds() {
+    return this.getListAttribute('endpoint_ids');
+  }
+  public set endpointIds(value: string[]) {
+    this._endpointIds = value;
+  }
+  public resetEndpointIds() {
+    this._endpointIds = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get endpointIdsInput() {
+    return this._endpointIds;
+  }
+}
 export interface AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesOrigin {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#all_private_access AccountNetworkPolicy#all_private_access}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#all_private_access AccountNetworkPolicy#all_private_access}
   */
   readonly allPrivateAccess?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#all_registered_endpoints AccountNetworkPolicy#all_registered_endpoints}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#all_registered_endpoints AccountNetworkPolicy#all_registered_endpoints}
   */
   readonly allRegisteredEndpoints?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#azure_workspace_private_link AccountNetworkPolicy#azure_workspace_private_link}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#azure_workspace_private_link AccountNetworkPolicy#azure_workspace_private_link}
   */
   readonly azureWorkspacePrivateLink?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#endpoints AccountNetworkPolicy#endpoints}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#endpoints AccountNetworkPolicy#endpoints}
   */
   readonly endpoints?: AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesOriginEndpoints;
 }
@@ -219,19 +658,19 @@ export class AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesOriginOutput
 }
 export interface AccountNetworkPolicyIngressDryRunPrivateAccessDenyRules {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#authentication AccountNetworkPolicy#authentication}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#authentication AccountNetworkPolicy#authentication}
   */
   readonly authentication?: AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesAuthentication;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#destination AccountNetworkPolicy#destination}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#destination AccountNetworkPolicy#destination}
   */
   readonly destination?: AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesDestination;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#label AccountNetworkPolicy#label}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#label AccountNetworkPolicy#label}
   */
   readonly label?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#origin AccountNetworkPolicy#origin}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#origin AccountNetworkPolicy#origin}
   */
   readonly origin?: AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesOrigin;
 }
@@ -434,15 +873,15 @@ export class AccountNetworkPolicyIngressDryRunPrivateAccessDenyRulesList extends
 }
 export interface AccountNetworkPolicyIngressDryRunPrivateAccess {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#allow_rules AccountNetworkPolicy#allow_rules}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#allow_rules AccountNetworkPolicy#allow_rules}
   */
   readonly allowRules?: AccountNetworkPolicyIngressDryRunPrivateAccessAllowRules[] | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#deny_rules AccountNetworkPolicy#deny_rules}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#deny_rules AccountNetworkPolicy#deny_rules}
   */
   readonly denyRules?: AccountNetworkPolicyIngressDryRunPrivateAccessDenyRules[] | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#restriction_mode AccountNetworkPolicy#restriction_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#restriction_mode AccountNetworkPolicy#restriction_mode}
   */
   readonly restrictionMode: string;
 }
@@ -591,11 +1030,11 @@ export class AccountNetworkPolicyIngressDryRunPrivateAccessOutputReference exten
 }
 export interface AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesAuthenticationIdentities {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#principal_id AccountNetworkPolicy#principal_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#principal_id AccountNetworkPolicy#principal_id}
   */
   readonly principalId?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#principal_type AccountNetworkPolicy#principal_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#principal_type AccountNetworkPolicy#principal_type}
   */
   readonly principalType?: string;
 }
@@ -740,11 +1179,11 @@ export class AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesAuthenticati
 }
 export interface AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesAuthentication {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#identities AccountNetworkPolicy#identities}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#identities AccountNetworkPolicy#identities}
   */
   readonly identities?: AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesAuthenticationIdentities[] | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#identity_type AccountNetworkPolicy#identity_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#identity_type AccountNetworkPolicy#identity_type}
   */
   readonly identityType?: string;
 }
@@ -867,11 +1306,11 @@ export class AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesAuthenticati
 }
 export interface AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesDestinationAccountApi {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#scope_qualifier AccountNetworkPolicy#scope_qualifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#scope_qualifier AccountNetworkPolicy#scope_qualifier}
   */
   readonly scopeQualifier?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#scopes AccountNetworkPolicy#scopes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#scopes AccountNetworkPolicy#scopes}
   */
   readonly scopes?: string[];
 }
@@ -994,7 +1433,7 @@ export class AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesDestinationA
 }
 export interface AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesDestinationAccountDatabricksOne {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#all_destinations AccountNetworkPolicy#all_destinations}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#all_destinations AccountNetworkPolicy#all_destinations}
   */
   readonly allDestinations?: boolean | cdktn.IResolvable;
 }
@@ -1088,7 +1527,7 @@ export class AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesDestinationA
 }
 export interface AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesDestinationAccountUi {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#all_destinations AccountNetworkPolicy#all_destinations}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#all_destinations AccountNetworkPolicy#all_destinations}
   */
   readonly allDestinations?: boolean | cdktn.IResolvable;
 }
@@ -1182,7 +1621,7 @@ export class AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesDestinationA
 }
 export interface AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesDestinationAppsRuntime {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#all_destinations AccountNetworkPolicy#all_destinations}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#all_destinations AccountNetworkPolicy#all_destinations}
   */
   readonly allDestinations?: boolean | cdktn.IResolvable;
 }
@@ -1276,7 +1715,7 @@ export class AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesDestinationA
 }
 export interface AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesDestinationLakebaseRuntime {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#all_destinations AccountNetworkPolicy#all_destinations}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#all_destinations AccountNetworkPolicy#all_destinations}
   */
   readonly allDestinations?: boolean | cdktn.IResolvable;
 }
@@ -1370,15 +1809,15 @@ export class AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesDestinationL
 }
 export interface AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesDestinationWorkspaceApi {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#excluded_scopes AccountNetworkPolicy#excluded_scopes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#excluded_scopes AccountNetworkPolicy#excluded_scopes}
   */
   readonly excludedScopes?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#scope_qualifier AccountNetworkPolicy#scope_qualifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#scope_qualifier AccountNetworkPolicy#scope_qualifier}
   */
   readonly scopeQualifier?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#scopes AccountNetworkPolicy#scopes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#scopes AccountNetworkPolicy#scopes}
   */
   readonly scopes?: string[];
 }
@@ -1530,7 +1969,7 @@ export class AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesDestinationW
 }
 export interface AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesDestinationWorkspaceUi {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#all_destinations AccountNetworkPolicy#all_destinations}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#all_destinations AccountNetworkPolicy#all_destinations}
   */
   readonly allDestinations?: boolean | cdktn.IResolvable;
 }
@@ -1624,35 +2063,35 @@ export class AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesDestinationW
 }
 export interface AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesDestination {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#account_api AccountNetworkPolicy#account_api}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#account_api AccountNetworkPolicy#account_api}
   */
   readonly accountApi?: AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesDestinationAccountApi;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#account_databricks_one AccountNetworkPolicy#account_databricks_one}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#account_databricks_one AccountNetworkPolicy#account_databricks_one}
   */
   readonly accountDatabricksOne?: AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesDestinationAccountDatabricksOne;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#account_ui AccountNetworkPolicy#account_ui}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#account_ui AccountNetworkPolicy#account_ui}
   */
   readonly accountUi?: AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesDestinationAccountUi;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#all_destinations AccountNetworkPolicy#all_destinations}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#all_destinations AccountNetworkPolicy#all_destinations}
   */
   readonly allDestinations?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#apps_runtime AccountNetworkPolicy#apps_runtime}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#apps_runtime AccountNetworkPolicy#apps_runtime}
   */
   readonly appsRuntime?: AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesDestinationAppsRuntime;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#lakebase_runtime AccountNetworkPolicy#lakebase_runtime}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#lakebase_runtime AccountNetworkPolicy#lakebase_runtime}
   */
   readonly lakebaseRuntime?: AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesDestinationLakebaseRuntime;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#workspace_api AccountNetworkPolicy#workspace_api}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#workspace_api AccountNetworkPolicy#workspace_api}
   */
   readonly workspaceApi?: AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesDestinationWorkspaceApi;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#workspace_ui AccountNetworkPolicy#workspace_ui}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#workspace_ui AccountNetworkPolicy#workspace_ui}
   */
   readonly workspaceUi?: AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesDestinationWorkspaceUi;
 }
@@ -1949,7 +2388,7 @@ export class AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesDestinationO
 }
 export interface AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesOriginExcludedIpRanges {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#ip_ranges AccountNetworkPolicy#ip_ranges}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#ip_ranges AccountNetworkPolicy#ip_ranges}
   */
   readonly ipRanges?: string[];
 }
@@ -2043,7 +2482,7 @@ export class AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesOriginExclud
 }
 export interface AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesOriginIncludedIpRanges {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#ip_ranges AccountNetworkPolicy#ip_ranges}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#ip_ranges AccountNetworkPolicy#ip_ranges}
   */
   readonly ipRanges?: string[];
 }
@@ -2135,19 +2574,150 @@ export class AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesOriginInclud
     return this._ipRanges;
   }
 }
+export interface AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesOriginManagedClientApplication {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#name AccountNetworkPolicy#name}
+  */
+  readonly name?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#regions AccountNetworkPolicy#regions}
+  */
+  readonly regions?: string[];
+}
+
+export function accountNetworkPolicyIngressDryRunPublicAccessAllowRulesOriginManagedClientApplicationToTerraform(struct?: AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesOriginManagedClientApplication | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    name: cdktn.stringToTerraform(struct!.name),
+    regions: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.regions),
+  }
+}
+
+
+export function accountNetworkPolicyIngressDryRunPublicAccessAllowRulesOriginManagedClientApplicationToHclTerraform(struct?: AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesOriginManagedClientApplication | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    name: {
+      value: cdktn.stringToHclTerraform(struct!.name),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    regions: {
+      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.regions),
+      isBlock: false,
+      type: "list",
+      storageClassType: "stringList",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesOriginManagedClientApplicationOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesOriginManagedClientApplication | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._name !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.name = this._name;
+    }
+    if (this._regions !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.regions = this._regions;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesOriginManagedClientApplication | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._name = undefined;
+      this._regions = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._name = value.name;
+      this._regions = value.regions;
+    }
+  }
+
+  // name - computed: false, optional: true, required: false
+  private _name?: string; 
+  public get name() {
+    return this.getStringAttribute('name');
+  }
+  public set name(value: string) {
+    this._name = value;
+  }
+  public resetName() {
+    this._name = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get nameInput() {
+    return this._name;
+  }
+
+  // regions - computed: false, optional: true, required: false
+  private _regions?: string[]; 
+  public get regions() {
+    return this.getListAttribute('regions');
+  }
+  public set regions(value: string[]) {
+    this._regions = value;
+  }
+  public resetRegions() {
+    this._regions = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get regionsInput() {
+    return this._regions;
+  }
+}
 export interface AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesOrigin {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#all_ip_ranges AccountNetworkPolicy#all_ip_ranges}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#all_ip_ranges AccountNetworkPolicy#all_ip_ranges}
   */
   readonly allIpRanges?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#excluded_ip_ranges AccountNetworkPolicy#excluded_ip_ranges}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#excluded_ip_ranges AccountNetworkPolicy#excluded_ip_ranges}
   */
   readonly excludedIpRanges?: AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesOriginExcludedIpRanges;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#included_ip_ranges AccountNetworkPolicy#included_ip_ranges}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#included_ip_ranges AccountNetworkPolicy#included_ip_ranges}
   */
   readonly includedIpRanges?: AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesOriginIncludedIpRanges;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#managed_client_application AccountNetworkPolicy#managed_client_application}
+  */
+  readonly managedClientApplication?: AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesOriginManagedClientApplication;
 }
 
 export function accountNetworkPolicyIngressDryRunPublicAccessAllowRulesOriginToTerraform(struct?: AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesOrigin | cdktn.IResolvable): any {
@@ -2159,6 +2729,7 @@ export function accountNetworkPolicyIngressDryRunPublicAccessAllowRulesOriginToT
     all_ip_ranges: cdktn.booleanToTerraform(struct!.allIpRanges),
     excluded_ip_ranges: accountNetworkPolicyIngressDryRunPublicAccessAllowRulesOriginExcludedIpRangesToTerraform(struct!.excludedIpRanges),
     included_ip_ranges: accountNetworkPolicyIngressDryRunPublicAccessAllowRulesOriginIncludedIpRangesToTerraform(struct!.includedIpRanges),
+    managed_client_application: accountNetworkPolicyIngressDryRunPublicAccessAllowRulesOriginManagedClientApplicationToTerraform(struct!.managedClientApplication),
   }
 }
 
@@ -2186,6 +2757,12 @@ export function accountNetworkPolicyIngressDryRunPublicAccessAllowRulesOriginToH
       isBlock: true,
       type: "struct",
       storageClassType: "AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesOriginIncludedIpRanges",
+    },
+    managed_client_application: {
+      value: accountNetworkPolicyIngressDryRunPublicAccessAllowRulesOriginManagedClientApplicationToHclTerraform(struct!.managedClientApplication),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesOriginManagedClientApplication",
     },
   };
 
@@ -2223,6 +2800,10 @@ export class AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesOriginOutput
       hasAnyValues = true;
       internalValueResult.includedIpRanges = this._includedIpRanges?.internalValue;
     }
+    if (this._managedClientApplication?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.managedClientApplication = this._managedClientApplication?.internalValue;
+    }
     return hasAnyValues ? internalValueResult : undefined;
   }
 
@@ -2233,6 +2814,7 @@ export class AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesOriginOutput
       this._allIpRanges = undefined;
       this._excludedIpRanges.internalValue = undefined;
       this._includedIpRanges.internalValue = undefined;
+      this._managedClientApplication.internalValue = undefined;
     }
     else if (cdktn.Tokenization.isResolvable(value)) {
       this.isEmptyObject = false;
@@ -2244,6 +2826,7 @@ export class AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesOriginOutput
       this._allIpRanges = value.allIpRanges;
       this._excludedIpRanges.internalValue = value.excludedIpRanges;
       this._includedIpRanges.internalValue = value.includedIpRanges;
+      this._managedClientApplication.internalValue = value.managedClientApplication;
     }
   }
 
@@ -2294,22 +2877,38 @@ export class AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesOriginOutput
   public get includedIpRangesInput() {
     return this._includedIpRanges.internalValue;
   }
+
+  // managed_client_application - computed: false, optional: true, required: false
+  private _managedClientApplication = new AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesOriginManagedClientApplicationOutputReference(this, "managed_client_application");
+  public get managedClientApplication() {
+    return this._managedClientApplication;
+  }
+  public putManagedClientApplication(value: AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesOriginManagedClientApplication) {
+    this._managedClientApplication.internalValue = value;
+  }
+  public resetManagedClientApplication() {
+    this._managedClientApplication.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get managedClientApplicationInput() {
+    return this._managedClientApplication.internalValue;
+  }
 }
 export interface AccountNetworkPolicyIngressDryRunPublicAccessAllowRules {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#authentication AccountNetworkPolicy#authentication}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#authentication AccountNetworkPolicy#authentication}
   */
   readonly authentication?: AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesAuthentication;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#destination AccountNetworkPolicy#destination}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#destination AccountNetworkPolicy#destination}
   */
   readonly destination?: AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesDestination;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#label AccountNetworkPolicy#label}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#label AccountNetworkPolicy#label}
   */
   readonly label?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#origin AccountNetworkPolicy#origin}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#origin AccountNetworkPolicy#origin}
   */
   readonly origin?: AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesOrigin;
 }
@@ -2512,11 +3111,11 @@ export class AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesList extends
 }
 export interface AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesAuthenticationIdentities {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#principal_id AccountNetworkPolicy#principal_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#principal_id AccountNetworkPolicy#principal_id}
   */
   readonly principalId?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#principal_type AccountNetworkPolicy#principal_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#principal_type AccountNetworkPolicy#principal_type}
   */
   readonly principalType?: string;
 }
@@ -2661,11 +3260,11 @@ export class AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesAuthenticatio
 }
 export interface AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesAuthentication {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#identities AccountNetworkPolicy#identities}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#identities AccountNetworkPolicy#identities}
   */
   readonly identities?: AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesAuthenticationIdentities[] | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#identity_type AccountNetworkPolicy#identity_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#identity_type AccountNetworkPolicy#identity_type}
   */
   readonly identityType?: string;
 }
@@ -2788,11 +3387,11 @@ export class AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesAuthenticatio
 }
 export interface AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesDestinationAccountApi {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#scope_qualifier AccountNetworkPolicy#scope_qualifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#scope_qualifier AccountNetworkPolicy#scope_qualifier}
   */
   readonly scopeQualifier?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#scopes AccountNetworkPolicy#scopes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#scopes AccountNetworkPolicy#scopes}
   */
   readonly scopes?: string[];
 }
@@ -2915,7 +3514,7 @@ export class AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesDestinationAc
 }
 export interface AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesDestinationAccountDatabricksOne {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#all_destinations AccountNetworkPolicy#all_destinations}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#all_destinations AccountNetworkPolicy#all_destinations}
   */
   readonly allDestinations?: boolean | cdktn.IResolvable;
 }
@@ -3009,7 +3608,7 @@ export class AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesDestinationAc
 }
 export interface AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesDestinationAccountUi {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#all_destinations AccountNetworkPolicy#all_destinations}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#all_destinations AccountNetworkPolicy#all_destinations}
   */
   readonly allDestinations?: boolean | cdktn.IResolvable;
 }
@@ -3103,7 +3702,7 @@ export class AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesDestinationAc
 }
 export interface AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesDestinationAppsRuntime {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#all_destinations AccountNetworkPolicy#all_destinations}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#all_destinations AccountNetworkPolicy#all_destinations}
   */
   readonly allDestinations?: boolean | cdktn.IResolvable;
 }
@@ -3197,7 +3796,7 @@ export class AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesDestinationAp
 }
 export interface AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesDestinationLakebaseRuntime {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#all_destinations AccountNetworkPolicy#all_destinations}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#all_destinations AccountNetworkPolicy#all_destinations}
   */
   readonly allDestinations?: boolean | cdktn.IResolvable;
 }
@@ -3291,15 +3890,15 @@ export class AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesDestinationLa
 }
 export interface AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesDestinationWorkspaceApi {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#excluded_scopes AccountNetworkPolicy#excluded_scopes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#excluded_scopes AccountNetworkPolicy#excluded_scopes}
   */
   readonly excludedScopes?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#scope_qualifier AccountNetworkPolicy#scope_qualifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#scope_qualifier AccountNetworkPolicy#scope_qualifier}
   */
   readonly scopeQualifier?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#scopes AccountNetworkPolicy#scopes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#scopes AccountNetworkPolicy#scopes}
   */
   readonly scopes?: string[];
 }
@@ -3451,7 +4050,7 @@ export class AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesDestinationWo
 }
 export interface AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesDestinationWorkspaceUi {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#all_destinations AccountNetworkPolicy#all_destinations}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#all_destinations AccountNetworkPolicy#all_destinations}
   */
   readonly allDestinations?: boolean | cdktn.IResolvable;
 }
@@ -3545,35 +4144,35 @@ export class AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesDestinationWo
 }
 export interface AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesDestination {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#account_api AccountNetworkPolicy#account_api}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#account_api AccountNetworkPolicy#account_api}
   */
   readonly accountApi?: AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesDestinationAccountApi;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#account_databricks_one AccountNetworkPolicy#account_databricks_one}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#account_databricks_one AccountNetworkPolicy#account_databricks_one}
   */
   readonly accountDatabricksOne?: AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesDestinationAccountDatabricksOne;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#account_ui AccountNetworkPolicy#account_ui}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#account_ui AccountNetworkPolicy#account_ui}
   */
   readonly accountUi?: AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesDestinationAccountUi;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#all_destinations AccountNetworkPolicy#all_destinations}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#all_destinations AccountNetworkPolicy#all_destinations}
   */
   readonly allDestinations?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#apps_runtime AccountNetworkPolicy#apps_runtime}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#apps_runtime AccountNetworkPolicy#apps_runtime}
   */
   readonly appsRuntime?: AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesDestinationAppsRuntime;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#lakebase_runtime AccountNetworkPolicy#lakebase_runtime}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#lakebase_runtime AccountNetworkPolicy#lakebase_runtime}
   */
   readonly lakebaseRuntime?: AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesDestinationLakebaseRuntime;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#workspace_api AccountNetworkPolicy#workspace_api}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#workspace_api AccountNetworkPolicy#workspace_api}
   */
   readonly workspaceApi?: AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesDestinationWorkspaceApi;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#workspace_ui AccountNetworkPolicy#workspace_ui}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#workspace_ui AccountNetworkPolicy#workspace_ui}
   */
   readonly workspaceUi?: AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesDestinationWorkspaceUi;
 }
@@ -3870,7 +4469,7 @@ export class AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesDestinationOu
 }
 export interface AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginExcludedIpRanges {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#ip_ranges AccountNetworkPolicy#ip_ranges}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#ip_ranges AccountNetworkPolicy#ip_ranges}
   */
   readonly ipRanges?: string[];
 }
@@ -3964,7 +4563,7 @@ export class AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginExclude
 }
 export interface AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginIncludedIpRanges {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#ip_ranges AccountNetworkPolicy#ip_ranges}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#ip_ranges AccountNetworkPolicy#ip_ranges}
   */
   readonly ipRanges?: string[];
 }
@@ -4056,19 +4655,150 @@ export class AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginInclude
     return this._ipRanges;
   }
 }
+export interface AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginManagedClientApplication {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#name AccountNetworkPolicy#name}
+  */
+  readonly name?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#regions AccountNetworkPolicy#regions}
+  */
+  readonly regions?: string[];
+}
+
+export function accountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginManagedClientApplicationToTerraform(struct?: AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginManagedClientApplication | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    name: cdktn.stringToTerraform(struct!.name),
+    regions: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.regions),
+  }
+}
+
+
+export function accountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginManagedClientApplicationToHclTerraform(struct?: AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginManagedClientApplication | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    name: {
+      value: cdktn.stringToHclTerraform(struct!.name),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    regions: {
+      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.regions),
+      isBlock: false,
+      type: "list",
+      storageClassType: "stringList",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginManagedClientApplicationOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginManagedClientApplication | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._name !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.name = this._name;
+    }
+    if (this._regions !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.regions = this._regions;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginManagedClientApplication | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._name = undefined;
+      this._regions = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._name = value.name;
+      this._regions = value.regions;
+    }
+  }
+
+  // name - computed: false, optional: true, required: false
+  private _name?: string; 
+  public get name() {
+    return this.getStringAttribute('name');
+  }
+  public set name(value: string) {
+    this._name = value;
+  }
+  public resetName() {
+    this._name = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get nameInput() {
+    return this._name;
+  }
+
+  // regions - computed: false, optional: true, required: false
+  private _regions?: string[]; 
+  public get regions() {
+    return this.getListAttribute('regions');
+  }
+  public set regions(value: string[]) {
+    this._regions = value;
+  }
+  public resetRegions() {
+    this._regions = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get regionsInput() {
+    return this._regions;
+  }
+}
 export interface AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOrigin {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#all_ip_ranges AccountNetworkPolicy#all_ip_ranges}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#all_ip_ranges AccountNetworkPolicy#all_ip_ranges}
   */
   readonly allIpRanges?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#excluded_ip_ranges AccountNetworkPolicy#excluded_ip_ranges}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#excluded_ip_ranges AccountNetworkPolicy#excluded_ip_ranges}
   */
   readonly excludedIpRanges?: AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginExcludedIpRanges;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#included_ip_ranges AccountNetworkPolicy#included_ip_ranges}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#included_ip_ranges AccountNetworkPolicy#included_ip_ranges}
   */
   readonly includedIpRanges?: AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginIncludedIpRanges;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#managed_client_application AccountNetworkPolicy#managed_client_application}
+  */
+  readonly managedClientApplication?: AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginManagedClientApplication;
 }
 
 export function accountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginToTerraform(struct?: AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOrigin | cdktn.IResolvable): any {
@@ -4080,6 +4810,7 @@ export function accountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginToTe
     all_ip_ranges: cdktn.booleanToTerraform(struct!.allIpRanges),
     excluded_ip_ranges: accountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginExcludedIpRangesToTerraform(struct!.excludedIpRanges),
     included_ip_ranges: accountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginIncludedIpRangesToTerraform(struct!.includedIpRanges),
+    managed_client_application: accountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginManagedClientApplicationToTerraform(struct!.managedClientApplication),
   }
 }
 
@@ -4107,6 +4838,12 @@ export function accountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginToHc
       isBlock: true,
       type: "struct",
       storageClassType: "AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginIncludedIpRanges",
+    },
+    managed_client_application: {
+      value: accountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginManagedClientApplicationToHclTerraform(struct!.managedClientApplication),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginManagedClientApplication",
     },
   };
 
@@ -4144,6 +4881,10 @@ export class AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginOutputR
       hasAnyValues = true;
       internalValueResult.includedIpRanges = this._includedIpRanges?.internalValue;
     }
+    if (this._managedClientApplication?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.managedClientApplication = this._managedClientApplication?.internalValue;
+    }
     return hasAnyValues ? internalValueResult : undefined;
   }
 
@@ -4154,6 +4895,7 @@ export class AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginOutputR
       this._allIpRanges = undefined;
       this._excludedIpRanges.internalValue = undefined;
       this._includedIpRanges.internalValue = undefined;
+      this._managedClientApplication.internalValue = undefined;
     }
     else if (cdktn.Tokenization.isResolvable(value)) {
       this.isEmptyObject = false;
@@ -4165,6 +4907,7 @@ export class AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginOutputR
       this._allIpRanges = value.allIpRanges;
       this._excludedIpRanges.internalValue = value.excludedIpRanges;
       this._includedIpRanges.internalValue = value.includedIpRanges;
+      this._managedClientApplication.internalValue = value.managedClientApplication;
     }
   }
 
@@ -4215,22 +4958,38 @@ export class AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginOutputR
   public get includedIpRangesInput() {
     return this._includedIpRanges.internalValue;
   }
+
+  // managed_client_application - computed: false, optional: true, required: false
+  private _managedClientApplication = new AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginManagedClientApplicationOutputReference(this, "managed_client_application");
+  public get managedClientApplication() {
+    return this._managedClientApplication;
+  }
+  public putManagedClientApplication(value: AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginManagedClientApplication) {
+    this._managedClientApplication.internalValue = value;
+  }
+  public resetManagedClientApplication() {
+    this._managedClientApplication.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get managedClientApplicationInput() {
+    return this._managedClientApplication.internalValue;
+  }
 }
 export interface AccountNetworkPolicyIngressDryRunPublicAccessDenyRules {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#authentication AccountNetworkPolicy#authentication}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#authentication AccountNetworkPolicy#authentication}
   */
   readonly authentication?: AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesAuthentication;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#destination AccountNetworkPolicy#destination}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#destination AccountNetworkPolicy#destination}
   */
   readonly destination?: AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesDestination;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#label AccountNetworkPolicy#label}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#label AccountNetworkPolicy#label}
   */
   readonly label?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#origin AccountNetworkPolicy#origin}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#origin AccountNetworkPolicy#origin}
   */
   readonly origin?: AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOrigin;
 }
@@ -4433,15 +5192,15 @@ export class AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesList extends 
 }
 export interface AccountNetworkPolicyIngressDryRunPublicAccess {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#allow_rules AccountNetworkPolicy#allow_rules}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#allow_rules AccountNetworkPolicy#allow_rules}
   */
   readonly allowRules?: AccountNetworkPolicyIngressDryRunPublicAccessAllowRules[] | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#deny_rules AccountNetworkPolicy#deny_rules}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#deny_rules AccountNetworkPolicy#deny_rules}
   */
   readonly denyRules?: AccountNetworkPolicyIngressDryRunPublicAccessDenyRules[] | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#restriction_mode AccountNetworkPolicy#restriction_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#restriction_mode AccountNetworkPolicy#restriction_mode}
   */
   readonly restrictionMode: string;
 }
@@ -4590,15 +5349,15 @@ export class AccountNetworkPolicyIngressDryRunPublicAccessOutputReference extend
 }
 export interface AccountNetworkPolicyIngressDryRun {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#cross_workspace_access AccountNetworkPolicy#cross_workspace_access}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#cross_workspace_access AccountNetworkPolicy#cross_workspace_access}
   */
   readonly crossWorkspaceAccess?: AccountNetworkPolicyIngressDryRunCrossWorkspaceAccess;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#private_access AccountNetworkPolicy#private_access}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#private_access AccountNetworkPolicy#private_access}
   */
   readonly privateAccess?: AccountNetworkPolicyIngressDryRunPrivateAccess;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy#public_access AccountNetworkPolicy#public_access}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/account_network_policy#public_access AccountNetworkPolicy#public_access}
   */
   readonly publicAccess?: AccountNetworkPolicyIngressDryRunPublicAccess;
 }

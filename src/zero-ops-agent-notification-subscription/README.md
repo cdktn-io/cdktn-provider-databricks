@@ -1,3 +1,3 @@
 # `databricks_zero_ops_agent_notification_subscription`
 
-Refer to the Terraform Registry for docs: [`databricks_zero_ops_agent_notification_subscription`](https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/zero_ops_agent_notification_subscription).
+Refer to the Terraform Registry for docs: [`databricks_zero_ops_agent_notification_subscription`](https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription).

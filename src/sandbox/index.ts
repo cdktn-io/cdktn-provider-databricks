@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/sandbox
+// https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sandbox
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,29 +13,29 @@ import * as cdktn from 'cdktn';
 
 export interface SandboxConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/sandbox#display_name Sandbox#display_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sandbox#display_name Sandbox#display_name}
   */
   readonly displayName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/sandbox#metadata Sandbox#metadata}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sandbox#metadata Sandbox#metadata}
   */
   readonly metadata?: SandboxMetadata;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/sandbox#provider_config Sandbox#provider_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sandbox#provider_config Sandbox#provider_config}
   */
   readonly providerConfig?: SandboxProviderConfig;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/sandbox#sandbox_id Sandbox#sandbox_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sandbox#sandbox_id Sandbox#sandbox_id}
   */
   readonly sandboxId: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/sandbox#spec Sandbox#spec}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sandbox#spec Sandbox#spec}
   */
   readonly spec?: SandboxSpec;
 }
 export interface SandboxMetadata {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/sandbox#custom_tags Sandbox#custom_tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sandbox#custom_tags Sandbox#custom_tags}
   */
   readonly customTags?: { [key: string]: string };
 }
@@ -129,7 +129,7 @@ export class SandboxMetadataOutputReference extends cdktn.ComplexObject {
 }
 export interface SandboxProviderConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/sandbox#workspace_id Sandbox#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sandbox#workspace_id Sandbox#workspace_id}
   */
   readonly workspaceId?: string;
 }
@@ -223,15 +223,15 @@ export class SandboxProviderConfigOutputReference extends cdktn.ComplexObject {
 }
 export interface SandboxSpecCompute {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/sandbox#cpu Sandbox#cpu}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sandbox#cpu Sandbox#cpu}
   */
   readonly cpu?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/sandbox#inactivity_timeout Sandbox#inactivity_timeout}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sandbox#inactivity_timeout Sandbox#inactivity_timeout}
   */
   readonly inactivityTimeout?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/sandbox#memory_mib Sandbox#memory_mib}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sandbox#memory_mib Sandbox#memory_mib}
   */
   readonly memoryMib?: number;
 }
@@ -383,7 +383,7 @@ export class SandboxSpecComputeOutputReference extends cdktn.ComplexObject {
 }
 export interface SandboxSpecEnvironment {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/sandbox#image_uri Sandbox#image_uri}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sandbox#image_uri Sandbox#image_uri}
   */
   readonly imageUri?: string;
 }
@@ -477,7 +477,7 @@ export class SandboxSpecEnvironmentOutputReference extends cdktn.ComplexObject {
 }
 export interface SandboxSpecIdentity {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/sandbox#api_scopes Sandbox#api_scopes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sandbox#api_scopes Sandbox#api_scopes}
   */
   readonly apiScopes?: string[];
 }
@@ -630,7 +630,7 @@ export class SandboxSpecNetworkOutputReference extends cdktn.ComplexObject {
 }
 export interface SandboxSpecStorage {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/sandbox#persistence_enabled Sandbox#persistence_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sandbox#persistence_enabled Sandbox#persistence_enabled}
   */
   readonly persistenceEnabled?: boolean | cdktn.IResolvable;
 }
@@ -724,23 +724,23 @@ export class SandboxSpecStorageOutputReference extends cdktn.ComplexObject {
 }
 export interface SandboxSpec {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/sandbox#compute Sandbox#compute}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sandbox#compute Sandbox#compute}
   */
   readonly compute?: SandboxSpecCompute;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/sandbox#environment Sandbox#environment}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sandbox#environment Sandbox#environment}
   */
   readonly environment?: SandboxSpecEnvironment;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/sandbox#identity Sandbox#identity}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sandbox#identity Sandbox#identity}
   */
   readonly identity?: SandboxSpecIdentity;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/sandbox#network Sandbox#network}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sandbox#network Sandbox#network}
   */
   readonly network?: SandboxSpecNetwork;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/sandbox#storage Sandbox#storage}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sandbox#storage Sandbox#storage}
   */
   readonly storage?: SandboxSpecStorage;
 }
@@ -1004,7 +1004,7 @@ export class SandboxStatusOutputReference extends cdktn.ComplexObject {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/sandbox databricks_sandbox}
+* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sandbox databricks_sandbox}
 */
 export class Sandbox extends cdktn.TerraformResource {
 
@@ -1020,7 +1020,7 @@ export class Sandbox extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a Sandbox resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the Sandbox to import
-  * @param importFromId The id of the existing Sandbox that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/sandbox#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing Sandbox that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sandbox#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the Sandbox to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -1032,7 +1032,7 @@ export class Sandbox extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/sandbox databricks_sandbox} Resource
+  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sandbox databricks_sandbox} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -1043,7 +1043,7 @@ export class Sandbox extends cdktn.TerraformResource {
       terraformResourceType: 'databricks_sandbox',
       terraformGeneratorMetadata: {
         providerName: 'databricks',
-        providerVersion: '1.148.0',
+        providerVersion: '1.149.0',
         providerVersionConstraint: '~> 1.0'
       },
       provider: config.provider,

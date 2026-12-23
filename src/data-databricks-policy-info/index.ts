@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info
+// https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,29 +13,29 @@ import * as cdktn from 'cdktn';
 
 export interface DataDatabricksPolicyInfoConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#name DataDatabricksPolicyInfo#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#name DataDatabricksPolicyInfo#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#on_securable_fullname DataDatabricksPolicyInfo#on_securable_fullname}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#on_securable_fullname DataDatabricksPolicyInfo#on_securable_fullname}
   */
   readonly onSecurableFullname: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#on_securable_type DataDatabricksPolicyInfo#on_securable_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#on_securable_type DataDatabricksPolicyInfo#on_securable_type}
   */
   readonly onSecurableType: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#provider_config DataDatabricksPolicyInfo#provider_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#provider_config DataDatabricksPolicyInfo#provider_config}
   */
   readonly providerConfig?: DataDatabricksPolicyInfoProviderConfig;
 }
 export interface DataDatabricksPolicyInfoColumnMaskUsingFunctionArgExpressionTagIntrospectionColumnTagValue {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#column_alias DataDatabricksPolicyInfo#column_alias}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#column_alias DataDatabricksPolicyInfo#column_alias}
   */
   readonly columnAlias: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#tag_key DataDatabricksPolicyInfo#tag_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#tag_key DataDatabricksPolicyInfo#tag_key}
   */
   readonly tagKey: string;
 }
@@ -152,7 +152,7 @@ export class DataDatabricksPolicyInfoColumnMaskUsingFunctionArgExpressionTagIntr
 }
 export interface DataDatabricksPolicyInfoColumnMaskUsingFunctionArgExpressionTagIntrospectionTagValue {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#tag_key DataDatabricksPolicyInfo#tag_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#tag_key DataDatabricksPolicyInfo#tag_key}
   */
   readonly tagKey: string;
 }
@@ -243,11 +243,11 @@ export class DataDatabricksPolicyInfoColumnMaskUsingFunctionArgExpressionTagIntr
 }
 export interface DataDatabricksPolicyInfoColumnMaskUsingFunctionArgExpressionTagIntrospection {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#column_tag_value DataDatabricksPolicyInfo#column_tag_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#column_tag_value DataDatabricksPolicyInfo#column_tag_value}
   */
   readonly columnTagValue?: DataDatabricksPolicyInfoColumnMaskUsingFunctionArgExpressionTagIntrospectionColumnTagValue;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#tag_value DataDatabricksPolicyInfo#tag_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#tag_value DataDatabricksPolicyInfo#tag_value}
   */
   readonly tagValue?: DataDatabricksPolicyInfoColumnMaskUsingFunctionArgExpressionTagIntrospectionTagValue;
 }
@@ -370,7 +370,7 @@ export class DataDatabricksPolicyInfoColumnMaskUsingFunctionArgExpressionTagIntr
 }
 export interface DataDatabricksPolicyInfoColumnMaskUsingFunctionArgExpression {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#tag_introspection DataDatabricksPolicyInfo#tag_introspection}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#tag_introspection DataDatabricksPolicyInfo#tag_introspection}
   */
   readonly tagIntrospection?: DataDatabricksPolicyInfoColumnMaskUsingFunctionArgExpressionTagIntrospection;
 }
@@ -464,15 +464,15 @@ export class DataDatabricksPolicyInfoColumnMaskUsingFunctionArgExpressionOutputR
 }
 export interface DataDatabricksPolicyInfoColumnMaskUsing {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#alias DataDatabricksPolicyInfo#alias}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#alias DataDatabricksPolicyInfo#alias}
   */
   readonly alias?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#constant DataDatabricksPolicyInfo#constant}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#constant DataDatabricksPolicyInfo#constant}
   */
   readonly constant?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#function_arg_expression DataDatabricksPolicyInfo#function_arg_expression}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#function_arg_expression DataDatabricksPolicyInfo#function_arg_expression}
   */
   readonly functionArgExpression?: DataDatabricksPolicyInfoColumnMaskUsingFunctionArgExpression;
 }
@@ -646,15 +646,15 @@ export class DataDatabricksPolicyInfoColumnMaskUsingList extends cdktn.ComplexLi
 }
 export interface DataDatabricksPolicyInfoColumnMask {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#function_name DataDatabricksPolicyInfo#function_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#function_name DataDatabricksPolicyInfo#function_name}
   */
   readonly functionName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#on_column DataDatabricksPolicyInfo#on_column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#on_column DataDatabricksPolicyInfo#on_column}
   */
   readonly onColumn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#using DataDatabricksPolicyInfo#using}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#using DataDatabricksPolicyInfo#using}
   */
   readonly using?: DataDatabricksPolicyInfoColumnMaskUsing[] | cdktn.IResolvable;
 }
@@ -790,7 +790,7 @@ export class DataDatabricksPolicyInfoColumnMaskOutputReference extends cdktn.Com
 }
 export interface DataDatabricksPolicyInfoDeny {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#privileges DataDatabricksPolicyInfo#privileges}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#privileges DataDatabricksPolicyInfo#privileges}
   */
   readonly privileges: string[];
 }
@@ -871,11 +871,11 @@ export class DataDatabricksPolicyInfoDenyOutputReference extends cdktn.ComplexOb
 }
 export interface DataDatabricksPolicyInfoGovernedTags {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#tag_key DataDatabricksPolicyInfo#tag_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#tag_key DataDatabricksPolicyInfo#tag_key}
   */
   readonly tagKey: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#tag_value DataDatabricksPolicyInfo#tag_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#tag_value DataDatabricksPolicyInfo#tag_value}
   */
   readonly tagValue?: string;
 }
@@ -1007,7 +1007,7 @@ export class DataDatabricksPolicyInfoGovernedTagsList extends cdktn.ComplexList 
 }
 export interface DataDatabricksPolicyInfoGrant {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#privileges DataDatabricksPolicyInfo#privileges}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#privileges DataDatabricksPolicyInfo#privileges}
   */
   readonly privileges: string[];
 }
@@ -1088,11 +1088,11 @@ export class DataDatabricksPolicyInfoGrantOutputReference extends cdktn.ComplexO
 }
 export interface DataDatabricksPolicyInfoMatchColumns {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#alias DataDatabricksPolicyInfo#alias}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#alias DataDatabricksPolicyInfo#alias}
   */
   readonly alias?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#condition DataDatabricksPolicyInfo#condition}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#condition DataDatabricksPolicyInfo#condition}
   */
   readonly condition?: string;
 }
@@ -1227,7 +1227,7 @@ export class DataDatabricksPolicyInfoMatchColumnsList extends cdktn.ComplexList 
 }
 export interface DataDatabricksPolicyInfoProviderConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#workspace_id DataDatabricksPolicyInfo#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#workspace_id DataDatabricksPolicyInfo#workspace_id}
   */
   readonly workspaceId?: string;
 }
@@ -1321,11 +1321,11 @@ export class DataDatabricksPolicyInfoProviderConfigOutputReference extends cdktn
 }
 export interface DataDatabricksPolicyInfoRowFilterUsingFunctionArgExpressionTagIntrospectionColumnTagValue {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#column_alias DataDatabricksPolicyInfo#column_alias}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#column_alias DataDatabricksPolicyInfo#column_alias}
   */
   readonly columnAlias: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#tag_key DataDatabricksPolicyInfo#tag_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#tag_key DataDatabricksPolicyInfo#tag_key}
   */
   readonly tagKey: string;
 }
@@ -1442,7 +1442,7 @@ export class DataDatabricksPolicyInfoRowFilterUsingFunctionArgExpressionTagIntro
 }
 export interface DataDatabricksPolicyInfoRowFilterUsingFunctionArgExpressionTagIntrospectionTagValue {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#tag_key DataDatabricksPolicyInfo#tag_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#tag_key DataDatabricksPolicyInfo#tag_key}
   */
   readonly tagKey: string;
 }
@@ -1533,11 +1533,11 @@ export class DataDatabricksPolicyInfoRowFilterUsingFunctionArgExpressionTagIntro
 }
 export interface DataDatabricksPolicyInfoRowFilterUsingFunctionArgExpressionTagIntrospection {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#column_tag_value DataDatabricksPolicyInfo#column_tag_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#column_tag_value DataDatabricksPolicyInfo#column_tag_value}
   */
   readonly columnTagValue?: DataDatabricksPolicyInfoRowFilterUsingFunctionArgExpressionTagIntrospectionColumnTagValue;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#tag_value DataDatabricksPolicyInfo#tag_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#tag_value DataDatabricksPolicyInfo#tag_value}
   */
   readonly tagValue?: DataDatabricksPolicyInfoRowFilterUsingFunctionArgExpressionTagIntrospectionTagValue;
 }
@@ -1660,7 +1660,7 @@ export class DataDatabricksPolicyInfoRowFilterUsingFunctionArgExpressionTagIntro
 }
 export interface DataDatabricksPolicyInfoRowFilterUsingFunctionArgExpression {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#tag_introspection DataDatabricksPolicyInfo#tag_introspection}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#tag_introspection DataDatabricksPolicyInfo#tag_introspection}
   */
   readonly tagIntrospection?: DataDatabricksPolicyInfoRowFilterUsingFunctionArgExpressionTagIntrospection;
 }
@@ -1754,15 +1754,15 @@ export class DataDatabricksPolicyInfoRowFilterUsingFunctionArgExpressionOutputRe
 }
 export interface DataDatabricksPolicyInfoRowFilterUsing {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#alias DataDatabricksPolicyInfo#alias}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#alias DataDatabricksPolicyInfo#alias}
   */
   readonly alias?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#constant DataDatabricksPolicyInfo#constant}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#constant DataDatabricksPolicyInfo#constant}
   */
   readonly constant?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#function_arg_expression DataDatabricksPolicyInfo#function_arg_expression}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#function_arg_expression DataDatabricksPolicyInfo#function_arg_expression}
   */
   readonly functionArgExpression?: DataDatabricksPolicyInfoRowFilterUsingFunctionArgExpression;
 }
@@ -1936,11 +1936,11 @@ export class DataDatabricksPolicyInfoRowFilterUsingList extends cdktn.ComplexLis
 }
 export interface DataDatabricksPolicyInfoRowFilter {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#function_name DataDatabricksPolicyInfo#function_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#function_name DataDatabricksPolicyInfo#function_name}
   */
   readonly functionName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#using DataDatabricksPolicyInfo#using}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#using DataDatabricksPolicyInfo#using}
   */
   readonly using?: DataDatabricksPolicyInfoRowFilterUsing[] | cdktn.IResolvable;
 }
@@ -2050,11 +2050,11 @@ export class DataDatabricksPolicyInfoRowFilterOutputReference extends cdktn.Comp
 }
 export interface DataDatabricksPolicyInfoServiceBuiltinLlmJudge {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#guardrail DataDatabricksPolicyInfo#guardrail}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#guardrail DataDatabricksPolicyInfo#guardrail}
   */
   readonly guardrail: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#model_service_name DataDatabricksPolicyInfo#model_service_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#model_service_name DataDatabricksPolicyInfo#model_service_name}
   */
   readonly modelServiceName: string;
 }
@@ -2176,7 +2176,7 @@ export class DataDatabricksPolicyInfoServiceBuiltinLlmJudgeOutputReference exten
 }
 export interface DataDatabricksPolicyInfoServiceBuiltinSensitiveDataClassifiers {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#classifier_name DataDatabricksPolicyInfo#classifier_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#classifier_name DataDatabricksPolicyInfo#classifier_name}
   */
   readonly classifierName: string;
 }
@@ -2279,11 +2279,11 @@ export class DataDatabricksPolicyInfoServiceBuiltinSensitiveDataClassifiersList 
 }
 export interface DataDatabricksPolicyInfoServiceBuiltinSensitiveData {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#action DataDatabricksPolicyInfo#action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#action DataDatabricksPolicyInfo#action}
   */
   readonly action: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#classifiers DataDatabricksPolicyInfo#classifiers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#classifiers DataDatabricksPolicyInfo#classifiers}
   */
   readonly classifiers: DataDatabricksPolicyInfoServiceBuiltinSensitiveDataClassifiers[] | cdktn.IResolvable;
 }
@@ -2400,11 +2400,11 @@ export class DataDatabricksPolicyInfoServiceBuiltinSensitiveDataOutputReference 
 }
 export interface DataDatabricksPolicyInfoServiceBuiltin {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#llm_judge DataDatabricksPolicyInfo#llm_judge}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#llm_judge DataDatabricksPolicyInfo#llm_judge}
   */
   readonly llmJudge?: DataDatabricksPolicyInfoServiceBuiltinLlmJudge;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#sensitive_data DataDatabricksPolicyInfo#sensitive_data}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#sensitive_data DataDatabricksPolicyInfo#sensitive_data}
   */
   readonly sensitiveData?: DataDatabricksPolicyInfoServiceBuiltinSensitiveData;
 }
@@ -2527,7 +2527,7 @@ export class DataDatabricksPolicyInfoServiceBuiltinOutputReference extends cdktn
 }
 export interface DataDatabricksPolicyInfoServiceConversationWindow {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#max_turns DataDatabricksPolicyInfo#max_turns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#max_turns DataDatabricksPolicyInfo#max_turns}
   */
   readonly maxTurns?: number;
 }
@@ -2621,15 +2621,15 @@ export class DataDatabricksPolicyInfoServiceConversationWindowOutputReference ex
 }
 export interface DataDatabricksPolicyInfoServiceCustomLlmJudge {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#action DataDatabricksPolicyInfo#action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#action DataDatabricksPolicyInfo#action}
   */
   readonly action: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#model_service_name DataDatabricksPolicyInfo#model_service_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#model_service_name DataDatabricksPolicyInfo#model_service_name}
   */
   readonly modelServiceName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#prompt DataDatabricksPolicyInfo#prompt}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#prompt DataDatabricksPolicyInfo#prompt}
   */
   readonly prompt: string;
 }
@@ -2777,11 +2777,11 @@ export class DataDatabricksPolicyInfoServiceCustomLlmJudgeOutputReference extend
 }
 export interface DataDatabricksPolicyInfoServiceCustomPythonFunction {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#config DataDatabricksPolicyInfo#config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#config DataDatabricksPolicyInfo#config}
   */
   readonly config?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#function_name DataDatabricksPolicyInfo#function_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#function_name DataDatabricksPolicyInfo#function_name}
   */
   readonly functionName: string;
 }
@@ -2906,7 +2906,7 @@ export class DataDatabricksPolicyInfoServiceCustomPythonFunctionOutputReference 
 }
 export interface DataDatabricksPolicyInfoServiceCustomSqlFunction {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#function_name DataDatabricksPolicyInfo#function_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#function_name DataDatabricksPolicyInfo#function_name}
   */
   readonly functionName: string;
 }
@@ -3002,15 +3002,15 @@ export class DataDatabricksPolicyInfoServiceCustomSqlFunctionOutputReference ext
 }
 export interface DataDatabricksPolicyInfoServiceCustom {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#llm_judge DataDatabricksPolicyInfo#llm_judge}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#llm_judge DataDatabricksPolicyInfo#llm_judge}
   */
   readonly llmJudge?: DataDatabricksPolicyInfoServiceCustomLlmJudge;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#python_function DataDatabricksPolicyInfo#python_function}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#python_function DataDatabricksPolicyInfo#python_function}
   */
   readonly pythonFunction?: DataDatabricksPolicyInfoServiceCustomPythonFunction;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#sql_function DataDatabricksPolicyInfo#sql_function}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#sql_function DataDatabricksPolicyInfo#sql_function}
   */
   readonly sqlFunction?: DataDatabricksPolicyInfoServiceCustomSqlFunction;
 }
@@ -3162,19 +3162,19 @@ export class DataDatabricksPolicyInfoServiceCustomOutputReference extends cdktn.
 }
 export interface DataDatabricksPolicyInfoServiceExternal {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#connection_name DataDatabricksPolicyInfo#connection_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#connection_name DataDatabricksPolicyInfo#connection_name}
   */
   readonly connectionName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#path DataDatabricksPolicyInfo#path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#path DataDatabricksPolicyInfo#path}
   */
   readonly path?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#policy_config DataDatabricksPolicyInfo#policy_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#policy_config DataDatabricksPolicyInfo#policy_config}
   */
   readonly policyConfig?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#timeout DataDatabricksPolicyInfo#timeout}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#timeout DataDatabricksPolicyInfo#timeout}
   */
   readonly timeout?: string;
 }
@@ -3357,35 +3357,35 @@ export class DataDatabricksPolicyInfoServiceExternalOutputReference extends cdkt
 }
 export interface DataDatabricksPolicyInfoService {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#builtin DataDatabricksPolicyInfo#builtin}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#builtin DataDatabricksPolicyInfo#builtin}
   */
   readonly builtin?: DataDatabricksPolicyInfoServiceBuiltin;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#conversation_window DataDatabricksPolicyInfo#conversation_window}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#conversation_window DataDatabricksPolicyInfo#conversation_window}
   */
   readonly conversationWindow?: DataDatabricksPolicyInfoServiceConversationWindow;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#custom DataDatabricksPolicyInfo#custom}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#custom DataDatabricksPolicyInfo#custom}
   */
   readonly custom?: DataDatabricksPolicyInfoServiceCustom;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#external DataDatabricksPolicyInfo#external}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#external DataDatabricksPolicyInfo#external}
   */
   readonly external?: DataDatabricksPolicyInfoServiceExternal;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#mode DataDatabricksPolicyInfo#mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#mode DataDatabricksPolicyInfo#mode}
   */
   readonly mode: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#phases DataDatabricksPolicyInfo#phases}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#phases DataDatabricksPolicyInfo#phases}
   */
   readonly phases?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#rank DataDatabricksPolicyInfo#rank}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#rank DataDatabricksPolicyInfo#rank}
   */
   readonly rank?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#stream_mode DataDatabricksPolicyInfo#stream_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#stream_mode DataDatabricksPolicyInfo#stream_mode}
   */
   readonly streamMode?: string;
 }
@@ -3669,7 +3669,7 @@ export class DataDatabricksPolicyInfoServiceOutputReference extends cdktn.Comple
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info databricks_policy_info}
+* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info databricks_policy_info}
 */
 export class DataDatabricksPolicyInfo extends cdktn.TerraformDataSource {
 
@@ -3685,7 +3685,7 @@ export class DataDatabricksPolicyInfo extends cdktn.TerraformDataSource {
   * Generates CDKTN code for importing a DataDatabricksPolicyInfo resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataDatabricksPolicyInfo to import
-  * @param importFromId The id of the existing DataDatabricksPolicyInfo that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataDatabricksPolicyInfo that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataDatabricksPolicyInfo to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -3697,7 +3697,7 @@ export class DataDatabricksPolicyInfo extends cdktn.TerraformDataSource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info databricks_policy_info} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info databricks_policy_info} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -3708,7 +3708,7 @@ export class DataDatabricksPolicyInfo extends cdktn.TerraformDataSource {
       terraformResourceType: 'databricks_policy_info',
       terraformGeneratorMetadata: {
         providerName: 'databricks',
-        providerVersion: '1.148.0',
+        providerVersion: '1.149.0',
         providerVersionConstraint: '~> 1.0'
       },
       provider: config.provider,
