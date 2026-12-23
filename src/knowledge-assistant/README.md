@@ -1,3 +1,3 @@
 # `databricks_knowledge_assistant`
 
-Refer to the Terraform Registry for docs: [`databricks_knowledge_assistant`](https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/knowledge_assistant).
+Refer to the Terraform Registry for docs: [`databricks_knowledge_assistant`](https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/knowledge_assistant).

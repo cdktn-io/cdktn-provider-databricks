@@ -1,3 +1,3 @@
 # `databricks_query`
 
-Refer to the Terraform Registry for docs: [`databricks_query`](https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/query).
+Refer to the Terraform Registry for docs: [`databricks_query`](https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/query).

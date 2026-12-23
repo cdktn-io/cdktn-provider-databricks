@@ -89,6 +89,7 @@ export * as ipAccessList from './ip-access-list/index';
 export * as job from './job/index';
 export * as knowledgeAssistant from './knowledge-assistant/index';
 export * as knowledgeAssistantKnowledgeSource from './knowledge-assistant-knowledge-source/index';
+export * as knowledgePage from './knowledge-page/index';
 export * as lakehouseMonitor from './lakehouse-monitor/index';
 export * as lakewatchAlertConfig from './lakewatch-alert-config/index';
 export * as lakewatchCommonConfig from './lakewatch-common-config/index';
@@ -309,6 +310,8 @@ export * as dataDatabricksKnowledgeAssistant from './data-databricks-knowledge-a
 export * as dataDatabricksKnowledgeAssistantKnowledgeSource from './data-databricks-knowledge-assistant-knowledge-source/index';
 export * as dataDatabricksKnowledgeAssistantKnowledgeSources from './data-databricks-knowledge-assistant-knowledge-sources/index';
 export * as dataDatabricksKnowledgeAssistants from './data-databricks-knowledge-assistants/index';
+export * as dataDatabricksKnowledgePage from './data-databricks-knowledge-page/index';
+export * as dataDatabricksKnowledgePages from './data-databricks-knowledge-pages/index';
 export * as dataDatabricksLakewatchAlertConfig from './data-databricks-lakewatch-alert-config/index';
 export * as dataDatabricksLakewatchBuiltinParser from './data-databricks-lakewatch-builtin-parser/index';
 export * as dataDatabricksLakewatchBuiltinParserVersion from './data-databricks-lakewatch-builtin-parser-version/index';

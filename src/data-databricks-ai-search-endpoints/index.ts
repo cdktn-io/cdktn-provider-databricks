@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/ai_search_endpoints
+// https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/ai_search_endpoints
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,25 +13,25 @@ import * as cdktn from 'cdktn';
 
 export interface DataDatabricksAiSearchEndpointsConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/ai_search_endpoints#page_size DataDatabricksAiSearchEndpoints#page_size}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/ai_search_endpoints#page_size DataDatabricksAiSearchEndpoints#page_size}
   */
   readonly pageSize?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/ai_search_endpoints#parent DataDatabricksAiSearchEndpoints#parent}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/ai_search_endpoints#parent DataDatabricksAiSearchEndpoints#parent}
   */
   readonly parent: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/ai_search_endpoints#provider_config DataDatabricksAiSearchEndpoints#provider_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/ai_search_endpoints#provider_config DataDatabricksAiSearchEndpoints#provider_config}
   */
   readonly providerConfig?: DataDatabricksAiSearchEndpointsProviderConfig;
 }
 export interface DataDatabricksAiSearchEndpointsEndpointsCustomTags {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/ai_search_endpoints#key DataDatabricksAiSearchEndpoints#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/ai_search_endpoints#key DataDatabricksAiSearchEndpoints#key}
   */
   readonly key: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/ai_search_endpoints#value DataDatabricksAiSearchEndpoints#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/ai_search_endpoints#value DataDatabricksAiSearchEndpoints#value}
   */
   readonly value?: string;
 }
@@ -220,6 +220,154 @@ export class DataDatabricksAiSearchEndpointsEndpointsEndpointStatusOutputReferen
     return this.getStringAttribute('state');
   }
 }
+export interface DataDatabricksAiSearchEndpointsEndpointsGuidanceTargetQpsIncrease {
+}
+
+export function dataDatabricksAiSearchEndpointsEndpointsGuidanceTargetQpsIncreaseToTerraform(struct?: DataDatabricksAiSearchEndpointsEndpointsGuidanceTargetQpsIncrease): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+  }
+}
+
+
+export function dataDatabricksAiSearchEndpointsEndpointsGuidanceTargetQpsIncreaseToHclTerraform(struct?: DataDatabricksAiSearchEndpointsEndpointsGuidanceTargetQpsIncrease): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+  };
+  return attrs;
+}
+
+export class DataDatabricksAiSearchEndpointsEndpointsGuidanceTargetQpsIncreaseOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): DataDatabricksAiSearchEndpointsEndpointsGuidanceTargetQpsIncrease | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataDatabricksAiSearchEndpointsEndpointsGuidanceTargetQpsIncrease | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+    }
+  }
+
+  // guidance_type - computed: true, optional: false, required: false
+  public get guidanceType() {
+    return this.getStringAttribute('guidance_type');
+  }
+
+  // limit - computed: true, optional: false, required: false
+  public get limit() {
+    return this.getStringAttribute('limit');
+  }
+
+  // peak_demand_qps - computed: true, optional: false, required: false
+  public get peakDemandQps() {
+    return this.getNumberAttribute('peak_demand_qps');
+  }
+
+  // peak_utilization_percent - computed: true, optional: false, required: false
+  public get peakUtilizationPercent() {
+    return this.getNumberAttribute('peak_utilization_percent');
+  }
+
+  // rejected_query_count - computed: true, optional: false, required: false
+  public get rejectedQueryCount() {
+    return this.getNumberAttribute('rejected_query_count');
+  }
+
+  // suggested_target_qps - computed: true, optional: false, required: false
+  public get suggestedTargetQps() {
+    return this.getNumberAttribute('suggested_target_qps');
+  }
+}
+export interface DataDatabricksAiSearchEndpointsEndpointsGuidanceTargetQpsRecommendation {
+}
+
+export function dataDatabricksAiSearchEndpointsEndpointsGuidanceTargetQpsRecommendationToTerraform(struct?: DataDatabricksAiSearchEndpointsEndpointsGuidanceTargetQpsRecommendation): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+  }
+}
+
+
+export function dataDatabricksAiSearchEndpointsEndpointsGuidanceTargetQpsRecommendationToHclTerraform(struct?: DataDatabricksAiSearchEndpointsEndpointsGuidanceTargetQpsRecommendation): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+  };
+  return attrs;
+}
+
+export class DataDatabricksAiSearchEndpointsEndpointsGuidanceTargetQpsRecommendationOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): DataDatabricksAiSearchEndpointsEndpointsGuidanceTargetQpsRecommendation | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataDatabricksAiSearchEndpointsEndpointsGuidanceTargetQpsRecommendation | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+    }
+  }
+
+  // level - computed: true, optional: false, required: false
+  public get level() {
+    return this.getStringAttribute('level');
+  }
+
+  // peak_qps - computed: true, optional: false, required: false
+  public get peakQps() {
+    return this.getNumberAttribute('peak_qps');
+  }
+
+  // peak_utilization_percent - computed: true, optional: false, required: false
+  public get peakUtilizationPercent() {
+    return this.getNumberAttribute('peak_utilization_percent');
+  }
+
+  // suggested_target_qps - computed: true, optional: false, required: false
+  public get suggestedTargetQps() {
+    return this.getNumberAttribute('suggested_target_qps');
+  }
+}
 export interface DataDatabricksAiSearchEndpointsEndpointsGuidance {
 }
 
@@ -274,6 +422,18 @@ export class DataDatabricksAiSearchEndpointsEndpointsGuidanceOutputReference ext
     return this.getListAttribute('applicable_types');
   }
 
+  // target_qps_increase - computed: true, optional: false, required: false
+  private _targetQpsIncrease = new DataDatabricksAiSearchEndpointsEndpointsGuidanceTargetQpsIncreaseOutputReference(this, "target_qps_increase");
+  public get targetQpsIncrease() {
+    return this._targetQpsIncrease;
+  }
+
+  // target_qps_recommendation - computed: true, optional: false, required: false
+  private _targetQpsRecommendation = new DataDatabricksAiSearchEndpointsEndpointsGuidanceTargetQpsRecommendationOutputReference(this, "target_qps_recommendation");
+  public get targetQpsRecommendation() {
+    return this._targetQpsRecommendation;
+  }
+
   // target_qps_update_time - computed: true, optional: false, required: false
   public get targetQpsUpdateTime() {
     return this.getStringAttribute('target_qps_update_time');
@@ -281,7 +441,7 @@ export class DataDatabricksAiSearchEndpointsEndpointsGuidanceOutputReference ext
 }
 export interface DataDatabricksAiSearchEndpointsEndpointsProviderConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/ai_search_endpoints#workspace_id DataDatabricksAiSearchEndpoints#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/ai_search_endpoints#workspace_id DataDatabricksAiSearchEndpoints#workspace_id}
   */
   readonly workspaceId?: string;
 }
@@ -375,7 +535,7 @@ export class DataDatabricksAiSearchEndpointsEndpointsProviderConfigOutputReferen
 }
 export interface DataDatabricksAiSearchEndpointsEndpointsScalingInfo {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/ai_search_endpoints#requested_target_qps DataDatabricksAiSearchEndpoints#requested_target_qps}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/ai_search_endpoints#requested_target_qps DataDatabricksAiSearchEndpoints#requested_target_qps}
   */
   readonly requestedTargetQps?: number;
 }
@@ -489,19 +649,19 @@ export class DataDatabricksAiSearchEndpointsEndpointsScalingInfoOutputReference 
 }
 export interface DataDatabricksAiSearchEndpointsEndpointsThroughputInfo {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/ai_search_endpoints#maximum_concurrency_allowed DataDatabricksAiSearchEndpoints#maximum_concurrency_allowed}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/ai_search_endpoints#maximum_concurrency_allowed DataDatabricksAiSearchEndpoints#maximum_concurrency_allowed}
   */
   readonly maximumConcurrencyAllowed?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/ai_search_endpoints#minimal_concurrency_allowed DataDatabricksAiSearchEndpoints#minimal_concurrency_allowed}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/ai_search_endpoints#minimal_concurrency_allowed DataDatabricksAiSearchEndpoints#minimal_concurrency_allowed}
   */
   readonly minimalConcurrencyAllowed?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/ai_search_endpoints#requested_concurrency DataDatabricksAiSearchEndpoints#requested_concurrency}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/ai_search_endpoints#requested_concurrency DataDatabricksAiSearchEndpoints#requested_concurrency}
   */
   readonly requestedConcurrency?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/ai_search_endpoints#requested_num_replicas DataDatabricksAiSearchEndpoints#requested_num_replicas}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/ai_search_endpoints#requested_num_replicas DataDatabricksAiSearchEndpoints#requested_num_replicas}
   */
   readonly requestedNumReplicas?: number;
 }
@@ -697,15 +857,15 @@ export class DataDatabricksAiSearchEndpointsEndpointsThroughputInfoOutputReferen
 }
 export interface DataDatabricksAiSearchEndpointsEndpointsWarnings {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/ai_search_endpoints#index_names DataDatabricksAiSearchEndpoints#index_names}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/ai_search_endpoints#index_names DataDatabricksAiSearchEndpoints#index_names}
   */
   readonly indexNames?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/ai_search_endpoints#message DataDatabricksAiSearchEndpoints#message}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/ai_search_endpoints#message DataDatabricksAiSearchEndpoints#message}
   */
   readonly message?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/ai_search_endpoints#status_code DataDatabricksAiSearchEndpoints#status_code}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/ai_search_endpoints#status_code DataDatabricksAiSearchEndpoints#status_code}
   */
   readonly statusCode?: string;
 }
@@ -869,11 +1029,11 @@ export class DataDatabricksAiSearchEndpointsEndpointsWarningsList extends cdktn.
 }
 export interface DataDatabricksAiSearchEndpointsEndpoints {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/ai_search_endpoints#name DataDatabricksAiSearchEndpoints#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/ai_search_endpoints#name DataDatabricksAiSearchEndpoints#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/ai_search_endpoints#provider_config DataDatabricksAiSearchEndpoints#provider_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/ai_search_endpoints#provider_config DataDatabricksAiSearchEndpoints#provider_config}
   */
   readonly providerConfig?: DataDatabricksAiSearchEndpointsEndpointsProviderConfig;
 }
@@ -1101,7 +1261,7 @@ export class DataDatabricksAiSearchEndpointsEndpointsList extends cdktn.ComplexL
 }
 export interface DataDatabricksAiSearchEndpointsProviderConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/ai_search_endpoints#workspace_id DataDatabricksAiSearchEndpoints#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/ai_search_endpoints#workspace_id DataDatabricksAiSearchEndpoints#workspace_id}
   */
   readonly workspaceId?: string;
 }
@@ -1195,7 +1355,7 @@ export class DataDatabricksAiSearchEndpointsProviderConfigOutputReference extend
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/ai_search_endpoints databricks_ai_search_endpoints}
+* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/ai_search_endpoints databricks_ai_search_endpoints}
 */
 export class DataDatabricksAiSearchEndpoints extends cdktn.TerraformDataSource {
 
@@ -1211,7 +1371,7 @@ export class DataDatabricksAiSearchEndpoints extends cdktn.TerraformDataSource {
   * Generates CDKTN code for importing a DataDatabricksAiSearchEndpoints resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataDatabricksAiSearchEndpoints to import
-  * @param importFromId The id of the existing DataDatabricksAiSearchEndpoints that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/ai_search_endpoints#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataDatabricksAiSearchEndpoints that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/ai_search_endpoints#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataDatabricksAiSearchEndpoints to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -1223,7 +1383,7 @@ export class DataDatabricksAiSearchEndpoints extends cdktn.TerraformDataSource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/ai_search_endpoints databricks_ai_search_endpoints} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/ai_search_endpoints databricks_ai_search_endpoints} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -1234,7 +1394,7 @@ export class DataDatabricksAiSearchEndpoints extends cdktn.TerraformDataSource {
       terraformResourceType: 'databricks_ai_search_endpoints',
       terraformGeneratorMetadata: {
         providerName: 'databricks',
-        providerVersion: '1.148.0',
+        providerVersion: '1.149.0',
         providerVersionConstraint: '~> 1.0'
       },
       provider: config.provider,

@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/account_iam_identity_visibility_filter_v2
+// https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filter_v2
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,13 +13,13 @@ import * as cdktn from 'cdktn';
 
 export interface DataDatabricksAccountIamIdentityVisibilityFilterV2Config extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/account_iam_identity_visibility_filter_v2#name DataDatabricksAccountIamIdentityVisibilityFilterV2#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filter_v2#name DataDatabricksAccountIamIdentityVisibilityFilterV2#name}
   */
   readonly name: string;
 }
 export interface DataDatabricksAccountIamIdentityVisibilityFilterV2Exact {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/account_iam_identity_visibility_filter_v2#external_id DataDatabricksAccountIamIdentityVisibilityFilterV2#external_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filter_v2#external_id DataDatabricksAccountIamIdentityVisibilityFilterV2#external_id}
   */
   readonly externalId: string;
 }
@@ -100,7 +100,7 @@ export class DataDatabricksAccountIamIdentityVisibilityFilterV2ExactOutputRefere
 }
 export interface DataDatabricksAccountIamIdentityVisibilityFilterV2Prefix {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/account_iam_identity_visibility_filter_v2#display_name_prefix DataDatabricksAccountIamIdentityVisibilityFilterV2#display_name_prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filter_v2#display_name_prefix DataDatabricksAccountIamIdentityVisibilityFilterV2#display_name_prefix}
   */
   readonly displayNamePrefix: string;
 }
@@ -181,7 +181,7 @@ export class DataDatabricksAccountIamIdentityVisibilityFilterV2PrefixOutputRefer
 }
 export interface DataDatabricksAccountIamIdentityVisibilityFilterV2Regex {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/account_iam_identity_visibility_filter_v2#display_name_regex DataDatabricksAccountIamIdentityVisibilityFilterV2#display_name_regex}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filter_v2#display_name_regex DataDatabricksAccountIamIdentityVisibilityFilterV2#display_name_regex}
   */
   readonly displayNameRegex: string;
 }
@@ -262,7 +262,7 @@ export class DataDatabricksAccountIamIdentityVisibilityFilterV2RegexOutputRefere
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/account_iam_identity_visibility_filter_v2 databricks_account_iam_identity_visibility_filter_v2}
+* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filter_v2 databricks_account_iam_identity_visibility_filter_v2}
 */
 export class DataDatabricksAccountIamIdentityVisibilityFilterV2 extends cdktn.TerraformDataSource {
 
@@ -278,7 +278,7 @@ export class DataDatabricksAccountIamIdentityVisibilityFilterV2 extends cdktn.Te
   * Generates CDKTN code for importing a DataDatabricksAccountIamIdentityVisibilityFilterV2 resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataDatabricksAccountIamIdentityVisibilityFilterV2 to import
-  * @param importFromId The id of the existing DataDatabricksAccountIamIdentityVisibilityFilterV2 that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/account_iam_identity_visibility_filter_v2#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataDatabricksAccountIamIdentityVisibilityFilterV2 that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filter_v2#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataDatabricksAccountIamIdentityVisibilityFilterV2 to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -290,7 +290,7 @@ export class DataDatabricksAccountIamIdentityVisibilityFilterV2 extends cdktn.Te
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/account_iam_identity_visibility_filter_v2 databricks_account_iam_identity_visibility_filter_v2} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filter_v2 databricks_account_iam_identity_visibility_filter_v2} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -301,7 +301,7 @@ export class DataDatabricksAccountIamIdentityVisibilityFilterV2 extends cdktn.Te
       terraformResourceType: 'databricks_account_iam_identity_visibility_filter_v2',
       terraformGeneratorMetadata: {
         providerName: 'databricks',
-        providerVersion: '1.148.0',
+        providerVersion: '1.149.0',
         providerVersionConstraint: '~> 1.0'
       },
       provider: config.provider,

@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agent_notification_subscription
+// https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,17 +13,17 @@ import * as cdktn from 'cdktn';
 
 export interface DataDatabricksZeroOpsAgentNotificationSubscriptionConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agent_notification_subscription#name DataDatabricksZeroOpsAgentNotificationSubscription#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription#name DataDatabricksZeroOpsAgentNotificationSubscription#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agent_notification_subscription#provider_config DataDatabricksZeroOpsAgentNotificationSubscription#provider_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription#provider_config DataDatabricksZeroOpsAgentNotificationSubscription#provider_config}
   */
   readonly providerConfig?: DataDatabricksZeroOpsAgentNotificationSubscriptionProviderConfig;
 }
 export interface DataDatabricksZeroOpsAgentNotificationSubscriptionEventSubscriptionsReceivers {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agent_notification_subscription#destination_id DataDatabricksZeroOpsAgentNotificationSubscription#destination_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription#destination_id DataDatabricksZeroOpsAgentNotificationSubscription#destination_id}
   */
   readonly destinationId?: string;
 }
@@ -129,11 +129,11 @@ export class DataDatabricksZeroOpsAgentNotificationSubscriptionEventSubscription
 }
 export interface DataDatabricksZeroOpsAgentNotificationSubscriptionEventSubscriptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agent_notification_subscription#event_type DataDatabricksZeroOpsAgentNotificationSubscription#event_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription#event_type DataDatabricksZeroOpsAgentNotificationSubscription#event_type}
   */
   readonly eventType: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agent_notification_subscription#receivers DataDatabricksZeroOpsAgentNotificationSubscription#receivers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription#receivers DataDatabricksZeroOpsAgentNotificationSubscription#receivers}
   */
   readonly receivers: DataDatabricksZeroOpsAgentNotificationSubscriptionEventSubscriptionsReceivers[] | cdktn.IResolvable;
 }
@@ -262,7 +262,7 @@ export class DataDatabricksZeroOpsAgentNotificationSubscriptionEventSubscription
 }
 export interface DataDatabricksZeroOpsAgentNotificationSubscriptionProviderConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agent_notification_subscription#workspace_id DataDatabricksZeroOpsAgentNotificationSubscription#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription#workspace_id DataDatabricksZeroOpsAgentNotificationSubscription#workspace_id}
   */
   readonly workspaceId?: string;
 }
@@ -356,7 +356,7 @@ export class DataDatabricksZeroOpsAgentNotificationSubscriptionProviderConfigOut
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agent_notification_subscription databricks_zero_ops_agent_notification_subscription}
+* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription databricks_zero_ops_agent_notification_subscription}
 */
 export class DataDatabricksZeroOpsAgentNotificationSubscription extends cdktn.TerraformDataSource {
 
@@ -372,7 +372,7 @@ export class DataDatabricksZeroOpsAgentNotificationSubscription extends cdktn.Te
   * Generates CDKTN code for importing a DataDatabricksZeroOpsAgentNotificationSubscription resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataDatabricksZeroOpsAgentNotificationSubscription to import
-  * @param importFromId The id of the existing DataDatabricksZeroOpsAgentNotificationSubscription that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agent_notification_subscription#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataDatabricksZeroOpsAgentNotificationSubscription that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataDatabricksZeroOpsAgentNotificationSubscription to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -384,7 +384,7 @@ export class DataDatabricksZeroOpsAgentNotificationSubscription extends cdktn.Te
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agent_notification_subscription databricks_zero_ops_agent_notification_subscription} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription databricks_zero_ops_agent_notification_subscription} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -395,7 +395,7 @@ export class DataDatabricksZeroOpsAgentNotificationSubscription extends cdktn.Te
       terraformResourceType: 'databricks_zero_ops_agent_notification_subscription',
       terraformGeneratorMetadata: {
         providerName: 'databricks',
-        providerVersion: '1.148.0',
+        providerVersion: '1.149.0',
         providerVersionConstraint: '~> 1.0'
       },
       provider: config.provider,

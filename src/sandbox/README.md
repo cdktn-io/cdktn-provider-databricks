@@ -1,3 +1,3 @@
 # `databricks_sandbox`
 
-Refer to the Terraform Registry for docs: [`databricks_sandbox`](https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/sandbox).
+Refer to the Terraform Registry for docs: [`databricks_sandbox`](https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sandbox).

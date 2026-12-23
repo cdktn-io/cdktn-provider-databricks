@@ -89,6 +89,7 @@ Object.defineProperty(exports, 'ipAccessList', { get: function () { return requi
 Object.defineProperty(exports, 'job', { get: function () { return require('./job'); } });
 Object.defineProperty(exports, 'knowledgeAssistant', { get: function () { return require('./knowledge-assistant'); } });
 Object.defineProperty(exports, 'knowledgeAssistantKnowledgeSource', { get: function () { return require('./knowledge-assistant-knowledge-source'); } });
+Object.defineProperty(exports, 'knowledgePage', { get: function () { return require('./knowledge-page'); } });
 Object.defineProperty(exports, 'lakehouseMonitor', { get: function () { return require('./lakehouse-monitor'); } });
 Object.defineProperty(exports, 'lakewatchAlertConfig', { get: function () { return require('./lakewatch-alert-config'); } });
 Object.defineProperty(exports, 'lakewatchCommonConfig', { get: function () { return require('./lakewatch-common-config'); } });
@@ -309,6 +310,8 @@ Object.defineProperty(exports, 'dataDatabricksKnowledgeAssistant', { get: functi
 Object.defineProperty(exports, 'dataDatabricksKnowledgeAssistantKnowledgeSource', { get: function () { return require('./data-databricks-knowledge-assistant-knowledge-source'); } });
 Object.defineProperty(exports, 'dataDatabricksKnowledgeAssistantKnowledgeSources', { get: function () { return require('./data-databricks-knowledge-assistant-knowledge-sources'); } });
 Object.defineProperty(exports, 'dataDatabricksKnowledgeAssistants', { get: function () { return require('./data-databricks-knowledge-assistants'); } });
+Object.defineProperty(exports, 'dataDatabricksKnowledgePage', { get: function () { return require('./data-databricks-knowledge-page'); } });
+Object.defineProperty(exports, 'dataDatabricksKnowledgePages', { get: function () { return require('./data-databricks-knowledge-pages'); } });
 Object.defineProperty(exports, 'dataDatabricksLakewatchAlertConfig', { get: function () { return require('./data-databricks-lakewatch-alert-config'); } });
 Object.defineProperty(exports, 'dataDatabricksLakewatchBuiltinParser', { get: function () { return require('./data-databricks-lakewatch-builtin-parser'); } });
 Object.defineProperty(exports, 'dataDatabricksLakewatchBuiltinParserVersion', { get: function () { return require('./data-databricks-lakewatch-builtin-parser-version'); } });
