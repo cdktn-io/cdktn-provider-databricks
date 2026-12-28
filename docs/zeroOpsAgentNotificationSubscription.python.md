@@ -4,7 +4,9 @@
 
 ### ZeroOpsAgentNotificationSubscription <a name="ZeroOpsAgentNotificationSubscription" id="@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscription"></a>
 
-Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription databricks_zero_ops_agent_notification_subscription}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription | databricks_zero_ops_agent_notification_subscription}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscription.Initializer"></a>
 
@@ -38,9 +40,9 @@ zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscription(
 | <code><a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscription.Initializer.parameter.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscription.Initializer.parameter.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscription.Initializer.parameter.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscription.Initializer.parameter.parent">parent</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#parent ZeroOpsAgentNotificationSubscription#parent}. |
-| <code><a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscription.Initializer.parameter.eventSubscriptions">event_subscriptions</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionEventSubscriptions">ZeroOpsAgentNotificationSubscriptionEventSubscriptions</a>]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#event_subscriptions ZeroOpsAgentNotificationSubscription#event_subscriptions}. |
-| <code><a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscription.Initializer.parameter.providerConfig">provider_config</a></code> | <code><a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionProviderConfig">ZeroOpsAgentNotificationSubscriptionProviderConfig</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#provider_config ZeroOpsAgentNotificationSubscription#provider_config}. |
+| <code><a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscription.Initializer.parameter.parent">parent</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#parent \| ZeroOpsAgentNotificationSubscription#parent}. |
+| <code><a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscription.Initializer.parameter.eventSubscriptions">event_subscriptions</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionEventSubscriptions">ZeroOpsAgentNotificationSubscriptionEventSubscriptions</a>]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#event_subscriptions \| ZeroOpsAgentNotificationSubscription#event_subscriptions}. |
+| <code><a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscription.Initializer.parameter.providerConfig">provider_config</a></code> | <code><a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionProviderConfig">ZeroOpsAgentNotificationSubscriptionProviderConfig</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#provider_config \| ZeroOpsAgentNotificationSubscription#provider_config}. |
 
 ---
 
@@ -108,7 +110,7 @@ Must be unique amongst siblings in the same scope
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#parent ZeroOpsAgentNotificationSubscription#parent}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#parent | ZeroOpsAgentNotificationSubscription#parent}.
 
 ---
 
@@ -116,7 +118,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* cdktn.IResolvable | typing.List[<a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionEventSubscriptions">ZeroOpsAgentNotificationSubscriptionEventSubscriptions</a>]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#event_subscriptions ZeroOpsAgentNotificationSubscription#event_subscriptions}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#event_subscriptions | ZeroOpsAgentNotificationSubscription#event_subscriptions}.
 
 ---
 
@@ -124,7 +126,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* <a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionProviderConfig">ZeroOpsAgentNotificationSubscriptionProviderConfig</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#provider_config ZeroOpsAgentNotificationSubscription#provider_config}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#provider_config | ZeroOpsAgentNotificationSubscription#provider_config}.
 
 ---
 
@@ -576,7 +578,7 @@ def put_provider_config(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#workspace_id ZeroOpsAgentNotificationSubscription#workspace_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#workspace_id | ZeroOpsAgentNotificationSubscription#workspace_id}.
 
 ---
 
@@ -706,7 +708,7 @@ The construct id used in the generated config for the ZeroOpsAgentNotificationSu
 
 The id of the existing ZeroOpsAgentNotificationSubscription that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1010,9 +1012,9 @@ zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionConfig(
 | <code><a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionConfig.property.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionConfig.property.parent">parent</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#parent ZeroOpsAgentNotificationSubscription#parent}. |
-| <code><a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionConfig.property.eventSubscriptions">event_subscriptions</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionEventSubscriptions">ZeroOpsAgentNotificationSubscriptionEventSubscriptions</a>]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#event_subscriptions ZeroOpsAgentNotificationSubscription#event_subscriptions}. |
-| <code><a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionConfig.property.providerConfig">provider_config</a></code> | <code><a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionProviderConfig">ZeroOpsAgentNotificationSubscriptionProviderConfig</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#provider_config ZeroOpsAgentNotificationSubscription#provider_config}. |
+| <code><a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionConfig.property.parent">parent</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#parent \| ZeroOpsAgentNotificationSubscription#parent}. |
+| <code><a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionConfig.property.eventSubscriptions">event_subscriptions</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionEventSubscriptions">ZeroOpsAgentNotificationSubscriptionEventSubscriptions</a>]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#event_subscriptions \| ZeroOpsAgentNotificationSubscription#event_subscriptions}. |
+| <code><a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionConfig.property.providerConfig">provider_config</a></code> | <code><a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionProviderConfig">ZeroOpsAgentNotificationSubscriptionProviderConfig</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#provider_config \| ZeroOpsAgentNotificationSubscription#provider_config}. |
 
 ---
 
@@ -1094,7 +1096,7 @@ parent: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#parent ZeroOpsAgentNotificationSubscription#parent}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#parent | ZeroOpsAgentNotificationSubscription#parent}.
 
 ---
 
@@ -1106,7 +1108,7 @@ event_subscriptions: IResolvable | typing.List[ZeroOpsAgentNotificationSubscript
 
 - *Type:* cdktn.IResolvable | typing.List[<a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionEventSubscriptions">ZeroOpsAgentNotificationSubscriptionEventSubscriptions</a>]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#event_subscriptions ZeroOpsAgentNotificationSubscription#event_subscriptions}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#event_subscriptions | ZeroOpsAgentNotificationSubscription#event_subscriptions}.
 
 ---
 
@@ -1118,7 +1120,7 @@ provider_config: ZeroOpsAgentNotificationSubscriptionProviderConfig
 
 - *Type:* <a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionProviderConfig">ZeroOpsAgentNotificationSubscriptionProviderConfig</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#provider_config ZeroOpsAgentNotificationSubscription#provider_config}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#provider_config | ZeroOpsAgentNotificationSubscription#provider_config}.
 
 ---
 
@@ -1139,8 +1141,8 @@ zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionEventSu
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionEventSubscriptions.property.eventType">event_type</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#event_type ZeroOpsAgentNotificationSubscription#event_type}. |
-| <code><a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionEventSubscriptions.property.receivers">receivers</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionEventSubscriptionsReceivers">ZeroOpsAgentNotificationSubscriptionEventSubscriptionsReceivers</a>]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#receivers ZeroOpsAgentNotificationSubscription#receivers}. |
+| <code><a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionEventSubscriptions.property.eventType">event_type</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#event_type \| ZeroOpsAgentNotificationSubscription#event_type}. |
+| <code><a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionEventSubscriptions.property.receivers">receivers</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionEventSubscriptionsReceivers">ZeroOpsAgentNotificationSubscriptionEventSubscriptionsReceivers</a>]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#receivers \| ZeroOpsAgentNotificationSubscription#receivers}. |
 
 ---
 
@@ -1152,7 +1154,7 @@ event_type: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#event_type ZeroOpsAgentNotificationSubscription#event_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#event_type | ZeroOpsAgentNotificationSubscription#event_type}.
 
 ---
 
@@ -1164,7 +1166,7 @@ receivers: IResolvable | typing.List[ZeroOpsAgentNotificationSubscriptionEventSu
 
 - *Type:* cdktn.IResolvable | typing.List[<a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionEventSubscriptionsReceivers">ZeroOpsAgentNotificationSubscriptionEventSubscriptionsReceivers</a>]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#receivers ZeroOpsAgentNotificationSubscription#receivers}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#receivers | ZeroOpsAgentNotificationSubscription#receivers}.
 
 ---
 
@@ -1184,7 +1186,7 @@ zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionEventSu
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionEventSubscriptionsReceivers.property.destinationId">destination_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#destination_id ZeroOpsAgentNotificationSubscription#destination_id}. |
+| <code><a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionEventSubscriptionsReceivers.property.destinationId">destination_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#destination_id \| ZeroOpsAgentNotificationSubscription#destination_id}. |
 
 ---
 
@@ -1196,7 +1198,7 @@ destination_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#destination_id ZeroOpsAgentNotificationSubscription#destination_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#destination_id | ZeroOpsAgentNotificationSubscription#destination_id}.
 
 ---
 
@@ -1216,7 +1218,7 @@ zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionProvide
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionProviderConfig.property.workspaceId">workspace_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#workspace_id ZeroOpsAgentNotificationSubscription#workspace_id}. |
+| <code><a href="#@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionProviderConfig.property.workspaceId">workspace_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#workspace_id \| ZeroOpsAgentNotificationSubscription#workspace_id}. |
 
 ---
 
@@ -1228,13 +1230,15 @@ workspace_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#workspace_id ZeroOpsAgentNotificationSubscription#workspace_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#workspace_id | ZeroOpsAgentNotificationSubscription#workspace_id}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ZeroOpsAgentNotificationSubscriptionEventSubscriptionsList <a name="ZeroOpsAgentNotificationSubscriptionEventSubscriptionsList" id="@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionEventSubscriptionsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionEventSubscriptionsList.Initializer"></a>
 
@@ -1405,6 +1409,8 @@ internal_value: IResolvable | typing.List[ZeroOpsAgentNotificationSubscriptionEv
 
 
 ### ZeroOpsAgentNotificationSubscriptionEventSubscriptionsOutputReference <a name="ZeroOpsAgentNotificationSubscriptionEventSubscriptionsOutputReference" id="@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionEventSubscriptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionEventSubscriptionsOutputReference.Initializer"></a>
 
@@ -1759,6 +1765,8 @@ internal_value: IResolvable | ZeroOpsAgentNotificationSubscriptionEventSubscript
 
 ### ZeroOpsAgentNotificationSubscriptionEventSubscriptionsReceiversList <a name="ZeroOpsAgentNotificationSubscriptionEventSubscriptionsReceiversList" id="@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionEventSubscriptionsReceiversList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionEventSubscriptionsReceiversList.Initializer"></a>
 
 ```python
@@ -1928,6 +1936,8 @@ internal_value: IResolvable | typing.List[ZeroOpsAgentNotificationSubscriptionEv
 
 
 ### ZeroOpsAgentNotificationSubscriptionEventSubscriptionsReceiversOutputReference <a name="ZeroOpsAgentNotificationSubscriptionEventSubscriptionsReceiversOutputReference" id="@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionEventSubscriptionsReceiversOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionEventSubscriptionsReceiversOutputReference.Initializer"></a>
 
@@ -2251,6 +2261,8 @@ internal_value: IResolvable | ZeroOpsAgentNotificationSubscriptionEventSubscript
 
 
 ### ZeroOpsAgentNotificationSubscriptionProviderConfigOutputReference <a name="ZeroOpsAgentNotificationSubscriptionProviderConfigOutputReference" id="@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionProviderConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.zeroOpsAgentNotificationSubscription.ZeroOpsAgentNotificationSubscriptionProviderConfigOutputReference.Initializer"></a>
 

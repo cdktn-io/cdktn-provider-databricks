@@ -4,7 +4,9 @@
 
 ### DataDatabricksAccountIamIdentityVisibilityFilterV2 <a name="DataDatabricksAccountIamIdentityVisibilityFilterV2" id="@cdktn/provider-databricks.dataDatabricksAccountIamIdentityVisibilityFilterV2.DataDatabricksAccountIamIdentityVisibilityFilterV2"></a>
 
-Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filter_v2 databricks_account_iam_identity_visibility_filter_v2}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filter_v2 | databricks_account_iam_identity_visibility_filter_v2}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.dataDatabricksAccountIamIdentityVisibilityFilterV2.DataDatabricksAccountIamIdentityVisibilityFilterV2.Initializer"></a>
 
@@ -36,7 +38,7 @@ dataDatabricksAccountIamIdentityVisibilityFilterV2.DataDatabricksAccountIamIdent
 | <code><a href="#@cdktn/provider-databricks.dataDatabricksAccountIamIdentityVisibilityFilterV2.DataDatabricksAccountIamIdentityVisibilityFilterV2.Initializer.parameter.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.dataDatabricksAccountIamIdentityVisibilityFilterV2.DataDatabricksAccountIamIdentityVisibilityFilterV2.Initializer.parameter.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.dataDatabricksAccountIamIdentityVisibilityFilterV2.DataDatabricksAccountIamIdentityVisibilityFilterV2.Initializer.parameter.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-databricks.dataDatabricksAccountIamIdentityVisibilityFilterV2.DataDatabricksAccountIamIdentityVisibilityFilterV2.Initializer.parameter.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filter_v2#name DataDatabricksAccountIamIdentityVisibilityFilterV2#name}. |
+| <code><a href="#@cdktn/provider-databricks.dataDatabricksAccountIamIdentityVisibilityFilterV2.DataDatabricksAccountIamIdentityVisibilityFilterV2.Initializer.parameter.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filter_v2#name \| DataDatabricksAccountIamIdentityVisibilityFilterV2#name}. |
 
 ---
 
@@ -104,7 +106,7 @@ Must be unique amongst siblings in the same scope
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filter_v2#name DataDatabricksAccountIamIdentityVisibilityFilterV2#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filter_v2#name | DataDatabricksAccountIamIdentityVisibilityFilterV2#name}.
 
 ---
 
@@ -526,7 +528,7 @@ The construct id used in the generated config for the DataDatabricksAccountIamId
 
 The id of the existing DataDatabricksAccountIamIdentityVisibilityFilterV2 that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filter_v2#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filter_v2#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -795,7 +797,7 @@ dataDatabricksAccountIamIdentityVisibilityFilterV2.DataDatabricksAccountIamIdent
 | <code><a href="#@cdktn/provider-databricks.dataDatabricksAccountIamIdentityVisibilityFilterV2.DataDatabricksAccountIamIdentityVisibilityFilterV2Config.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.dataDatabricksAccountIamIdentityVisibilityFilterV2.DataDatabricksAccountIamIdentityVisibilityFilterV2Config.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.dataDatabricksAccountIamIdentityVisibilityFilterV2.DataDatabricksAccountIamIdentityVisibilityFilterV2Config.property.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-databricks.dataDatabricksAccountIamIdentityVisibilityFilterV2.DataDatabricksAccountIamIdentityVisibilityFilterV2Config.property.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filter_v2#name DataDatabricksAccountIamIdentityVisibilityFilterV2#name}. |
+| <code><a href="#@cdktn/provider-databricks.dataDatabricksAccountIamIdentityVisibilityFilterV2.DataDatabricksAccountIamIdentityVisibilityFilterV2Config.property.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filter_v2#name \| DataDatabricksAccountIamIdentityVisibilityFilterV2#name}. |
 
 ---
 
@@ -877,7 +879,7 @@ name: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filter_v2#name DataDatabricksAccountIamIdentityVisibilityFilterV2#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filter_v2#name | DataDatabricksAccountIamIdentityVisibilityFilterV2#name}.
 
 ---
 
@@ -897,7 +899,7 @@ dataDatabricksAccountIamIdentityVisibilityFilterV2.DataDatabricksAccountIamIdent
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.dataDatabricksAccountIamIdentityVisibilityFilterV2.DataDatabricksAccountIamIdentityVisibilityFilterV2Exact.property.externalId">external_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filter_v2#external_id DataDatabricksAccountIamIdentityVisibilityFilterV2#external_id}. |
+| <code><a href="#@cdktn/provider-databricks.dataDatabricksAccountIamIdentityVisibilityFilterV2.DataDatabricksAccountIamIdentityVisibilityFilterV2Exact.property.externalId">external_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filter_v2#external_id \| DataDatabricksAccountIamIdentityVisibilityFilterV2#external_id}. |
 
 ---
 
@@ -909,7 +911,7 @@ external_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filter_v2#external_id DataDatabricksAccountIamIdentityVisibilityFilterV2#external_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filter_v2#external_id | DataDatabricksAccountIamIdentityVisibilityFilterV2#external_id}.
 
 ---
 
@@ -929,7 +931,7 @@ dataDatabricksAccountIamIdentityVisibilityFilterV2.DataDatabricksAccountIamIdent
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.dataDatabricksAccountIamIdentityVisibilityFilterV2.DataDatabricksAccountIamIdentityVisibilityFilterV2Prefix.property.displayNamePrefix">display_name_prefix</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filter_v2#display_name_prefix DataDatabricksAccountIamIdentityVisibilityFilterV2#display_name_prefix}. |
+| <code><a href="#@cdktn/provider-databricks.dataDatabricksAccountIamIdentityVisibilityFilterV2.DataDatabricksAccountIamIdentityVisibilityFilterV2Prefix.property.displayNamePrefix">display_name_prefix</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filter_v2#display_name_prefix \| DataDatabricksAccountIamIdentityVisibilityFilterV2#display_name_prefix}. |
 
 ---
 
@@ -941,7 +943,7 @@ display_name_prefix: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filter_v2#display_name_prefix DataDatabricksAccountIamIdentityVisibilityFilterV2#display_name_prefix}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filter_v2#display_name_prefix | DataDatabricksAccountIamIdentityVisibilityFilterV2#display_name_prefix}.
 
 ---
 
@@ -961,7 +963,7 @@ dataDatabricksAccountIamIdentityVisibilityFilterV2.DataDatabricksAccountIamIdent
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.dataDatabricksAccountIamIdentityVisibilityFilterV2.DataDatabricksAccountIamIdentityVisibilityFilterV2Regex.property.displayNameRegex">display_name_regex</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filter_v2#display_name_regex DataDatabricksAccountIamIdentityVisibilityFilterV2#display_name_regex}. |
+| <code><a href="#@cdktn/provider-databricks.dataDatabricksAccountIamIdentityVisibilityFilterV2.DataDatabricksAccountIamIdentityVisibilityFilterV2Regex.property.displayNameRegex">display_name_regex</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filter_v2#display_name_regex \| DataDatabricksAccountIamIdentityVisibilityFilterV2#display_name_regex}. |
 
 ---
 
@@ -973,13 +975,15 @@ display_name_regex: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filter_v2#display_name_regex DataDatabricksAccountIamIdentityVisibilityFilterV2#display_name_regex}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filter_v2#display_name_regex | DataDatabricksAccountIamIdentityVisibilityFilterV2#display_name_regex}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataDatabricksAccountIamIdentityVisibilityFilterV2ExactOutputReference <a name="DataDatabricksAccountIamIdentityVisibilityFilterV2ExactOutputReference" id="@cdktn/provider-databricks.dataDatabricksAccountIamIdentityVisibilityFilterV2.DataDatabricksAccountIamIdentityVisibilityFilterV2ExactOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.dataDatabricksAccountIamIdentityVisibilityFilterV2.DataDatabricksAccountIamIdentityVisibilityFilterV2ExactOutputReference.Initializer"></a>
 
@@ -1277,6 +1281,8 @@ internal_value: DataDatabricksAccountIamIdentityVisibilityFilterV2Exact
 
 ### DataDatabricksAccountIamIdentityVisibilityFilterV2PrefixOutputReference <a name="DataDatabricksAccountIamIdentityVisibilityFilterV2PrefixOutputReference" id="@cdktn/provider-databricks.dataDatabricksAccountIamIdentityVisibilityFilterV2.DataDatabricksAccountIamIdentityVisibilityFilterV2PrefixOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.dataDatabricksAccountIamIdentityVisibilityFilterV2.DataDatabricksAccountIamIdentityVisibilityFilterV2PrefixOutputReference.Initializer"></a>
 
 ```python
@@ -1572,6 +1578,8 @@ internal_value: DataDatabricksAccountIamIdentityVisibilityFilterV2Prefix
 
 
 ### DataDatabricksAccountIamIdentityVisibilityFilterV2RegexOutputReference <a name="DataDatabricksAccountIamIdentityVisibilityFilterV2RegexOutputReference" id="@cdktn/provider-databricks.dataDatabricksAccountIamIdentityVisibilityFilterV2.DataDatabricksAccountIamIdentityVisibilityFilterV2RegexOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.dataDatabricksAccountIamIdentityVisibilityFilterV2.DataDatabricksAccountIamIdentityVisibilityFilterV2RegexOutputReference.Initializer"></a>
 

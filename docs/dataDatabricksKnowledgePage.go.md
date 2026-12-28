@@ -4,7 +4,9 @@
 
 ### DataDatabricksKnowledgePage <a name="DataDatabricksKnowledgePage" id="@cdktn/provider-databricks.dataDatabricksKnowledgePage.DataDatabricksKnowledgePage"></a>
 
-Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/knowledge_page databricks_knowledge_page}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/knowledge_page | databricks_knowledge_page}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.dataDatabricksKnowledgePage.DataDatabricksKnowledgePage.Initializer"></a>
 
@@ -442,7 +444,7 @@ The construct id used in the generated config for the DataDatabricksKnowledgePag
 
 The id of the existing DataDatabricksKnowledgePage that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/knowledge_page#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/knowledge_page#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -789,8 +791,8 @@ import "github.com/cdktn-io/cdktn-provider-databricks-go/databricks/v19/datadata
 | <code><a href="#@cdktn/provider-databricks.dataDatabricksKnowledgePage.DataDatabricksKnowledgePageConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.dataDatabricksKnowledgePage.DataDatabricksKnowledgePageConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.dataDatabricksKnowledgePage.DataDatabricksKnowledgePageConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-databricks.dataDatabricksKnowledgePage.DataDatabricksKnowledgePageConfig.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/knowledge_page#name DataDatabricksKnowledgePage#name}. |
-| <code><a href="#@cdktn/provider-databricks.dataDatabricksKnowledgePage.DataDatabricksKnowledgePageConfig.property.providerConfig">ProviderConfig</a></code> | <code><a href="#@cdktn/provider-databricks.dataDatabricksKnowledgePage.DataDatabricksKnowledgePageProviderConfig">DataDatabricksKnowledgePageProviderConfig</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/knowledge_page#provider_config DataDatabricksKnowledgePage#provider_config}. |
+| <code><a href="#@cdktn/provider-databricks.dataDatabricksKnowledgePage.DataDatabricksKnowledgePageConfig.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/knowledge_page#name \| DataDatabricksKnowledgePage#name}. |
+| <code><a href="#@cdktn/provider-databricks.dataDatabricksKnowledgePage.DataDatabricksKnowledgePageConfig.property.providerConfig">ProviderConfig</a></code> | <code><a href="#@cdktn/provider-databricks.dataDatabricksKnowledgePage.DataDatabricksKnowledgePageProviderConfig">DataDatabricksKnowledgePageProviderConfig</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/knowledge_page#provider_config \| DataDatabricksKnowledgePage#provider_config}. |
 
 ---
 
@@ -872,7 +874,7 @@ Name *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/knowledge_page#name DataDatabricksKnowledgePage#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/knowledge_page#name | DataDatabricksKnowledgePage#name}.
 
 ---
 
@@ -884,7 +886,7 @@ ProviderConfig DataDatabricksKnowledgePageProviderConfig
 
 - *Type:* <a href="#@cdktn/provider-databricks.dataDatabricksKnowledgePage.DataDatabricksKnowledgePageProviderConfig">DataDatabricksKnowledgePageProviderConfig</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/knowledge_page#provider_config DataDatabricksKnowledgePage#provider_config}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/knowledge_page#provider_config | DataDatabricksKnowledgePage#provider_config}.
 
 ---
 
@@ -904,7 +906,7 @@ import "github.com/cdktn-io/cdktn-provider-databricks-go/databricks/v19/datadata
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.dataDatabricksKnowledgePage.DataDatabricksKnowledgePageProviderConfig.property.workspaceId">WorkspaceId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/knowledge_page#workspace_id DataDatabricksKnowledgePage#workspace_id}. |
+| <code><a href="#@cdktn/provider-databricks.dataDatabricksKnowledgePage.DataDatabricksKnowledgePageProviderConfig.property.workspaceId">WorkspaceId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/knowledge_page#workspace_id \| DataDatabricksKnowledgePage#workspace_id}. |
 
 ---
 
@@ -916,13 +918,15 @@ WorkspaceId *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/knowledge_page#workspace_id DataDatabricksKnowledgePage#workspace_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/knowledge_page#workspace_id | DataDatabricksKnowledgePage#workspace_id}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataDatabricksKnowledgePageProviderConfigOutputReference <a name="DataDatabricksKnowledgePageProviderConfigOutputReference" id="@cdktn/provider-databricks.dataDatabricksKnowledgePage.DataDatabricksKnowledgePageProviderConfigOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.dataDatabricksKnowledgePage.DataDatabricksKnowledgePageProviderConfigOutputReference.Initializer"></a>
 

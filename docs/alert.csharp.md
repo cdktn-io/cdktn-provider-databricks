@@ -4,7 +4,9 @@
 
 ### Alert <a name="Alert" id="@cdktn/provider-databricks.alert.Alert"></a>
 
-Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert databricks_alert}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert | databricks_alert}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.alert.Alert.Initializer"></a>
 
@@ -599,7 +601,7 @@ The construct id used in the generated config for the Alert to import.
 
 The id of the existing Alert that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1099,9 +1101,9 @@ new AlertCondition {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.alert.AlertCondition.property.op">Op</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#op Alert#op}. |
+| <code><a href="#@cdktn/provider-databricks.alert.AlertCondition.property.op">Op</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#op \| Alert#op}. |
 | <code><a href="#@cdktn/provider-databricks.alert.AlertCondition.property.operand">Operand</a></code> | <code><a href="#@cdktn/provider-databricks.alert.AlertConditionOperand">AlertConditionOperand</a></code> | operand block. |
-| <code><a href="#@cdktn/provider-databricks.alert.AlertCondition.property.emptyResultState">EmptyResultState</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#empty_result_state Alert#empty_result_state}. |
+| <code><a href="#@cdktn/provider-databricks.alert.AlertCondition.property.emptyResultState">EmptyResultState</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#empty_result_state \| Alert#empty_result_state}. |
 | <code><a href="#@cdktn/provider-databricks.alert.AlertCondition.property.threshold">Threshold</a></code> | <code><a href="#@cdktn/provider-databricks.alert.AlertConditionThreshold">AlertConditionThreshold</a></code> | threshold block. |
 
 ---
@@ -1114,7 +1116,7 @@ public string Op { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#op Alert#op}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#op | Alert#op}.
 
 ---
 
@@ -1128,7 +1130,7 @@ public AlertConditionOperand Operand { get; set; }
 
 operand block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#operand Alert#operand}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#operand | Alert#operand}
 
 ---
 
@@ -1140,7 +1142,7 @@ public string EmptyResultState { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#empty_result_state Alert#empty_result_state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#empty_result_state | Alert#empty_result_state}.
 
 ---
 
@@ -1154,7 +1156,7 @@ public AlertConditionThreshold Threshold { get; set; }
 
 threshold block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#threshold Alert#threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#threshold | Alert#threshold}
 
 ---
 
@@ -1188,7 +1190,7 @@ public AlertConditionOperandColumn Column { get; set; }
 
 column block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#column Alert#column}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#column | Alert#column}
 
 ---
 
@@ -1208,7 +1210,7 @@ new AlertConditionOperandColumn {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.alert.AlertConditionOperandColumn.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#name Alert#name}. |
+| <code><a href="#@cdktn/provider-databricks.alert.AlertConditionOperandColumn.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#name \| Alert#name}. |
 
 ---
 
@@ -1220,7 +1222,7 @@ public string Name { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#name Alert#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#name | Alert#name}.
 
 ---
 
@@ -1254,7 +1256,7 @@ public AlertConditionThresholdValue Value { get; set; }
 
 value block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#value Alert#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#value | Alert#value}
 
 ---
 
@@ -1276,9 +1278,9 @@ new AlertConditionThresholdValue {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.alert.AlertConditionThresholdValue.property.boolValue">BoolValue</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#bool_value Alert#bool_value}. |
-| <code><a href="#@cdktn/provider-databricks.alert.AlertConditionThresholdValue.property.doubleValue">DoubleValue</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#double_value Alert#double_value}. |
-| <code><a href="#@cdktn/provider-databricks.alert.AlertConditionThresholdValue.property.stringValue">StringValue</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#string_value Alert#string_value}. |
+| <code><a href="#@cdktn/provider-databricks.alert.AlertConditionThresholdValue.property.boolValue">BoolValue</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#bool_value \| Alert#bool_value}. |
+| <code><a href="#@cdktn/provider-databricks.alert.AlertConditionThresholdValue.property.doubleValue">DoubleValue</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#double_value \| Alert#double_value}. |
+| <code><a href="#@cdktn/provider-databricks.alert.AlertConditionThresholdValue.property.stringValue">StringValue</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#string_value \| Alert#string_value}. |
 
 ---
 
@@ -1290,7 +1292,7 @@ public bool|IResolvable BoolValue { get; set; }
 
 - *Type:* bool|Io.Cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#bool_value Alert#bool_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#bool_value | Alert#bool_value}.
 
 ---
 
@@ -1302,7 +1304,7 @@ public double DoubleValue { get; set; }
 
 - *Type:* double
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#double_value Alert#double_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#double_value | Alert#double_value}.
 
 ---
 
@@ -1314,7 +1316,7 @@ public string StringValue { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#string_value Alert#string_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#string_value | Alert#string_value}.
 
 ---
 
@@ -1358,15 +1360,15 @@ new AlertConfig {
 | <code><a href="#@cdktn/provider-databricks.alert.AlertConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.alert.AlertConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.alert.AlertConfig.property.condition">Condition</a></code> | <code><a href="#@cdktn/provider-databricks.alert.AlertCondition">AlertCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-databricks.alert.AlertConfig.property.displayName">DisplayName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#display_name Alert#display_name}. |
-| <code><a href="#@cdktn/provider-databricks.alert.AlertConfig.property.queryId">QueryId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#query_id Alert#query_id}. |
-| <code><a href="#@cdktn/provider-databricks.alert.AlertConfig.property.customBody">CustomBody</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#custom_body Alert#custom_body}. |
-| <code><a href="#@cdktn/provider-databricks.alert.AlertConfig.property.customSubject">CustomSubject</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#custom_subject Alert#custom_subject}. |
-| <code><a href="#@cdktn/provider-databricks.alert.AlertConfig.property.notifyOnOk">NotifyOnOk</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#notify_on_ok Alert#notify_on_ok}. |
-| <code><a href="#@cdktn/provider-databricks.alert.AlertConfig.property.ownerUserName">OwnerUserName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#owner_user_name Alert#owner_user_name}. |
-| <code><a href="#@cdktn/provider-databricks.alert.AlertConfig.property.parentPath">ParentPath</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#parent_path Alert#parent_path}. |
+| <code><a href="#@cdktn/provider-databricks.alert.AlertConfig.property.displayName">DisplayName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#display_name \| Alert#display_name}. |
+| <code><a href="#@cdktn/provider-databricks.alert.AlertConfig.property.queryId">QueryId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#query_id \| Alert#query_id}. |
+| <code><a href="#@cdktn/provider-databricks.alert.AlertConfig.property.customBody">CustomBody</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#custom_body \| Alert#custom_body}. |
+| <code><a href="#@cdktn/provider-databricks.alert.AlertConfig.property.customSubject">CustomSubject</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#custom_subject \| Alert#custom_subject}. |
+| <code><a href="#@cdktn/provider-databricks.alert.AlertConfig.property.notifyOnOk">NotifyOnOk</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#notify_on_ok \| Alert#notify_on_ok}. |
+| <code><a href="#@cdktn/provider-databricks.alert.AlertConfig.property.ownerUserName">OwnerUserName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#owner_user_name \| Alert#owner_user_name}. |
+| <code><a href="#@cdktn/provider-databricks.alert.AlertConfig.property.parentPath">ParentPath</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#parent_path \| Alert#parent_path}. |
 | <code><a href="#@cdktn/provider-databricks.alert.AlertConfig.property.providerConfig">ProviderConfig</a></code> | <code><a href="#@cdktn/provider-databricks.alert.AlertProviderConfig">AlertProviderConfig</a></code> | provider_config block. |
-| <code><a href="#@cdktn/provider-databricks.alert.AlertConfig.property.secondsToRetrigger">SecondsToRetrigger</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#seconds_to_retrigger Alert#seconds_to_retrigger}. |
+| <code><a href="#@cdktn/provider-databricks.alert.AlertConfig.property.secondsToRetrigger">SecondsToRetrigger</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#seconds_to_retrigger \| Alert#seconds_to_retrigger}. |
 
 ---
 
@@ -1450,7 +1452,7 @@ public AlertCondition Condition { get; set; }
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#condition Alert#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#condition | Alert#condition}
 
 ---
 
@@ -1462,7 +1464,7 @@ public string DisplayName { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#display_name Alert#display_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#display_name | Alert#display_name}.
 
 ---
 
@@ -1474,7 +1476,7 @@ public string QueryId { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#query_id Alert#query_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#query_id | Alert#query_id}.
 
 ---
 
@@ -1486,7 +1488,7 @@ public string CustomBody { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#custom_body Alert#custom_body}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#custom_body | Alert#custom_body}.
 
 ---
 
@@ -1498,7 +1500,7 @@ public string CustomSubject { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#custom_subject Alert#custom_subject}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#custom_subject | Alert#custom_subject}.
 
 ---
 
@@ -1510,7 +1512,7 @@ public bool|IResolvable NotifyOnOk { get; set; }
 
 - *Type:* bool|Io.Cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#notify_on_ok Alert#notify_on_ok}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#notify_on_ok | Alert#notify_on_ok}.
 
 ---
 
@@ -1522,7 +1524,7 @@ public string OwnerUserName { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#owner_user_name Alert#owner_user_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#owner_user_name | Alert#owner_user_name}.
 
 ---
 
@@ -1534,7 +1536,7 @@ public string ParentPath { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#parent_path Alert#parent_path}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#parent_path | Alert#parent_path}.
 
 ---
 
@@ -1548,7 +1550,7 @@ public AlertProviderConfig ProviderConfig { get; set; }
 
 provider_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#provider_config Alert#provider_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#provider_config | Alert#provider_config}
 
 ---
 
@@ -1560,7 +1562,7 @@ public double SecondsToRetrigger { get; set; }
 
 - *Type:* double
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#seconds_to_retrigger Alert#seconds_to_retrigger}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#seconds_to_retrigger | Alert#seconds_to_retrigger}.
 
 ---
 
@@ -1580,7 +1582,7 @@ new AlertProviderConfig {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.alert.AlertProviderConfig.property.workspaceId">WorkspaceId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#workspace_id Alert#workspace_id}. |
+| <code><a href="#@cdktn/provider-databricks.alert.AlertProviderConfig.property.workspaceId">WorkspaceId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#workspace_id \| Alert#workspace_id}. |
 
 ---
 
@@ -1592,13 +1594,15 @@ public string WorkspaceId { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#workspace_id Alert#workspace_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/alert#workspace_id | Alert#workspace_id}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### AlertConditionOperandColumnOutputReference <a name="AlertConditionOperandColumnOutputReference" id="@cdktn/provider-databricks.alert.AlertConditionOperandColumnOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.alert.AlertConditionOperandColumnOutputReference.Initializer"></a>
 
@@ -1870,6 +1874,8 @@ public AlertConditionOperandColumn InternalValue { get; }
 
 
 ### AlertConditionOperandOutputReference <a name="AlertConditionOperandOutputReference" id="@cdktn/provider-databricks.alert.AlertConditionOperandOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.alert.AlertConditionOperandOutputReference.Initializer"></a>
 
@@ -2154,6 +2160,8 @@ public AlertConditionOperand InternalValue { get; }
 
 
 ### AlertConditionOutputReference <a name="AlertConditionOutputReference" id="@cdktn/provider-databricks.alert.AlertConditionOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.alert.AlertConditionOutputReference.Initializer"></a>
 
@@ -2532,6 +2540,8 @@ public AlertCondition InternalValue { get; }
 
 ### AlertConditionThresholdOutputReference <a name="AlertConditionThresholdOutputReference" id="@cdktn/provider-databricks.alert.AlertConditionThresholdOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.alert.AlertConditionThresholdOutputReference.Initializer"></a>
 
 ```csharp
@@ -2815,6 +2825,8 @@ public AlertConditionThreshold InternalValue { get; }
 
 
 ### AlertConditionThresholdValueOutputReference <a name="AlertConditionThresholdValueOutputReference" id="@cdktn/provider-databricks.alert.AlertConditionThresholdValueOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.alert.AlertConditionThresholdValueOutputReference.Initializer"></a>
 
@@ -3151,6 +3163,8 @@ public AlertConditionThresholdValue InternalValue { get; }
 
 
 ### AlertProviderConfigOutputReference <a name="AlertProviderConfigOutputReference" id="@cdktn/provider-databricks.alert.AlertProviderConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.alert.AlertProviderConfigOutputReference.Initializer"></a>
 
