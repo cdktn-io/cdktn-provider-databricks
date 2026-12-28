@@ -4,7 +4,9 @@
 
 ### DataDatabricksZeroOpsAgentNotificationSubscription <a name="DataDatabricksZeroOpsAgentNotificationSubscription" id="@cdktn/provider-databricks.dataDatabricksZeroOpsAgentNotificationSubscription.DataDatabricksZeroOpsAgentNotificationSubscription"></a>
 
-Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription databricks_zero_ops_agent_notification_subscription}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription | databricks_zero_ops_agent_notification_subscription}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.dataDatabricksZeroOpsAgentNotificationSubscription.DataDatabricksZeroOpsAgentNotificationSubscription.Initializer"></a>
 
@@ -442,7 +444,7 @@ The construct id used in the generated config for the DataDatabricksZeroOpsAgent
 
 The id of the existing DataDatabricksZeroOpsAgentNotificationSubscription that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -691,8 +693,8 @@ const dataDatabricksZeroOpsAgentNotificationSubscriptionConfig: dataDatabricksZe
 | <code><a href="#@cdktn/provider-databricks.dataDatabricksZeroOpsAgentNotificationSubscription.DataDatabricksZeroOpsAgentNotificationSubscriptionConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.dataDatabricksZeroOpsAgentNotificationSubscription.DataDatabricksZeroOpsAgentNotificationSubscriptionConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.dataDatabricksZeroOpsAgentNotificationSubscription.DataDatabricksZeroOpsAgentNotificationSubscriptionConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-databricks.dataDatabricksZeroOpsAgentNotificationSubscription.DataDatabricksZeroOpsAgentNotificationSubscriptionConfig.property.name">name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription#name DataDatabricksZeroOpsAgentNotificationSubscription#name}. |
-| <code><a href="#@cdktn/provider-databricks.dataDatabricksZeroOpsAgentNotificationSubscription.DataDatabricksZeroOpsAgentNotificationSubscriptionConfig.property.providerConfig">providerConfig</a></code> | <code><a href="#@cdktn/provider-databricks.dataDatabricksZeroOpsAgentNotificationSubscription.DataDatabricksZeroOpsAgentNotificationSubscriptionProviderConfig">DataDatabricksZeroOpsAgentNotificationSubscriptionProviderConfig</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription#provider_config DataDatabricksZeroOpsAgentNotificationSubscription#provider_config}. |
+| <code><a href="#@cdktn/provider-databricks.dataDatabricksZeroOpsAgentNotificationSubscription.DataDatabricksZeroOpsAgentNotificationSubscriptionConfig.property.name">name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription#name \| DataDatabricksZeroOpsAgentNotificationSubscription#name}. |
+| <code><a href="#@cdktn/provider-databricks.dataDatabricksZeroOpsAgentNotificationSubscription.DataDatabricksZeroOpsAgentNotificationSubscriptionConfig.property.providerConfig">providerConfig</a></code> | <code><a href="#@cdktn/provider-databricks.dataDatabricksZeroOpsAgentNotificationSubscription.DataDatabricksZeroOpsAgentNotificationSubscriptionProviderConfig">DataDatabricksZeroOpsAgentNotificationSubscriptionProviderConfig</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription#provider_config \| DataDatabricksZeroOpsAgentNotificationSubscription#provider_config}. |
 
 ---
 
@@ -774,7 +776,7 @@ public readonly name: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription#name DataDatabricksZeroOpsAgentNotificationSubscription#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription#name | DataDatabricksZeroOpsAgentNotificationSubscription#name}.
 
 ---
 
@@ -786,7 +788,7 @@ public readonly providerConfig: DataDatabricksZeroOpsAgentNotificationSubscripti
 
 - *Type:* <a href="#@cdktn/provider-databricks.dataDatabricksZeroOpsAgentNotificationSubscription.DataDatabricksZeroOpsAgentNotificationSubscriptionProviderConfig">DataDatabricksZeroOpsAgentNotificationSubscriptionProviderConfig</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription#provider_config DataDatabricksZeroOpsAgentNotificationSubscription#provider_config}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription#provider_config | DataDatabricksZeroOpsAgentNotificationSubscription#provider_config}.
 
 ---
 
@@ -804,8 +806,8 @@ const dataDatabricksZeroOpsAgentNotificationSubscriptionEventSubscriptions: data
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.dataDatabricksZeroOpsAgentNotificationSubscription.DataDatabricksZeroOpsAgentNotificationSubscriptionEventSubscriptions.property.eventType">eventType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription#event_type DataDatabricksZeroOpsAgentNotificationSubscription#event_type}. |
-| <code><a href="#@cdktn/provider-databricks.dataDatabricksZeroOpsAgentNotificationSubscription.DataDatabricksZeroOpsAgentNotificationSubscriptionEventSubscriptions.property.receivers">receivers</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-databricks.dataDatabricksZeroOpsAgentNotificationSubscription.DataDatabricksZeroOpsAgentNotificationSubscriptionEventSubscriptionsReceivers">DataDatabricksZeroOpsAgentNotificationSubscriptionEventSubscriptionsReceivers</a>[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription#receivers DataDatabricksZeroOpsAgentNotificationSubscription#receivers}. |
+| <code><a href="#@cdktn/provider-databricks.dataDatabricksZeroOpsAgentNotificationSubscription.DataDatabricksZeroOpsAgentNotificationSubscriptionEventSubscriptions.property.eventType">eventType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription#event_type \| DataDatabricksZeroOpsAgentNotificationSubscription#event_type}. |
+| <code><a href="#@cdktn/provider-databricks.dataDatabricksZeroOpsAgentNotificationSubscription.DataDatabricksZeroOpsAgentNotificationSubscriptionEventSubscriptions.property.receivers">receivers</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-databricks.dataDatabricksZeroOpsAgentNotificationSubscription.DataDatabricksZeroOpsAgentNotificationSubscriptionEventSubscriptionsReceivers">DataDatabricksZeroOpsAgentNotificationSubscriptionEventSubscriptionsReceivers</a>[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription#receivers \| DataDatabricksZeroOpsAgentNotificationSubscription#receivers}. |
 
 ---
 
@@ -817,7 +819,7 @@ public readonly eventType: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription#event_type DataDatabricksZeroOpsAgentNotificationSubscription#event_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription#event_type | DataDatabricksZeroOpsAgentNotificationSubscription#event_type}.
 
 ---
 
@@ -829,7 +831,7 @@ public readonly receivers: IResolvable | DataDatabricksZeroOpsAgentNotificationS
 
 - *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-databricks.dataDatabricksZeroOpsAgentNotificationSubscription.DataDatabricksZeroOpsAgentNotificationSubscriptionEventSubscriptionsReceivers">DataDatabricksZeroOpsAgentNotificationSubscriptionEventSubscriptionsReceivers</a>[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription#receivers DataDatabricksZeroOpsAgentNotificationSubscription#receivers}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription#receivers | DataDatabricksZeroOpsAgentNotificationSubscription#receivers}.
 
 ---
 
@@ -847,7 +849,7 @@ const dataDatabricksZeroOpsAgentNotificationSubscriptionEventSubscriptionsReceiv
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.dataDatabricksZeroOpsAgentNotificationSubscription.DataDatabricksZeroOpsAgentNotificationSubscriptionEventSubscriptionsReceivers.property.destinationId">destinationId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription#destination_id DataDatabricksZeroOpsAgentNotificationSubscription#destination_id}. |
+| <code><a href="#@cdktn/provider-databricks.dataDatabricksZeroOpsAgentNotificationSubscription.DataDatabricksZeroOpsAgentNotificationSubscriptionEventSubscriptionsReceivers.property.destinationId">destinationId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription#destination_id \| DataDatabricksZeroOpsAgentNotificationSubscription#destination_id}. |
 
 ---
 
@@ -859,7 +861,7 @@ public readonly destinationId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription#destination_id DataDatabricksZeroOpsAgentNotificationSubscription#destination_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription#destination_id | DataDatabricksZeroOpsAgentNotificationSubscription#destination_id}.
 
 ---
 
@@ -877,7 +879,7 @@ const dataDatabricksZeroOpsAgentNotificationSubscriptionProviderConfig: dataData
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.dataDatabricksZeroOpsAgentNotificationSubscription.DataDatabricksZeroOpsAgentNotificationSubscriptionProviderConfig.property.workspaceId">workspaceId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription#workspace_id DataDatabricksZeroOpsAgentNotificationSubscription#workspace_id}. |
+| <code><a href="#@cdktn/provider-databricks.dataDatabricksZeroOpsAgentNotificationSubscription.DataDatabricksZeroOpsAgentNotificationSubscriptionProviderConfig.property.workspaceId">workspaceId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription#workspace_id \| DataDatabricksZeroOpsAgentNotificationSubscription#workspace_id}. |
 
 ---
 
@@ -889,13 +891,15 @@ public readonly workspaceId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription#workspace_id DataDatabricksZeroOpsAgentNotificationSubscription#workspace_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription#workspace_id | DataDatabricksZeroOpsAgentNotificationSubscription#workspace_id}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataDatabricksZeroOpsAgentNotificationSubscriptionEventSubscriptionsList <a name="DataDatabricksZeroOpsAgentNotificationSubscriptionEventSubscriptionsList" id="@cdktn/provider-databricks.dataDatabricksZeroOpsAgentNotificationSubscription.DataDatabricksZeroOpsAgentNotificationSubscriptionEventSubscriptionsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.dataDatabricksZeroOpsAgentNotificationSubscription.DataDatabricksZeroOpsAgentNotificationSubscriptionEventSubscriptionsList.Initializer"></a>
 
@@ -1056,6 +1060,8 @@ public readonly internalValue: IResolvable | DataDatabricksZeroOpsAgentNotificat
 
 
 ### DataDatabricksZeroOpsAgentNotificationSubscriptionEventSubscriptionsOutputReference <a name="DataDatabricksZeroOpsAgentNotificationSubscriptionEventSubscriptionsOutputReference" id="@cdktn/provider-databricks.dataDatabricksZeroOpsAgentNotificationSubscription.DataDatabricksZeroOpsAgentNotificationSubscriptionEventSubscriptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.dataDatabricksZeroOpsAgentNotificationSubscription.DataDatabricksZeroOpsAgentNotificationSubscriptionEventSubscriptionsOutputReference.Initializer"></a>
 
@@ -1381,6 +1387,8 @@ public readonly internalValue: DataDatabricksZeroOpsAgentNotificationSubscriptio
 
 ### DataDatabricksZeroOpsAgentNotificationSubscriptionEventSubscriptionsReceiversList <a name="DataDatabricksZeroOpsAgentNotificationSubscriptionEventSubscriptionsReceiversList" id="@cdktn/provider-databricks.dataDatabricksZeroOpsAgentNotificationSubscription.DataDatabricksZeroOpsAgentNotificationSubscriptionEventSubscriptionsReceiversList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.dataDatabricksZeroOpsAgentNotificationSubscription.DataDatabricksZeroOpsAgentNotificationSubscriptionEventSubscriptionsReceiversList.Initializer"></a>
 
 ```typescript
@@ -1540,6 +1548,8 @@ public readonly internalValue: IResolvable | DataDatabricksZeroOpsAgentNotificat
 
 
 ### DataDatabricksZeroOpsAgentNotificationSubscriptionEventSubscriptionsReceiversOutputReference <a name="DataDatabricksZeroOpsAgentNotificationSubscriptionEventSubscriptionsReceiversOutputReference" id="@cdktn/provider-databricks.dataDatabricksZeroOpsAgentNotificationSubscription.DataDatabricksZeroOpsAgentNotificationSubscriptionEventSubscriptionsReceiversOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.dataDatabricksZeroOpsAgentNotificationSubscription.DataDatabricksZeroOpsAgentNotificationSubscriptionEventSubscriptionsReceiversOutputReference.Initializer"></a>
 
@@ -1836,6 +1846,8 @@ public readonly internalValue: DataDatabricksZeroOpsAgentNotificationSubscriptio
 
 
 ### DataDatabricksZeroOpsAgentNotificationSubscriptionProviderConfigOutputReference <a name="DataDatabricksZeroOpsAgentNotificationSubscriptionProviderConfigOutputReference" id="@cdktn/provider-databricks.dataDatabricksZeroOpsAgentNotificationSubscription.DataDatabricksZeroOpsAgentNotificationSubscriptionProviderConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.dataDatabricksZeroOpsAgentNotificationSubscription.DataDatabricksZeroOpsAgentNotificationSubscriptionProviderConfigOutputReference.Initializer"></a>
 

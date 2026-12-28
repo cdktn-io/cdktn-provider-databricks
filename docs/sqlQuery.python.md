@@ -4,7 +4,9 @@
 
 ### SqlQuery <a name="SqlQuery" id="@cdktn/provider-databricks.sqlQuery.SqlQuery"></a>
 
-Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query databricks_sql_query}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query | databricks_sql_query}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.sqlQuery.SqlQuery.Initializer"></a>
 
@@ -48,19 +50,19 @@ sqlQuery.SqlQuery(
 | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQuery.Initializer.parameter.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQuery.Initializer.parameter.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQuery.Initializer.parameter.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQuery.Initializer.parameter.dataSourceId">data_source_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#data_source_id SqlQuery#data_source_id}. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQuery.Initializer.parameter.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#name SqlQuery#name}. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQuery.Initializer.parameter.query">query</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#query SqlQuery#query}. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQuery.Initializer.parameter.createdAt">created_at</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#created_at SqlQuery#created_at}. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQuery.Initializer.parameter.description">description</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#description SqlQuery#description}. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQuery.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#id SqlQuery#id}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQuery.Initializer.parameter.dataSourceId">data_source_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#data_source_id \| SqlQuery#data_source_id}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQuery.Initializer.parameter.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#name \| SqlQuery#name}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQuery.Initializer.parameter.query">query</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#query \| SqlQuery#query}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQuery.Initializer.parameter.createdAt">created_at</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#created_at \| SqlQuery#created_at}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQuery.Initializer.parameter.description">description</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#description \| SqlQuery#description}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQuery.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#id \| SqlQuery#id}. |
 | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQuery.Initializer.parameter.parameter">parameter</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameter">SqlQueryParameter</a>]</code> | parameter block. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQuery.Initializer.parameter.parent">parent</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#parent SqlQuery#parent}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQuery.Initializer.parameter.parent">parent</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#parent \| SqlQuery#parent}. |
 | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQuery.Initializer.parameter.providerConfig">provider_config</a></code> | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryProviderConfig">SqlQueryProviderConfig</a></code> | provider_config block. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQuery.Initializer.parameter.runAsRole">run_as_role</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#run_as_role SqlQuery#run_as_role}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQuery.Initializer.parameter.runAsRole">run_as_role</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#run_as_role \| SqlQuery#run_as_role}. |
 | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQuery.Initializer.parameter.schedule">schedule</a></code> | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQuerySchedule">SqlQuerySchedule</a></code> | schedule block. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQuery.Initializer.parameter.tags">tags</a></code> | <code>typing.List[str]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#tags SqlQuery#tags}. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQuery.Initializer.parameter.updatedAt">updated_at</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#updated_at SqlQuery#updated_at}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQuery.Initializer.parameter.tags">tags</a></code> | <code>typing.List[str]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#tags \| SqlQuery#tags}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQuery.Initializer.parameter.updatedAt">updated_at</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#updated_at \| SqlQuery#updated_at}. |
 
 ---
 
@@ -128,7 +130,7 @@ Must be unique amongst siblings in the same scope
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#data_source_id SqlQuery#data_source_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#data_source_id | SqlQuery#data_source_id}.
 
 ---
 
@@ -136,7 +138,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#name SqlQuery#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#name | SqlQuery#name}.
 
 ---
 
@@ -144,7 +146,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#query SqlQuery#query}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#query | SqlQuery#query}.
 
 ---
 
@@ -152,7 +154,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#created_at SqlQuery#created_at}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#created_at | SqlQuery#created_at}.
 
 ---
 
@@ -160,7 +162,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#description SqlQuery#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#description | SqlQuery#description}.
 
 ---
 
@@ -168,7 +170,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#id SqlQuery#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#id | SqlQuery#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -181,7 +183,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 parameter block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#parameter SqlQuery#parameter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#parameter | SqlQuery#parameter}
 
 ---
 
@@ -189,7 +191,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#parent SqlQuery#parent}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#parent | SqlQuery#parent}.
 
 ---
 
@@ -199,7 +201,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 provider_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#provider_config SqlQuery#provider_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#provider_config | SqlQuery#provider_config}
 
 ---
 
@@ -207,7 +209,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#run_as_role SqlQuery#run_as_role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#run_as_role | SqlQuery#run_as_role}.
 
 ---
 
@@ -217,7 +219,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 schedule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#schedule SqlQuery#schedule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#schedule | SqlQuery#schedule}
 
 ---
 
@@ -225,7 +227,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* typing.List[str]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#tags SqlQuery#tags}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#tags | SqlQuery#tags}.
 
 ---
 
@@ -233,7 +235,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#updated_at SqlQuery#updated_at}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#updated_at | SqlQuery#updated_at}.
 
 ---
 
@@ -694,7 +696,7 @@ def put_provider_config(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#workspace_id SqlQuery#workspace_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#workspace_id | SqlQuery#workspace_id}.
 
 ---
 
@@ -714,7 +716,7 @@ def put_schedule(
 
 continuous block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#continuous SqlQuery#continuous}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#continuous | SqlQuery#continuous}
 
 ---
 
@@ -724,7 +726,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 daily block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#daily SqlQuery#daily}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#daily | SqlQuery#daily}
 
 ---
 
@@ -734,7 +736,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 weekly block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#weekly SqlQuery#weekly}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#weekly | SqlQuery#weekly}
 
 ---
 
@@ -912,7 +914,7 @@ The construct id used in the generated config for the SqlQuery to import.
 
 The id of the existing SqlQuery that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1435,19 +1437,19 @@ sqlQuery.SqlQueryConfig(
 | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryConfig.property.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryConfig.property.dataSourceId">data_source_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#data_source_id SqlQuery#data_source_id}. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryConfig.property.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#name SqlQuery#name}. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryConfig.property.query">query</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#query SqlQuery#query}. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryConfig.property.createdAt">created_at</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#created_at SqlQuery#created_at}. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryConfig.property.description">description</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#description SqlQuery#description}. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#id SqlQuery#id}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryConfig.property.dataSourceId">data_source_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#data_source_id \| SqlQuery#data_source_id}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryConfig.property.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#name \| SqlQuery#name}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryConfig.property.query">query</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#query \| SqlQuery#query}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryConfig.property.createdAt">created_at</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#created_at \| SqlQuery#created_at}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryConfig.property.description">description</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#description \| SqlQuery#description}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#id \| SqlQuery#id}. |
 | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryConfig.property.parameter">parameter</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameter">SqlQueryParameter</a>]</code> | parameter block. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryConfig.property.parent">parent</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#parent SqlQuery#parent}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryConfig.property.parent">parent</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#parent \| SqlQuery#parent}. |
 | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryConfig.property.providerConfig">provider_config</a></code> | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryProviderConfig">SqlQueryProviderConfig</a></code> | provider_config block. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryConfig.property.runAsRole">run_as_role</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#run_as_role SqlQuery#run_as_role}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryConfig.property.runAsRole">run_as_role</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#run_as_role \| SqlQuery#run_as_role}. |
 | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryConfig.property.schedule">schedule</a></code> | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQuerySchedule">SqlQuerySchedule</a></code> | schedule block. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryConfig.property.tags">tags</a></code> | <code>typing.List[str]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#tags SqlQuery#tags}. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryConfig.property.updatedAt">updated_at</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#updated_at SqlQuery#updated_at}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryConfig.property.tags">tags</a></code> | <code>typing.List[str]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#tags \| SqlQuery#tags}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryConfig.property.updatedAt">updated_at</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#updated_at \| SqlQuery#updated_at}. |
 
 ---
 
@@ -1529,7 +1531,7 @@ data_source_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#data_source_id SqlQuery#data_source_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#data_source_id | SqlQuery#data_source_id}.
 
 ---
 
@@ -1541,7 +1543,7 @@ name: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#name SqlQuery#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#name | SqlQuery#name}.
 
 ---
 
@@ -1553,7 +1555,7 @@ query: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#query SqlQuery#query}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#query | SqlQuery#query}.
 
 ---
 
@@ -1565,7 +1567,7 @@ created_at: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#created_at SqlQuery#created_at}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#created_at | SqlQuery#created_at}.
 
 ---
 
@@ -1577,7 +1579,7 @@ description: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#description SqlQuery#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#description | SqlQuery#description}.
 
 ---
 
@@ -1589,7 +1591,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#id SqlQuery#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#id | SqlQuery#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1606,7 +1608,7 @@ parameter: IResolvable | typing.List[SqlQueryParameter]
 
 parameter block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#parameter SqlQuery#parameter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#parameter | SqlQuery#parameter}
 
 ---
 
@@ -1618,7 +1620,7 @@ parent: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#parent SqlQuery#parent}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#parent | SqlQuery#parent}.
 
 ---
 
@@ -1632,7 +1634,7 @@ provider_config: SqlQueryProviderConfig
 
 provider_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#provider_config SqlQuery#provider_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#provider_config | SqlQuery#provider_config}
 
 ---
 
@@ -1644,7 +1646,7 @@ run_as_role: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#run_as_role SqlQuery#run_as_role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#run_as_role | SqlQuery#run_as_role}.
 
 ---
 
@@ -1658,7 +1660,7 @@ schedule: SqlQuerySchedule
 
 schedule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#schedule SqlQuery#schedule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#schedule | SqlQuery#schedule}
 
 ---
 
@@ -1670,7 +1672,7 @@ tags: typing.List[str]
 
 - *Type:* typing.List[str]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#tags SqlQuery#tags}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#tags | SqlQuery#tags}.
 
 ---
 
@@ -1682,7 +1684,7 @@ updated_at: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#updated_at SqlQuery#updated_at}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#updated_at | SqlQuery#updated_at}.
 
 ---
 
@@ -1713,7 +1715,7 @@ sqlQuery.SqlQueryParameter(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameter.property.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#name SqlQuery#name}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameter.property.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#name \| SqlQuery#name}. |
 | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameter.property.date">date</a></code> | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDate">SqlQueryParameterDate</a></code> | date block. |
 | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameter.property.dateRange">date_range</a></code> | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDateRange">SqlQueryParameterDateRange</a></code> | date_range block. |
 | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameter.property.datetime">datetime</a></code> | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDatetime">SqlQueryParameterDatetime</a></code> | datetime block. |
@@ -1724,7 +1726,7 @@ sqlQuery.SqlQueryParameter(
 | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameter.property.number">number</a></code> | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterNumber">SqlQueryParameterNumber</a></code> | number block. |
 | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameter.property.query">query</a></code> | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterQuery">SqlQueryParameterQuery</a></code> | query block. |
 | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameter.property.text">text</a></code> | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterText">SqlQueryParameterText</a></code> | text block. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameter.property.title">title</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#title SqlQuery#title}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameter.property.title">title</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#title \| SqlQuery#title}. |
 
 ---
 
@@ -1736,7 +1738,7 @@ name: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#name SqlQuery#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#name | SqlQuery#name}.
 
 ---
 
@@ -1750,7 +1752,7 @@ date: SqlQueryParameterDate
 
 date block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#date SqlQuery#date}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#date | SqlQuery#date}
 
 ---
 
@@ -1764,7 +1766,7 @@ date_range: SqlQueryParameterDateRange
 
 date_range block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#date_range SqlQuery#date_range}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#date_range | SqlQuery#date_range}
 
 ---
 
@@ -1778,7 +1780,7 @@ datetime: SqlQueryParameterDatetime
 
 datetime block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#datetime SqlQuery#datetime}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#datetime | SqlQuery#datetime}
 
 ---
 
@@ -1792,7 +1794,7 @@ datetime_range: SqlQueryParameterDatetimeRange
 
 datetime_range block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#datetime_range SqlQuery#datetime_range}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#datetime_range | SqlQuery#datetime_range}
 
 ---
 
@@ -1806,7 +1808,7 @@ datetimesec: SqlQueryParameterDatetimesec
 
 datetimesec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#datetimesec SqlQuery#datetimesec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#datetimesec | SqlQuery#datetimesec}
 
 ---
 
@@ -1820,7 +1822,7 @@ datetimesec_range: SqlQueryParameterDatetimesecRange
 
 datetimesec_range block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#datetimesec_range SqlQuery#datetimesec_range}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#datetimesec_range | SqlQuery#datetimesec_range}
 
 ---
 
@@ -1834,7 +1836,7 @@ enum: SqlQueryParameterEnum
 
 enum block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#enum SqlQuery#enum}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#enum | SqlQuery#enum}
 
 ---
 
@@ -1848,7 +1850,7 @@ number: SqlQueryParameterNumber
 
 number block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#number SqlQuery#number}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#number | SqlQuery#number}
 
 ---
 
@@ -1862,7 +1864,7 @@ query: SqlQueryParameterQuery
 
 query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#query SqlQuery#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#query | SqlQuery#query}
 
 ---
 
@@ -1876,7 +1878,7 @@ text: SqlQueryParameterText
 
 text block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#text SqlQuery#text}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#text | SqlQuery#text}
 
 ---
 
@@ -1888,7 +1890,7 @@ title: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#title SqlQuery#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#title | SqlQuery#title}.
 
 ---
 
@@ -1908,7 +1910,7 @@ sqlQuery.SqlQueryParameterDate(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDate.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value SqlQuery#value}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDate.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value \| SqlQuery#value}. |
 
 ---
 
@@ -1920,7 +1922,7 @@ value: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value SqlQuery#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value | SqlQuery#value}.
 
 ---
 
@@ -1942,7 +1944,7 @@ sqlQuery.SqlQueryParameterDateRange(
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDateRange.property.range">range</a></code> | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDateRangeRange">SqlQueryParameterDateRangeRange</a></code> | range block. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDateRange.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value SqlQuery#value}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDateRange.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value \| SqlQuery#value}. |
 
 ---
 
@@ -1956,7 +1958,7 @@ range: SqlQueryParameterDateRangeRange
 
 range block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#range SqlQuery#range}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#range | SqlQuery#range}
 
 ---
 
@@ -1968,7 +1970,7 @@ value: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value SqlQuery#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value | SqlQuery#value}.
 
 ---
 
@@ -1989,8 +1991,8 @@ sqlQuery.SqlQueryParameterDateRangeRange(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDateRangeRange.property.end">end</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#end SqlQuery#end}. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDateRangeRange.property.start">start</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#start SqlQuery#start}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDateRangeRange.property.end">end</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#end \| SqlQuery#end}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDateRangeRange.property.start">start</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#start \| SqlQuery#start}. |
 
 ---
 
@@ -2002,7 +2004,7 @@ end: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#end SqlQuery#end}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#end | SqlQuery#end}.
 
 ---
 
@@ -2014,7 +2016,7 @@ start: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#start SqlQuery#start}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#start | SqlQuery#start}.
 
 ---
 
@@ -2034,7 +2036,7 @@ sqlQuery.SqlQueryParameterDatetime(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDatetime.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value SqlQuery#value}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDatetime.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value \| SqlQuery#value}. |
 
 ---
 
@@ -2046,7 +2048,7 @@ value: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value SqlQuery#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value | SqlQuery#value}.
 
 ---
 
@@ -2068,7 +2070,7 @@ sqlQuery.SqlQueryParameterDatetimeRange(
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDatetimeRange.property.range">range</a></code> | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDatetimeRangeRange">SqlQueryParameterDatetimeRangeRange</a></code> | range block. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDatetimeRange.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value SqlQuery#value}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDatetimeRange.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value \| SqlQuery#value}. |
 
 ---
 
@@ -2082,7 +2084,7 @@ range: SqlQueryParameterDatetimeRangeRange
 
 range block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#range SqlQuery#range}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#range | SqlQuery#range}
 
 ---
 
@@ -2094,7 +2096,7 @@ value: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value SqlQuery#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value | SqlQuery#value}.
 
 ---
 
@@ -2115,8 +2117,8 @@ sqlQuery.SqlQueryParameterDatetimeRangeRange(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDatetimeRangeRange.property.end">end</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#end SqlQuery#end}. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDatetimeRangeRange.property.start">start</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#start SqlQuery#start}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDatetimeRangeRange.property.end">end</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#end \| SqlQuery#end}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDatetimeRangeRange.property.start">start</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#start \| SqlQuery#start}. |
 
 ---
 
@@ -2128,7 +2130,7 @@ end: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#end SqlQuery#end}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#end | SqlQuery#end}.
 
 ---
 
@@ -2140,7 +2142,7 @@ start: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#start SqlQuery#start}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#start | SqlQuery#start}.
 
 ---
 
@@ -2160,7 +2162,7 @@ sqlQuery.SqlQueryParameterDatetimesec(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDatetimesec.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value SqlQuery#value}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDatetimesec.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value \| SqlQuery#value}. |
 
 ---
 
@@ -2172,7 +2174,7 @@ value: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value SqlQuery#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value | SqlQuery#value}.
 
 ---
 
@@ -2194,7 +2196,7 @@ sqlQuery.SqlQueryParameterDatetimesecRange(
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDatetimesecRange.property.range">range</a></code> | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDatetimesecRangeRange">SqlQueryParameterDatetimesecRangeRange</a></code> | range block. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDatetimesecRange.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value SqlQuery#value}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDatetimesecRange.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value \| SqlQuery#value}. |
 
 ---
 
@@ -2208,7 +2210,7 @@ range: SqlQueryParameterDatetimesecRangeRange
 
 range block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#range SqlQuery#range}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#range | SqlQuery#range}
 
 ---
 
@@ -2220,7 +2222,7 @@ value: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value SqlQuery#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value | SqlQuery#value}.
 
 ---
 
@@ -2241,8 +2243,8 @@ sqlQuery.SqlQueryParameterDatetimesecRangeRange(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDatetimesecRangeRange.property.end">end</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#end SqlQuery#end}. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDatetimesecRangeRange.property.start">start</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#start SqlQuery#start}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDatetimesecRangeRange.property.end">end</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#end \| SqlQuery#end}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDatetimesecRangeRange.property.start">start</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#start \| SqlQuery#start}. |
 
 ---
 
@@ -2254,7 +2256,7 @@ end: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#end SqlQuery#end}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#end | SqlQuery#end}.
 
 ---
 
@@ -2266,7 +2268,7 @@ start: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#start SqlQuery#start}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#start | SqlQuery#start}.
 
 ---
 
@@ -2289,10 +2291,10 @@ sqlQuery.SqlQueryParameterEnum(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterEnum.property.options">options</a></code> | <code>typing.List[str]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#options SqlQuery#options}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterEnum.property.options">options</a></code> | <code>typing.List[str]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#options \| SqlQuery#options}. |
 | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterEnum.property.multiple">multiple</a></code> | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterEnumMultiple">SqlQueryParameterEnumMultiple</a></code> | multiple block. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterEnum.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value SqlQuery#value}. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterEnum.property.values">values</a></code> | <code>typing.List[str]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#values SqlQuery#values}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterEnum.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value \| SqlQuery#value}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterEnum.property.values">values</a></code> | <code>typing.List[str]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#values \| SqlQuery#values}. |
 
 ---
 
@@ -2304,7 +2306,7 @@ options: typing.List[str]
 
 - *Type:* typing.List[str]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#options SqlQuery#options}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#options | SqlQuery#options}.
 
 ---
 
@@ -2318,7 +2320,7 @@ multiple: SqlQueryParameterEnumMultiple
 
 multiple block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#multiple SqlQuery#multiple}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#multiple | SqlQuery#multiple}
 
 ---
 
@@ -2330,7 +2332,7 @@ value: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value SqlQuery#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value | SqlQuery#value}.
 
 ---
 
@@ -2342,7 +2344,7 @@ values: typing.List[str]
 
 - *Type:* typing.List[str]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#values SqlQuery#values}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#values | SqlQuery#values}.
 
 ---
 
@@ -2364,9 +2366,9 @@ sqlQuery.SqlQueryParameterEnumMultiple(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterEnumMultiple.property.separator">separator</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#separator SqlQuery#separator}. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterEnumMultiple.property.prefix">prefix</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#prefix SqlQuery#prefix}. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterEnumMultiple.property.suffix">suffix</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#suffix SqlQuery#suffix}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterEnumMultiple.property.separator">separator</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#separator \| SqlQuery#separator}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterEnumMultiple.property.prefix">prefix</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#prefix \| SqlQuery#prefix}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterEnumMultiple.property.suffix">suffix</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#suffix \| SqlQuery#suffix}. |
 
 ---
 
@@ -2378,7 +2380,7 @@ separator: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#separator SqlQuery#separator}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#separator | SqlQuery#separator}.
 
 ---
 
@@ -2390,7 +2392,7 @@ prefix: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#prefix SqlQuery#prefix}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#prefix | SqlQuery#prefix}.
 
 ---
 
@@ -2402,7 +2404,7 @@ suffix: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#suffix SqlQuery#suffix}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#suffix | SqlQuery#suffix}.
 
 ---
 
@@ -2422,7 +2424,7 @@ sqlQuery.SqlQueryParameterNumber(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterNumber.property.value">value</a></code> | <code>typing.Union[int, float]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value SqlQuery#value}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterNumber.property.value">value</a></code> | <code>typing.Union[int, float]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value \| SqlQuery#value}. |
 
 ---
 
@@ -2434,7 +2436,7 @@ value: typing.Union[int, float]
 
 - *Type:* typing.Union[int, float]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value SqlQuery#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value | SqlQuery#value}.
 
 ---
 
@@ -2457,10 +2459,10 @@ sqlQuery.SqlQueryParameterQuery(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterQuery.property.queryId">query_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#query_id SqlQuery#query_id}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterQuery.property.queryId">query_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#query_id \| SqlQuery#query_id}. |
 | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterQuery.property.multiple">multiple</a></code> | <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterQueryMultiple">SqlQueryParameterQueryMultiple</a></code> | multiple block. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterQuery.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value SqlQuery#value}. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterQuery.property.values">values</a></code> | <code>typing.List[str]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#values SqlQuery#values}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterQuery.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value \| SqlQuery#value}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterQuery.property.values">values</a></code> | <code>typing.List[str]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#values \| SqlQuery#values}. |
 
 ---
 
@@ -2472,7 +2474,7 @@ query_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#query_id SqlQuery#query_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#query_id | SqlQuery#query_id}.
 
 ---
 
@@ -2486,7 +2488,7 @@ multiple: SqlQueryParameterQueryMultiple
 
 multiple block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#multiple SqlQuery#multiple}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#multiple | SqlQuery#multiple}
 
 ---
 
@@ -2498,7 +2500,7 @@ value: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value SqlQuery#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value | SqlQuery#value}.
 
 ---
 
@@ -2510,7 +2512,7 @@ values: typing.List[str]
 
 - *Type:* typing.List[str]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#values SqlQuery#values}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#values | SqlQuery#values}.
 
 ---
 
@@ -2532,9 +2534,9 @@ sqlQuery.SqlQueryParameterQueryMultiple(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterQueryMultiple.property.separator">separator</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#separator SqlQuery#separator}. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterQueryMultiple.property.prefix">prefix</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#prefix SqlQuery#prefix}. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterQueryMultiple.property.suffix">suffix</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#suffix SqlQuery#suffix}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterQueryMultiple.property.separator">separator</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#separator \| SqlQuery#separator}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterQueryMultiple.property.prefix">prefix</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#prefix \| SqlQuery#prefix}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterQueryMultiple.property.suffix">suffix</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#suffix \| SqlQuery#suffix}. |
 
 ---
 
@@ -2546,7 +2548,7 @@ separator: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#separator SqlQuery#separator}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#separator | SqlQuery#separator}.
 
 ---
 
@@ -2558,7 +2560,7 @@ prefix: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#prefix SqlQuery#prefix}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#prefix | SqlQuery#prefix}.
 
 ---
 
@@ -2570,7 +2572,7 @@ suffix: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#suffix SqlQuery#suffix}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#suffix | SqlQuery#suffix}.
 
 ---
 
@@ -2590,7 +2592,7 @@ sqlQuery.SqlQueryParameterText(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterText.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value SqlQuery#value}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryParameterText.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value \| SqlQuery#value}. |
 
 ---
 
@@ -2602,7 +2604,7 @@ value: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value SqlQuery#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value | SqlQuery#value}.
 
 ---
 
@@ -2622,7 +2624,7 @@ sqlQuery.SqlQueryProviderConfig(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryProviderConfig.property.workspaceId">workspace_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#workspace_id SqlQuery#workspace_id}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryProviderConfig.property.workspaceId">workspace_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#workspace_id \| SqlQuery#workspace_id}. |
 
 ---
 
@@ -2634,7 +2636,7 @@ workspace_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#workspace_id SqlQuery#workspace_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#workspace_id | SqlQuery#workspace_id}.
 
 ---
 
@@ -2672,7 +2674,7 @@ continuous: SqlQueryScheduleContinuous
 
 continuous block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#continuous SqlQuery#continuous}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#continuous | SqlQuery#continuous}
 
 ---
 
@@ -2686,7 +2688,7 @@ daily: SqlQueryScheduleDaily
 
 daily block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#daily SqlQuery#daily}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#daily | SqlQuery#daily}
 
 ---
 
@@ -2700,7 +2702,7 @@ weekly: SqlQueryScheduleWeekly
 
 weekly block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#weekly SqlQuery#weekly}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#weekly | SqlQuery#weekly}
 
 ---
 
@@ -2721,8 +2723,8 @@ sqlQuery.SqlQueryScheduleContinuous(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryScheduleContinuous.property.intervalSeconds">interval_seconds</a></code> | <code>typing.Union[int, float]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#interval_seconds SqlQuery#interval_seconds}. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryScheduleContinuous.property.untilDate">until_date</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#until_date SqlQuery#until_date}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryScheduleContinuous.property.intervalSeconds">interval_seconds</a></code> | <code>typing.Union[int, float]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#interval_seconds \| SqlQuery#interval_seconds}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryScheduleContinuous.property.untilDate">until_date</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#until_date \| SqlQuery#until_date}. |
 
 ---
 
@@ -2734,7 +2736,7 @@ interval_seconds: typing.Union[int, float]
 
 - *Type:* typing.Union[int, float]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#interval_seconds SqlQuery#interval_seconds}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#interval_seconds | SqlQuery#interval_seconds}.
 
 ---
 
@@ -2746,7 +2748,7 @@ until_date: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#until_date SqlQuery#until_date}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#until_date | SqlQuery#until_date}.
 
 ---
 
@@ -2768,9 +2770,9 @@ sqlQuery.SqlQueryScheduleDaily(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryScheduleDaily.property.intervalDays">interval_days</a></code> | <code>typing.Union[int, float]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#interval_days SqlQuery#interval_days}. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryScheduleDaily.property.timeOfDay">time_of_day</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#time_of_day SqlQuery#time_of_day}. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryScheduleDaily.property.untilDate">until_date</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#until_date SqlQuery#until_date}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryScheduleDaily.property.intervalDays">interval_days</a></code> | <code>typing.Union[int, float]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#interval_days \| SqlQuery#interval_days}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryScheduleDaily.property.timeOfDay">time_of_day</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#time_of_day \| SqlQuery#time_of_day}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryScheduleDaily.property.untilDate">until_date</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#until_date \| SqlQuery#until_date}. |
 
 ---
 
@@ -2782,7 +2784,7 @@ interval_days: typing.Union[int, float]
 
 - *Type:* typing.Union[int, float]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#interval_days SqlQuery#interval_days}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#interval_days | SqlQuery#interval_days}.
 
 ---
 
@@ -2794,7 +2796,7 @@ time_of_day: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#time_of_day SqlQuery#time_of_day}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#time_of_day | SqlQuery#time_of_day}.
 
 ---
 
@@ -2806,7 +2808,7 @@ until_date: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#until_date SqlQuery#until_date}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#until_date | SqlQuery#until_date}.
 
 ---
 
@@ -2829,10 +2831,10 @@ sqlQuery.SqlQueryScheduleWeekly(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryScheduleWeekly.property.dayOfWeek">day_of_week</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#day_of_week SqlQuery#day_of_week}. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryScheduleWeekly.property.intervalWeeks">interval_weeks</a></code> | <code>typing.Union[int, float]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#interval_weeks SqlQuery#interval_weeks}. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryScheduleWeekly.property.timeOfDay">time_of_day</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#time_of_day SqlQuery#time_of_day}. |
-| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryScheduleWeekly.property.untilDate">until_date</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#until_date SqlQuery#until_date}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryScheduleWeekly.property.dayOfWeek">day_of_week</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#day_of_week \| SqlQuery#day_of_week}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryScheduleWeekly.property.intervalWeeks">interval_weeks</a></code> | <code>typing.Union[int, float]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#interval_weeks \| SqlQuery#interval_weeks}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryScheduleWeekly.property.timeOfDay">time_of_day</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#time_of_day \| SqlQuery#time_of_day}. |
+| <code><a href="#@cdktn/provider-databricks.sqlQuery.SqlQueryScheduleWeekly.property.untilDate">until_date</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#until_date \| SqlQuery#until_date}. |
 
 ---
 
@@ -2844,7 +2846,7 @@ day_of_week: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#day_of_week SqlQuery#day_of_week}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#day_of_week | SqlQuery#day_of_week}.
 
 ---
 
@@ -2856,7 +2858,7 @@ interval_weeks: typing.Union[int, float]
 
 - *Type:* typing.Union[int, float]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#interval_weeks SqlQuery#interval_weeks}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#interval_weeks | SqlQuery#interval_weeks}.
 
 ---
 
@@ -2868,7 +2870,7 @@ time_of_day: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#time_of_day SqlQuery#time_of_day}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#time_of_day | SqlQuery#time_of_day}.
 
 ---
 
@@ -2880,13 +2882,15 @@ until_date: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#until_date SqlQuery#until_date}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#until_date | SqlQuery#until_date}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SqlQueryParameterDateOutputReference <a name="SqlQueryParameterDateOutputReference" id="@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDateOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDateOutputReference.Initializer"></a>
 
@@ -3184,6 +3188,8 @@ internal_value: SqlQueryParameterDate
 
 ### SqlQueryParameterDateRangeOutputReference <a name="SqlQueryParameterDateRangeOutputReference" id="@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDateRangeOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDateRangeOutputReference.Initializer"></a>
 
 ```python
@@ -3426,7 +3432,7 @@ def put_range(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#end SqlQuery#end}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#end | SqlQuery#end}.
 
 ---
 
@@ -3434,7 +3440,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#start SqlQuery#start}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#start | SqlQuery#start}.
 
 ---
 
@@ -3541,6 +3547,8 @@ internal_value: SqlQueryParameterDateRange
 
 
 ### SqlQueryParameterDateRangeRangeOutputReference <a name="SqlQueryParameterDateRangeRangeOutputReference" id="@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDateRangeRangeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDateRangeRangeOutputReference.Initializer"></a>
 
@@ -3860,6 +3868,8 @@ internal_value: SqlQueryParameterDateRangeRange
 
 ### SqlQueryParameterDatetimeOutputReference <a name="SqlQueryParameterDatetimeOutputReference" id="@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDatetimeOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDatetimeOutputReference.Initializer"></a>
 
 ```python
@@ -4156,6 +4166,8 @@ internal_value: SqlQueryParameterDatetime
 
 ### SqlQueryParameterDatetimeRangeOutputReference <a name="SqlQueryParameterDatetimeRangeOutputReference" id="@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDatetimeRangeOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDatetimeRangeOutputReference.Initializer"></a>
 
 ```python
@@ -4398,7 +4410,7 @@ def put_range(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#end SqlQuery#end}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#end | SqlQuery#end}.
 
 ---
 
@@ -4406,7 +4418,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#start SqlQuery#start}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#start | SqlQuery#start}.
 
 ---
 
@@ -4513,6 +4525,8 @@ internal_value: SqlQueryParameterDatetimeRange
 
 
 ### SqlQueryParameterDatetimeRangeRangeOutputReference <a name="SqlQueryParameterDatetimeRangeRangeOutputReference" id="@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDatetimeRangeRangeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDatetimeRangeRangeOutputReference.Initializer"></a>
 
@@ -4832,6 +4846,8 @@ internal_value: SqlQueryParameterDatetimeRangeRange
 
 ### SqlQueryParameterDatetimesecOutputReference <a name="SqlQueryParameterDatetimesecOutputReference" id="@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDatetimesecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDatetimesecOutputReference.Initializer"></a>
 
 ```python
@@ -5128,6 +5144,8 @@ internal_value: SqlQueryParameterDatetimesec
 
 ### SqlQueryParameterDatetimesecRangeOutputReference <a name="SqlQueryParameterDatetimesecRangeOutputReference" id="@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDatetimesecRangeOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDatetimesecRangeOutputReference.Initializer"></a>
 
 ```python
@@ -5370,7 +5388,7 @@ def put_range(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#end SqlQuery#end}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#end | SqlQuery#end}.
 
 ---
 
@@ -5378,7 +5396,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#start SqlQuery#start}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#start | SqlQuery#start}.
 
 ---
 
@@ -5485,6 +5503,8 @@ internal_value: SqlQueryParameterDatetimesecRange
 
 
 ### SqlQueryParameterDatetimesecRangeRangeOutputReference <a name="SqlQueryParameterDatetimesecRangeRangeOutputReference" id="@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDatetimesecRangeRangeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.sqlQuery.SqlQueryParameterDatetimesecRangeRangeOutputReference.Initializer"></a>
 
@@ -5803,6 +5823,8 @@ internal_value: SqlQueryParameterDatetimesecRangeRange
 
 
 ### SqlQueryParameterEnumMultipleOutputReference <a name="SqlQueryParameterEnumMultipleOutputReference" id="@cdktn/provider-databricks.sqlQuery.SqlQueryParameterEnumMultipleOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.sqlQuery.SqlQueryParameterEnumMultipleOutputReference.Initializer"></a>
 
@@ -6158,6 +6180,8 @@ internal_value: SqlQueryParameterEnumMultiple
 
 ### SqlQueryParameterEnumOutputReference <a name="SqlQueryParameterEnumOutputReference" id="@cdktn/provider-databricks.sqlQuery.SqlQueryParameterEnumOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.sqlQuery.SqlQueryParameterEnumOutputReference.Initializer"></a>
 
 ```python
@@ -6402,7 +6426,7 @@ def put_multiple(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#separator SqlQuery#separator}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#separator | SqlQuery#separator}.
 
 ---
 
@@ -6410,7 +6434,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#prefix SqlQuery#prefix}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#prefix | SqlQuery#prefix}.
 
 ---
 
@@ -6418,7 +6442,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#suffix SqlQuery#suffix}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#suffix | SqlQuery#suffix}.
 
 ---
 
@@ -6575,6 +6599,8 @@ internal_value: SqlQueryParameterEnum
 
 
 ### SqlQueryParameterList <a name="SqlQueryParameterList" id="@cdktn/provider-databricks.sqlQuery.SqlQueryParameterList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.sqlQuery.SqlQueryParameterList.Initializer"></a>
 
@@ -6745,6 +6771,8 @@ internal_value: IResolvable | typing.List[SqlQueryParameter]
 
 
 ### SqlQueryParameterNumberOutputReference <a name="SqlQueryParameterNumberOutputReference" id="@cdktn/provider-databricks.sqlQuery.SqlQueryParameterNumberOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.sqlQuery.SqlQueryParameterNumberOutputReference.Initializer"></a>
 
@@ -7042,6 +7070,8 @@ internal_value: SqlQueryParameterNumber
 
 ### SqlQueryParameterOutputReference <a name="SqlQueryParameterOutputReference" id="@cdktn/provider-databricks.sqlQuery.SqlQueryParameterOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.sqlQuery.SqlQueryParameterOutputReference.Initializer"></a>
 
 ```python
@@ -7321,7 +7351,7 @@ def put_date(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value SqlQuery#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value | SqlQuery#value}.
 
 ---
 
@@ -7340,7 +7370,7 @@ def put_date_range(
 
 range block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#range SqlQuery#range}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#range | SqlQuery#range}
 
 ---
 
@@ -7348,7 +7378,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value SqlQuery#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value | SqlQuery#value}.
 
 ---
 
@@ -7364,7 +7394,7 @@ def put_datetime(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value SqlQuery#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value | SqlQuery#value}.
 
 ---
 
@@ -7383,7 +7413,7 @@ def put_datetime_range(
 
 range block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#range SqlQuery#range}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#range | SqlQuery#range}
 
 ---
 
@@ -7391,7 +7421,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value SqlQuery#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value | SqlQuery#value}.
 
 ---
 
@@ -7407,7 +7437,7 @@ def put_datetimesec(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value SqlQuery#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value | SqlQuery#value}.
 
 ---
 
@@ -7426,7 +7456,7 @@ def put_datetimesec_range(
 
 range block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#range SqlQuery#range}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#range | SqlQuery#range}
 
 ---
 
@@ -7434,7 +7464,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value SqlQuery#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value | SqlQuery#value}.
 
 ---
 
@@ -7453,7 +7483,7 @@ def put_enum(
 
 - *Type:* typing.List[str]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#options SqlQuery#options}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#options | SqlQuery#options}.
 
 ---
 
@@ -7463,7 +7493,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 multiple block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#multiple SqlQuery#multiple}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#multiple | SqlQuery#multiple}
 
 ---
 
@@ -7471,7 +7501,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value SqlQuery#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value | SqlQuery#value}.
 
 ---
 
@@ -7479,7 +7509,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* typing.List[str]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#values SqlQuery#values}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#values | SqlQuery#values}.
 
 ---
 
@@ -7495,7 +7525,7 @@ def put_number(
 
 - *Type:* typing.Union[int, float]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value SqlQuery#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value | SqlQuery#value}.
 
 ---
 
@@ -7514,7 +7544,7 @@ def put_query(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#query_id SqlQuery#query_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#query_id | SqlQuery#query_id}.
 
 ---
 
@@ -7524,7 +7554,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 multiple block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#multiple SqlQuery#multiple}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#multiple | SqlQuery#multiple}
 
 ---
 
@@ -7532,7 +7562,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value SqlQuery#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value | SqlQuery#value}.
 
 ---
 
@@ -7540,7 +7570,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* typing.List[str]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#values SqlQuery#values}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#values | SqlQuery#values}.
 
 ---
 
@@ -7556,7 +7586,7 @@ def put_text(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value SqlQuery#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#value | SqlQuery#value}.
 
 ---
 
@@ -7938,6 +7968,8 @@ internal_value: IResolvable | SqlQueryParameter
 
 ### SqlQueryParameterQueryMultipleOutputReference <a name="SqlQueryParameterQueryMultipleOutputReference" id="@cdktn/provider-databricks.sqlQuery.SqlQueryParameterQueryMultipleOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.sqlQuery.SqlQueryParameterQueryMultipleOutputReference.Initializer"></a>
 
 ```python
@@ -8292,6 +8324,8 @@ internal_value: SqlQueryParameterQueryMultiple
 
 ### SqlQueryParameterQueryOutputReference <a name="SqlQueryParameterQueryOutputReference" id="@cdktn/provider-databricks.sqlQuery.SqlQueryParameterQueryOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.sqlQuery.SqlQueryParameterQueryOutputReference.Initializer"></a>
 
 ```python
@@ -8536,7 +8570,7 @@ def put_multiple(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#separator SqlQuery#separator}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#separator | SqlQuery#separator}.
 
 ---
 
@@ -8544,7 +8578,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#prefix SqlQuery#prefix}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#prefix | SqlQuery#prefix}.
 
 ---
 
@@ -8552,7 +8586,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#suffix SqlQuery#suffix}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#suffix | SqlQuery#suffix}.
 
 ---
 
@@ -8709,6 +8743,8 @@ internal_value: SqlQueryParameterQuery
 
 
 ### SqlQueryParameterTextOutputReference <a name="SqlQueryParameterTextOutputReference" id="@cdktn/provider-databricks.sqlQuery.SqlQueryParameterTextOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.sqlQuery.SqlQueryParameterTextOutputReference.Initializer"></a>
 
@@ -9005,6 +9041,8 @@ internal_value: SqlQueryParameterText
 
 
 ### SqlQueryProviderConfigOutputReference <a name="SqlQueryProviderConfigOutputReference" id="@cdktn/provider-databricks.sqlQuery.SqlQueryProviderConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.sqlQuery.SqlQueryProviderConfigOutputReference.Initializer"></a>
 
@@ -9308,6 +9346,8 @@ internal_value: SqlQueryProviderConfig
 
 
 ### SqlQueryScheduleContinuousOutputReference <a name="SqlQueryScheduleContinuousOutputReference" id="@cdktn/provider-databricks.sqlQuery.SqlQueryScheduleContinuousOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.sqlQuery.SqlQueryScheduleContinuousOutputReference.Initializer"></a>
 
@@ -9633,6 +9673,8 @@ internal_value: SqlQueryScheduleContinuous
 
 
 ### SqlQueryScheduleDailyOutputReference <a name="SqlQueryScheduleDailyOutputReference" id="@cdktn/provider-databricks.sqlQuery.SqlQueryScheduleDailyOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.sqlQuery.SqlQueryScheduleDailyOutputReference.Initializer"></a>
 
@@ -9981,6 +10023,8 @@ internal_value: SqlQueryScheduleDaily
 
 ### SqlQueryScheduleOutputReference <a name="SqlQueryScheduleOutputReference" id="@cdktn/provider-databricks.sqlQuery.SqlQueryScheduleOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.sqlQuery.SqlQueryScheduleOutputReference.Initializer"></a>
 
 ```python
@@ -10226,7 +10270,7 @@ def put_continuous(
 
 - *Type:* typing.Union[int, float]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#interval_seconds SqlQuery#interval_seconds}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#interval_seconds | SqlQuery#interval_seconds}.
 
 ---
 
@@ -10234,7 +10278,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#until_date SqlQuery#until_date}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#until_date | SqlQuery#until_date}.
 
 ---
 
@@ -10252,7 +10296,7 @@ def put_daily(
 
 - *Type:* typing.Union[int, float]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#interval_days SqlQuery#interval_days}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#interval_days | SqlQuery#interval_days}.
 
 ---
 
@@ -10260,7 +10304,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#time_of_day SqlQuery#time_of_day}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#time_of_day | SqlQuery#time_of_day}.
 
 ---
 
@@ -10268,7 +10312,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#until_date SqlQuery#until_date}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#until_date | SqlQuery#until_date}.
 
 ---
 
@@ -10287,7 +10331,7 @@ def put_weekly(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#day_of_week SqlQuery#day_of_week}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#day_of_week | SqlQuery#day_of_week}.
 
 ---
 
@@ -10295,7 +10339,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* typing.Union[int, float]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#interval_weeks SqlQuery#interval_weeks}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#interval_weeks | SqlQuery#interval_weeks}.
 
 ---
 
@@ -10303,7 +10347,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#time_of_day SqlQuery#time_of_day}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#time_of_day | SqlQuery#time_of_day}.
 
 ---
 
@@ -10311,7 +10355,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#until_date SqlQuery#until_date}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sql_query#until_date | SqlQuery#until_date}.
 
 ---
 
@@ -10446,6 +10490,8 @@ internal_value: SqlQuerySchedule
 
 
 ### SqlQueryScheduleWeeklyOutputReference <a name="SqlQueryScheduleWeeklyOutputReference" id="@cdktn/provider-databricks.sqlQuery.SqlQueryScheduleWeeklyOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.sqlQuery.SqlQueryScheduleWeeklyOutputReference.Initializer"></a>
 

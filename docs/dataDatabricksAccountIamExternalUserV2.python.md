@@ -4,7 +4,9 @@
 
 ### DataDatabricksAccountIamExternalUserV2 <a name="DataDatabricksAccountIamExternalUserV2" id="@cdktn/provider-databricks.dataDatabricksAccountIamExternalUserV2.DataDatabricksAccountIamExternalUserV2"></a>
 
-Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_external_user_v2 databricks_account_iam_external_user_v2}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_external_user_v2 | databricks_account_iam_external_user_v2}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.dataDatabricksAccountIamExternalUserV2.DataDatabricksAccountIamExternalUserV2.Initializer"></a>
 
@@ -36,7 +38,7 @@ dataDatabricksAccountIamExternalUserV2.DataDatabricksAccountIamExternalUserV2(
 | <code><a href="#@cdktn/provider-databricks.dataDatabricksAccountIamExternalUserV2.DataDatabricksAccountIamExternalUserV2.Initializer.parameter.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.dataDatabricksAccountIamExternalUserV2.DataDatabricksAccountIamExternalUserV2.Initializer.parameter.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.dataDatabricksAccountIamExternalUserV2.DataDatabricksAccountIamExternalUserV2.Initializer.parameter.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-databricks.dataDatabricksAccountIamExternalUserV2.DataDatabricksAccountIamExternalUserV2.Initializer.parameter.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_external_user_v2#name DataDatabricksAccountIamExternalUserV2#name}. |
+| <code><a href="#@cdktn/provider-databricks.dataDatabricksAccountIamExternalUserV2.DataDatabricksAccountIamExternalUserV2.Initializer.parameter.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_external_user_v2#name \| DataDatabricksAccountIamExternalUserV2#name}. |
 
 ---
 
@@ -104,7 +106,7 @@ Must be unique amongst siblings in the same scope
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_external_user_v2#name DataDatabricksAccountIamExternalUserV2#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_external_user_v2#name | DataDatabricksAccountIamExternalUserV2#name}.
 
 ---
 
@@ -526,7 +528,7 @@ The construct id used in the generated config for the DataDatabricksAccountIamEx
 
 The id of the existing DataDatabricksAccountIamExternalUserV2 that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_external_user_v2#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_external_user_v2#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -828,7 +830,7 @@ dataDatabricksAccountIamExternalUserV2.DataDatabricksAccountIamExternalUserV2Con
 | <code><a href="#@cdktn/provider-databricks.dataDatabricksAccountIamExternalUserV2.DataDatabricksAccountIamExternalUserV2Config.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.dataDatabricksAccountIamExternalUserV2.DataDatabricksAccountIamExternalUserV2Config.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.dataDatabricksAccountIamExternalUserV2.DataDatabricksAccountIamExternalUserV2Config.property.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-databricks.dataDatabricksAccountIamExternalUserV2.DataDatabricksAccountIamExternalUserV2Config.property.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_external_user_v2#name DataDatabricksAccountIamExternalUserV2#name}. |
+| <code><a href="#@cdktn/provider-databricks.dataDatabricksAccountIamExternalUserV2.DataDatabricksAccountIamExternalUserV2Config.property.name">name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_external_user_v2#name \| DataDatabricksAccountIamExternalUserV2#name}. |
 
 ---
 
@@ -910,7 +912,7 @@ name: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_external_user_v2#name DataDatabricksAccountIamExternalUserV2#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_external_user_v2#name | DataDatabricksAccountIamExternalUserV2#name}.
 
 ---
 
@@ -928,6 +930,8 @@ dataDatabricksAccountIamExternalUserV2.DataDatabricksAccountIamExternalUserV2Ful
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataDatabricksAccountIamExternalUserV2FullNameOutputReference <a name="DataDatabricksAccountIamExternalUserV2FullNameOutputReference" id="@cdktn/provider-databricks.dataDatabricksAccountIamExternalUserV2.DataDatabricksAccountIamExternalUserV2FullNameOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.dataDatabricksAccountIamExternalUserV2.DataDatabricksAccountIamExternalUserV2FullNameOutputReference.Initializer"></a>
 
