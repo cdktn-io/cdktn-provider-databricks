@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/knowledge_pages
+// https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/knowledge_pages
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,21 +13,21 @@ import * as cdktn from 'cdktn';
 
 export interface DataDatabricksKnowledgePagesConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/knowledge_pages#filter DataDatabricksKnowledgePages#filter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/knowledge_pages#filter DataDatabricksKnowledgePages#filter}
   */
   readonly filter?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/knowledge_pages#page_size DataDatabricksKnowledgePages#page_size}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/knowledge_pages#page_size DataDatabricksKnowledgePages#page_size}
   */
   readonly pageSize?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/knowledge_pages#provider_config DataDatabricksKnowledgePages#provider_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/knowledge_pages#provider_config DataDatabricksKnowledgePages#provider_config}
   */
   readonly providerConfig?: DataDatabricksKnowledgePagesProviderConfig;
 }
 export interface DataDatabricksKnowledgePagesPagesProviderConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/knowledge_pages#workspace_id DataDatabricksKnowledgePages#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/knowledge_pages#workspace_id DataDatabricksKnowledgePages#workspace_id}
   */
   readonly workspaceId?: string;
 }
@@ -121,11 +121,11 @@ export class DataDatabricksKnowledgePagesPagesProviderConfigOutputReference exte
 }
 export interface DataDatabricksKnowledgePagesPages {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/knowledge_pages#name DataDatabricksKnowledgePages#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/knowledge_pages#name DataDatabricksKnowledgePages#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/knowledge_pages#provider_config DataDatabricksKnowledgePages#provider_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/knowledge_pages#provider_config DataDatabricksKnowledgePages#provider_config}
   */
   readonly providerConfig?: DataDatabricksKnowledgePagesPagesProviderConfig;
 }
@@ -302,7 +302,7 @@ export class DataDatabricksKnowledgePagesPagesList extends cdktn.ComplexList {
 }
 export interface DataDatabricksKnowledgePagesProviderConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/knowledge_pages#workspace_id DataDatabricksKnowledgePages#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/knowledge_pages#workspace_id DataDatabricksKnowledgePages#workspace_id}
   */
   readonly workspaceId?: string;
 }
@@ -396,7 +396,7 @@ export class DataDatabricksKnowledgePagesProviderConfigOutputReference extends c
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/knowledge_pages databricks_knowledge_pages}
+* Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/knowledge_pages databricks_knowledge_pages}
 */
 export class DataDatabricksKnowledgePages extends cdktn.TerraformDataSource {
 
@@ -412,7 +412,7 @@ export class DataDatabricksKnowledgePages extends cdktn.TerraformDataSource {
   * Generates CDKTN code for importing a DataDatabricksKnowledgePages resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataDatabricksKnowledgePages to import
-  * @param importFromId The id of the existing DataDatabricksKnowledgePages that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/knowledge_pages#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataDatabricksKnowledgePages that should be imported. Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/knowledge_pages#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataDatabricksKnowledgePages to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -424,7 +424,7 @@ export class DataDatabricksKnowledgePages extends cdktn.TerraformDataSource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/knowledge_pages databricks_knowledge_pages} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/knowledge_pages databricks_knowledge_pages} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -435,7 +435,7 @@ export class DataDatabricksKnowledgePages extends cdktn.TerraformDataSource {
       terraformResourceType: 'databricks_knowledge_pages',
       terraformGeneratorMetadata: {
         providerName: 'databricks',
-        providerVersion: '1.149.0',
+        providerVersion: '1.150.0',
         providerVersionConstraint: '~> 1.0'
       },
       provider: config.provider,
