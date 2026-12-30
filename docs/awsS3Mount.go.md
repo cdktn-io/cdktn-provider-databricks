@@ -6,7 +6,7 @@
 
 - *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
 
-Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/aws_s3_mount | databricks_aws_s3_mount}.
+Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/aws_s3_mount | databricks_aws_s3_mount}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.awsS3Mount.AwsS3Mount.Initializer"></a>
 
@@ -547,7 +547,7 @@ The construct id used in the generated config for the AwsS3Mount to import.
 
 The id of the existing AwsS3Mount that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/aws_s3_mount#import | import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/aws_s3_mount#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -897,11 +897,11 @@ import "github.com/cdktn-io/cdktn-provider-databricks-go/databricks/v19/awss3mou
 | <code><a href="#@cdktn/provider-databricks.awsS3Mount.AwsS3MountConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.awsS3Mount.AwsS3MountConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.awsS3Mount.AwsS3MountConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-databricks.awsS3Mount.AwsS3MountConfig.property.mountName">MountName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/aws_s3_mount#mount_name \| AwsS3Mount#mount_name}. |
-| <code><a href="#@cdktn/provider-databricks.awsS3Mount.AwsS3MountConfig.property.s3BucketName">S3BucketName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/aws_s3_mount#s3_bucket_name \| AwsS3Mount#s3_bucket_name}. |
-| <code><a href="#@cdktn/provider-databricks.awsS3Mount.AwsS3MountConfig.property.clusterId">ClusterId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/aws_s3_mount#cluster_id \| AwsS3Mount#cluster_id}. |
-| <code><a href="#@cdktn/provider-databricks.awsS3Mount.AwsS3MountConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/aws_s3_mount#id \| AwsS3Mount#id}. |
-| <code><a href="#@cdktn/provider-databricks.awsS3Mount.AwsS3MountConfig.property.instanceProfile">InstanceProfile</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/aws_s3_mount#instance_profile \| AwsS3Mount#instance_profile}. |
+| <code><a href="#@cdktn/provider-databricks.awsS3Mount.AwsS3MountConfig.property.mountName">MountName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/aws_s3_mount#mount_name \| AwsS3Mount#mount_name}. |
+| <code><a href="#@cdktn/provider-databricks.awsS3Mount.AwsS3MountConfig.property.s3BucketName">S3BucketName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/aws_s3_mount#s3_bucket_name \| AwsS3Mount#s3_bucket_name}. |
+| <code><a href="#@cdktn/provider-databricks.awsS3Mount.AwsS3MountConfig.property.clusterId">ClusterId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/aws_s3_mount#cluster_id \| AwsS3Mount#cluster_id}. |
+| <code><a href="#@cdktn/provider-databricks.awsS3Mount.AwsS3MountConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/aws_s3_mount#id \| AwsS3Mount#id}. |
+| <code><a href="#@cdktn/provider-databricks.awsS3Mount.AwsS3MountConfig.property.instanceProfile">InstanceProfile</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/aws_s3_mount#instance_profile \| AwsS3Mount#instance_profile}. |
 
 ---
 
@@ -983,7 +983,7 @@ MountName *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/aws_s3_mount#mount_name | AwsS3Mount#mount_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/aws_s3_mount#mount_name | AwsS3Mount#mount_name}.
 
 ---
 
@@ -995,7 +995,7 @@ S3BucketName *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/aws_s3_mount#s3_bucket_name | AwsS3Mount#s3_bucket_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/aws_s3_mount#s3_bucket_name | AwsS3Mount#s3_bucket_name}.
 
 ---
 
@@ -1007,7 +1007,7 @@ ClusterId *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/aws_s3_mount#cluster_id | AwsS3Mount#cluster_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/aws_s3_mount#cluster_id | AwsS3Mount#cluster_id}.
 
 ---
 
@@ -1019,7 +1019,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/aws_s3_mount#id | AwsS3Mount#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/aws_s3_mount#id | AwsS3Mount#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1034,7 +1034,7 @@ InstanceProfile *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/aws_s3_mount#instance_profile | AwsS3Mount#instance_profile}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/aws_s3_mount#instance_profile | AwsS3Mount#instance_profile}.
 
 ---
 

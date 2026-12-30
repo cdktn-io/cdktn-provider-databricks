@@ -6,7 +6,7 @@
 
 - *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
 
-Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/knowledge_page | databricks_knowledge_page}.
+Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/knowledge_page | databricks_knowledge_page}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.knowledgePage.KnowledgePage.Initializer"></a>
 
@@ -595,7 +595,7 @@ The construct id used in the generated config for the KnowledgePage to import.
 
 The id of the existing KnowledgePage that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/knowledge_page#import | import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/knowledge_page#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1036,14 +1036,14 @@ new KnowledgePageConfig {
 | <code><a href="#@cdktn/provider-databricks.knowledgePage.KnowledgePageConfig.property.lifecycle">Lifecycle</a></code> | <code>Io.Cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.knowledgePage.KnowledgePageConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.knowledgePage.KnowledgePageConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-databricks.knowledgePage.KnowledgePageConfig.property.body">Body</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/knowledge_page#body \| KnowledgePage#body}. |
-| <code><a href="#@cdktn/provider-databricks.knowledgePage.KnowledgePageConfig.property.description">Description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/knowledge_page#description \| KnowledgePage#description}. |
-| <code><a href="#@cdktn/provider-databricks.knowledgePage.KnowledgePageConfig.property.displayName">DisplayName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/knowledge_page#display_name \| KnowledgePage#display_name}. |
-| <code><a href="#@cdktn/provider-databricks.knowledgePage.KnowledgePageConfig.property.domain">Domain</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/knowledge_page#domain \| KnowledgePage#domain}. |
-| <code><a href="#@cdktn/provider-databricks.knowledgePage.KnowledgePageConfig.property.ownerIds">OwnerIds</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/knowledge_page#owner_ids \| KnowledgePage#owner_ids}. |
-| <code><a href="#@cdktn/provider-databricks.knowledgePage.KnowledgePageConfig.property.providerConfig">ProviderConfig</a></code> | <code><a href="#@cdktn/provider-databricks.knowledgePage.KnowledgePageProviderConfig">KnowledgePageProviderConfig</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/knowledge_page#provider_config \| KnowledgePage#provider_config}. |
-| <code><a href="#@cdktn/provider-databricks.knowledgePage.KnowledgePageConfig.property.state">State</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/knowledge_page#state \| KnowledgePage#state}. |
-| <code><a href="#@cdktn/provider-databricks.knowledgePage.KnowledgePageConfig.property.synonyms">Synonyms</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/knowledge_page#synonyms \| KnowledgePage#synonyms}. |
+| <code><a href="#@cdktn/provider-databricks.knowledgePage.KnowledgePageConfig.property.body">Body</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/knowledge_page#body \| KnowledgePage#body}. |
+| <code><a href="#@cdktn/provider-databricks.knowledgePage.KnowledgePageConfig.property.description">Description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/knowledge_page#description \| KnowledgePage#description}. |
+| <code><a href="#@cdktn/provider-databricks.knowledgePage.KnowledgePageConfig.property.displayName">DisplayName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/knowledge_page#display_name \| KnowledgePage#display_name}. |
+| <code><a href="#@cdktn/provider-databricks.knowledgePage.KnowledgePageConfig.property.domain">Domain</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/knowledge_page#domain \| KnowledgePage#domain}. |
+| <code><a href="#@cdktn/provider-databricks.knowledgePage.KnowledgePageConfig.property.ownerIds">OwnerIds</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/knowledge_page#owner_ids \| KnowledgePage#owner_ids}. |
+| <code><a href="#@cdktn/provider-databricks.knowledgePage.KnowledgePageConfig.property.providerConfig">ProviderConfig</a></code> | <code><a href="#@cdktn/provider-databricks.knowledgePage.KnowledgePageProviderConfig">KnowledgePageProviderConfig</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/knowledge_page#provider_config \| KnowledgePage#provider_config}. |
+| <code><a href="#@cdktn/provider-databricks.knowledgePage.KnowledgePageConfig.property.state">State</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/knowledge_page#state \| KnowledgePage#state}. |
+| <code><a href="#@cdktn/provider-databricks.knowledgePage.KnowledgePageConfig.property.synonyms">Synonyms</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/knowledge_page#synonyms \| KnowledgePage#synonyms}. |
 
 ---
 
@@ -1125,7 +1125,7 @@ public string Body { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/knowledge_page#body | KnowledgePage#body}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/knowledge_page#body | KnowledgePage#body}.
 
 ---
 
@@ -1137,7 +1137,7 @@ public string Description { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/knowledge_page#description | KnowledgePage#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/knowledge_page#description | KnowledgePage#description}.
 
 ---
 
@@ -1149,7 +1149,7 @@ public string DisplayName { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/knowledge_page#display_name | KnowledgePage#display_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/knowledge_page#display_name | KnowledgePage#display_name}.
 
 ---
 
@@ -1161,7 +1161,7 @@ public string Domain { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/knowledge_page#domain | KnowledgePage#domain}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/knowledge_page#domain | KnowledgePage#domain}.
 
 ---
 
@@ -1173,7 +1173,7 @@ public string[] OwnerIds { get; set; }
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/knowledge_page#owner_ids | KnowledgePage#owner_ids}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/knowledge_page#owner_ids | KnowledgePage#owner_ids}.
 
 ---
 
@@ -1185,7 +1185,7 @@ public KnowledgePageProviderConfig ProviderConfig { get; set; }
 
 - *Type:* <a href="#@cdktn/provider-databricks.knowledgePage.KnowledgePageProviderConfig">KnowledgePageProviderConfig</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/knowledge_page#provider_config | KnowledgePage#provider_config}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/knowledge_page#provider_config | KnowledgePage#provider_config}.
 
 ---
 
@@ -1197,7 +1197,7 @@ public string State { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/knowledge_page#state | KnowledgePage#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/knowledge_page#state | KnowledgePage#state}.
 
 ---
 
@@ -1209,7 +1209,7 @@ public string[] Synonyms { get; set; }
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/knowledge_page#synonyms | KnowledgePage#synonyms}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/knowledge_page#synonyms | KnowledgePage#synonyms}.
 
 ---
 
@@ -1229,7 +1229,7 @@ new KnowledgePageProviderConfig {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.knowledgePage.KnowledgePageProviderConfig.property.workspaceId">WorkspaceId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/knowledge_page#workspace_id \| KnowledgePage#workspace_id}. |
+| <code><a href="#@cdktn/provider-databricks.knowledgePage.KnowledgePageProviderConfig.property.workspaceId">WorkspaceId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/knowledge_page#workspace_id \| KnowledgePage#workspace_id}. |
 
 ---
 
@@ -1241,7 +1241,7 @@ public string WorkspaceId { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/knowledge_page#workspace_id | KnowledgePage#workspace_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/knowledge_page#workspace_id | KnowledgePage#workspace_id}.
 
 ---
 

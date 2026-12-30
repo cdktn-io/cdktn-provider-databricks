@@ -6,7 +6,7 @@
 
 - *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
 
-Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/default_namespace_setting | databricks_default_namespace_setting}.
+Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/default_namespace_setting | databricks_default_namespace_setting}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.defaultNamespaceSetting.DefaultNamespaceSetting.Initializer"></a>
 
@@ -580,7 +580,7 @@ The construct id used in the generated config for the DefaultNamespaceSetting to
 
 The id of the existing DefaultNamespaceSetting that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/default_namespace_setting#import | import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/default_namespace_setting#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -907,10 +907,10 @@ const defaultNamespaceSettingConfig: defaultNamespaceSetting.DefaultNamespaceSet
 | <code><a href="#@cdktn/provider-databricks.defaultNamespaceSetting.DefaultNamespaceSettingConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.defaultNamespaceSetting.DefaultNamespaceSettingConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.defaultNamespaceSetting.DefaultNamespaceSettingConfig.property.namespace">namespace</a></code> | <code><a href="#@cdktn/provider-databricks.defaultNamespaceSetting.DefaultNamespaceSettingNamespace">DefaultNamespaceSettingNamespace</a></code> | namespace block. |
-| <code><a href="#@cdktn/provider-databricks.defaultNamespaceSetting.DefaultNamespaceSettingConfig.property.etag">etag</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/default_namespace_setting#etag \| DefaultNamespaceSetting#etag}. |
-| <code><a href="#@cdktn/provider-databricks.defaultNamespaceSetting.DefaultNamespaceSettingConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/default_namespace_setting#id \| DefaultNamespaceSetting#id}. |
+| <code><a href="#@cdktn/provider-databricks.defaultNamespaceSetting.DefaultNamespaceSettingConfig.property.etag">etag</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/default_namespace_setting#etag \| DefaultNamespaceSetting#etag}. |
+| <code><a href="#@cdktn/provider-databricks.defaultNamespaceSetting.DefaultNamespaceSettingConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/default_namespace_setting#id \| DefaultNamespaceSetting#id}. |
 | <code><a href="#@cdktn/provider-databricks.defaultNamespaceSetting.DefaultNamespaceSettingConfig.property.providerConfig">providerConfig</a></code> | <code><a href="#@cdktn/provider-databricks.defaultNamespaceSetting.DefaultNamespaceSettingProviderConfig">DefaultNamespaceSettingProviderConfig</a></code> | provider_config block. |
-| <code><a href="#@cdktn/provider-databricks.defaultNamespaceSetting.DefaultNamespaceSettingConfig.property.settingName">settingName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/default_namespace_setting#setting_name \| DefaultNamespaceSetting#setting_name}. |
+| <code><a href="#@cdktn/provider-databricks.defaultNamespaceSetting.DefaultNamespaceSettingConfig.property.settingName">settingName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/default_namespace_setting#setting_name \| DefaultNamespaceSetting#setting_name}. |
 
 ---
 
@@ -994,7 +994,7 @@ public readonly namespace: DefaultNamespaceSettingNamespace;
 
 namespace block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/default_namespace_setting#namespace | DefaultNamespaceSetting#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/default_namespace_setting#namespace | DefaultNamespaceSetting#namespace}
 
 ---
 
@@ -1006,7 +1006,7 @@ public readonly etag: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/default_namespace_setting#etag | DefaultNamespaceSetting#etag}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/default_namespace_setting#etag | DefaultNamespaceSetting#etag}.
 
 ---
 
@@ -1018,7 +1018,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/default_namespace_setting#id | DefaultNamespaceSetting#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/default_namespace_setting#id | DefaultNamespaceSetting#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1035,7 +1035,7 @@ public readonly providerConfig: DefaultNamespaceSettingProviderConfig;
 
 provider_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/default_namespace_setting#provider_config | DefaultNamespaceSetting#provider_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/default_namespace_setting#provider_config | DefaultNamespaceSetting#provider_config}
 
 ---
 
@@ -1047,7 +1047,7 @@ public readonly settingName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/default_namespace_setting#setting_name | DefaultNamespaceSetting#setting_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/default_namespace_setting#setting_name | DefaultNamespaceSetting#setting_name}.
 
 ---
 
@@ -1065,7 +1065,7 @@ const defaultNamespaceSettingNamespace: defaultNamespaceSetting.DefaultNamespace
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.defaultNamespaceSetting.DefaultNamespaceSettingNamespace.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/default_namespace_setting#value \| DefaultNamespaceSetting#value}. |
+| <code><a href="#@cdktn/provider-databricks.defaultNamespaceSetting.DefaultNamespaceSettingNamespace.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/default_namespace_setting#value \| DefaultNamespaceSetting#value}. |
 
 ---
 
@@ -1077,7 +1077,7 @@ public readonly value: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/default_namespace_setting#value | DefaultNamespaceSetting#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/default_namespace_setting#value | DefaultNamespaceSetting#value}.
 
 ---
 
@@ -1095,7 +1095,7 @@ const defaultNamespaceSettingProviderConfig: defaultNamespaceSetting.DefaultName
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.defaultNamespaceSetting.DefaultNamespaceSettingProviderConfig.property.workspaceId">workspaceId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/default_namespace_setting#workspace_id \| DefaultNamespaceSetting#workspace_id}. |
+| <code><a href="#@cdktn/provider-databricks.defaultNamespaceSetting.DefaultNamespaceSettingProviderConfig.property.workspaceId">workspaceId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/default_namespace_setting#workspace_id \| DefaultNamespaceSetting#workspace_id}. |
 
 ---
 
@@ -1107,7 +1107,7 @@ public readonly workspaceId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/default_namespace_setting#workspace_id | DefaultNamespaceSetting#workspace_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/default_namespace_setting#workspace_id | DefaultNamespaceSetting#workspace_id}.
 
 ---
 

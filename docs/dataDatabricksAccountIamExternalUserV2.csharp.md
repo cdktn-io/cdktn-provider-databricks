@@ -6,7 +6,7 @@
 
 - *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
 
-Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_external_user_v2 | databricks_account_iam_external_user_v2}.
+Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/account_iam_external_user_v2 | databricks_account_iam_external_user_v2}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.dataDatabricksAccountIamExternalUserV2.DataDatabricksAccountIamExternalUserV2.Initializer"></a>
 
@@ -424,7 +424,7 @@ The construct id used in the generated config for the DataDatabricksAccountIamEx
 
 The id of the existing DataDatabricksAccountIamExternalUserV2 that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_external_user_v2#import | import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/account_iam_external_user_v2#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -726,7 +726,7 @@ new DataDatabricksAccountIamExternalUserV2Config {
 | <code><a href="#@cdktn/provider-databricks.dataDatabricksAccountIamExternalUserV2.DataDatabricksAccountIamExternalUserV2Config.property.lifecycle">Lifecycle</a></code> | <code>Io.Cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.dataDatabricksAccountIamExternalUserV2.DataDatabricksAccountIamExternalUserV2Config.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.dataDatabricksAccountIamExternalUserV2.DataDatabricksAccountIamExternalUserV2Config.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-databricks.dataDatabricksAccountIamExternalUserV2.DataDatabricksAccountIamExternalUserV2Config.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_external_user_v2#name \| DataDatabricksAccountIamExternalUserV2#name}. |
+| <code><a href="#@cdktn/provider-databricks.dataDatabricksAccountIamExternalUserV2.DataDatabricksAccountIamExternalUserV2Config.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/account_iam_external_user_v2#name \| DataDatabricksAccountIamExternalUserV2#name}. |
 
 ---
 
@@ -808,7 +808,7 @@ public string Name { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_external_user_v2#name | DataDatabricksAccountIamExternalUserV2#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/account_iam_external_user_v2#name | DataDatabricksAccountIamExternalUserV2#name}.
 
 ---
 
