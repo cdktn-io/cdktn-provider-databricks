@@ -6,7 +6,7 @@
 
 - *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
 
-Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_builtin_parser_version | databricks_lakewatch_builtin_parser_version}.
+Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/lakewatch_builtin_parser_version | databricks_lakewatch_builtin_parser_version}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.dataDatabricksLakewatchBuiltinParserVersion.DataDatabricksLakewatchBuiltinParserVersion.Initializer"></a>
 
@@ -37,8 +37,8 @@ DataDatabricksLakewatchBuiltinParserVersion.Builder.create(Construct scope, java
 | <code><a href="#@cdktn/provider-databricks.dataDatabricksLakewatchBuiltinParserVersion.DataDatabricksLakewatchBuiltinParserVersion.Initializer.parameter.lifecycle">lifecycle</a></code> | <code>io.cdktn.cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.dataDatabricksLakewatchBuiltinParserVersion.DataDatabricksLakewatchBuiltinParserVersion.Initializer.parameter.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.dataDatabricksLakewatchBuiltinParserVersion.DataDatabricksLakewatchBuiltinParserVersion.Initializer.parameter.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
-| <code><a href="#@cdktn/provider-databricks.dataDatabricksLakewatchBuiltinParserVersion.DataDatabricksLakewatchBuiltinParserVersion.Initializer.parameter.name">name</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_builtin_parser_version#name \| DataDatabricksLakewatchBuiltinParserVersion#name}. |
-| <code><a href="#@cdktn/provider-databricks.dataDatabricksLakewatchBuiltinParserVersion.DataDatabricksLakewatchBuiltinParserVersion.Initializer.parameter.providerConfig">providerConfig</a></code> | <code><a href="#@cdktn/provider-databricks.dataDatabricksLakewatchBuiltinParserVersion.DataDatabricksLakewatchBuiltinParserVersionProviderConfig">DataDatabricksLakewatchBuiltinParserVersionProviderConfig</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_builtin_parser_version#provider_config \| DataDatabricksLakewatchBuiltinParserVersion#provider_config}. |
+| <code><a href="#@cdktn/provider-databricks.dataDatabricksLakewatchBuiltinParserVersion.DataDatabricksLakewatchBuiltinParserVersion.Initializer.parameter.name">name</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/lakewatch_builtin_parser_version#name \| DataDatabricksLakewatchBuiltinParserVersion#name}. |
+| <code><a href="#@cdktn/provider-databricks.dataDatabricksLakewatchBuiltinParserVersion.DataDatabricksLakewatchBuiltinParserVersion.Initializer.parameter.providerConfig">providerConfig</a></code> | <code><a href="#@cdktn/provider-databricks.dataDatabricksLakewatchBuiltinParserVersion.DataDatabricksLakewatchBuiltinParserVersionProviderConfig">DataDatabricksLakewatchBuiltinParserVersionProviderConfig</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/lakewatch_builtin_parser_version#provider_config \| DataDatabricksLakewatchBuiltinParserVersion#provider_config}. |
 
 ---
 
@@ -106,7 +106,7 @@ Must be unique amongst siblings in the same scope
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_builtin_parser_version#name | DataDatabricksLakewatchBuiltinParserVersion#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/lakewatch_builtin_parser_version#name | DataDatabricksLakewatchBuiltinParserVersion#name}.
 
 ---
 
@@ -114,7 +114,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* <a href="#@cdktn/provider-databricks.dataDatabricksLakewatchBuiltinParserVersion.DataDatabricksLakewatchBuiltinParserVersionProviderConfig">DataDatabricksLakewatchBuiltinParserVersionProviderConfig</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_builtin_parser_version#provider_config | DataDatabricksLakewatchBuiltinParserVersion#provider_config}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/lakewatch_builtin_parser_version#provider_config | DataDatabricksLakewatchBuiltinParserVersion#provider_config}.
 
 ---
 
@@ -514,7 +514,7 @@ The construct id used in the generated config for the DataDatabricksLakewatchBui
 
 The id of the existing DataDatabricksLakewatchBuiltinParserVersion that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_builtin_parser_version#import | import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/lakewatch_builtin_parser_version#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -817,8 +817,8 @@ DataDatabricksLakewatchBuiltinParserVersionConfig.builder()
 | <code><a href="#@cdktn/provider-databricks.dataDatabricksLakewatchBuiltinParserVersion.DataDatabricksLakewatchBuiltinParserVersionConfig.property.lifecycle">lifecycle</a></code> | <code>io.cdktn.cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.dataDatabricksLakewatchBuiltinParserVersion.DataDatabricksLakewatchBuiltinParserVersionConfig.property.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.dataDatabricksLakewatchBuiltinParserVersion.DataDatabricksLakewatchBuiltinParserVersionConfig.property.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
-| <code><a href="#@cdktn/provider-databricks.dataDatabricksLakewatchBuiltinParserVersion.DataDatabricksLakewatchBuiltinParserVersionConfig.property.name">name</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_builtin_parser_version#name \| DataDatabricksLakewatchBuiltinParserVersion#name}. |
-| <code><a href="#@cdktn/provider-databricks.dataDatabricksLakewatchBuiltinParserVersion.DataDatabricksLakewatchBuiltinParserVersionConfig.property.providerConfig">providerConfig</a></code> | <code><a href="#@cdktn/provider-databricks.dataDatabricksLakewatchBuiltinParserVersion.DataDatabricksLakewatchBuiltinParserVersionProviderConfig">DataDatabricksLakewatchBuiltinParserVersionProviderConfig</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_builtin_parser_version#provider_config \| DataDatabricksLakewatchBuiltinParserVersion#provider_config}. |
+| <code><a href="#@cdktn/provider-databricks.dataDatabricksLakewatchBuiltinParserVersion.DataDatabricksLakewatchBuiltinParserVersionConfig.property.name">name</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/lakewatch_builtin_parser_version#name \| DataDatabricksLakewatchBuiltinParserVersion#name}. |
+| <code><a href="#@cdktn/provider-databricks.dataDatabricksLakewatchBuiltinParserVersion.DataDatabricksLakewatchBuiltinParserVersionConfig.property.providerConfig">providerConfig</a></code> | <code><a href="#@cdktn/provider-databricks.dataDatabricksLakewatchBuiltinParserVersion.DataDatabricksLakewatchBuiltinParserVersionProviderConfig">DataDatabricksLakewatchBuiltinParserVersionProviderConfig</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/lakewatch_builtin_parser_version#provider_config \| DataDatabricksLakewatchBuiltinParserVersion#provider_config}. |
 
 ---
 
@@ -900,7 +900,7 @@ public java.lang.String getName();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_builtin_parser_version#name | DataDatabricksLakewatchBuiltinParserVersion#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/lakewatch_builtin_parser_version#name | DataDatabricksLakewatchBuiltinParserVersion#name}.
 
 ---
 
@@ -912,7 +912,7 @@ public DataDatabricksLakewatchBuiltinParserVersionProviderConfig getProviderConf
 
 - *Type:* <a href="#@cdktn/provider-databricks.dataDatabricksLakewatchBuiltinParserVersion.DataDatabricksLakewatchBuiltinParserVersionProviderConfig">DataDatabricksLakewatchBuiltinParserVersionProviderConfig</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_builtin_parser_version#provider_config | DataDatabricksLakewatchBuiltinParserVersion#provider_config}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/lakewatch_builtin_parser_version#provider_config | DataDatabricksLakewatchBuiltinParserVersion#provider_config}.
 
 ---
 
@@ -932,7 +932,7 @@ DataDatabricksLakewatchBuiltinParserVersionProviderConfig.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.dataDatabricksLakewatchBuiltinParserVersion.DataDatabricksLakewatchBuiltinParserVersionProviderConfig.property.workspaceId">workspaceId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_builtin_parser_version#workspace_id \| DataDatabricksLakewatchBuiltinParserVersion#workspace_id}. |
+| <code><a href="#@cdktn/provider-databricks.dataDatabricksLakewatchBuiltinParserVersion.DataDatabricksLakewatchBuiltinParserVersionProviderConfig.property.workspaceId">workspaceId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/lakewatch_builtin_parser_version#workspace_id \| DataDatabricksLakewatchBuiltinParserVersion#workspace_id}. |
 
 ---
 
@@ -944,7 +944,7 @@ public java.lang.String getWorkspaceId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_builtin_parser_version#workspace_id | DataDatabricksLakewatchBuiltinParserVersion#workspace_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/lakewatch_builtin_parser_version#workspace_id | DataDatabricksLakewatchBuiltinParserVersion#workspace_id}.
 
 ---
 
@@ -965,8 +965,8 @@ DataDatabricksLakewatchBuiltinParserVersionTags.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.dataDatabricksLakewatchBuiltinParserVersion.DataDatabricksLakewatchBuiltinParserVersionTags.property.key">key</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_builtin_parser_version#key \| DataDatabricksLakewatchBuiltinParserVersion#key}. |
-| <code><a href="#@cdktn/provider-databricks.dataDatabricksLakewatchBuiltinParserVersion.DataDatabricksLakewatchBuiltinParserVersionTags.property.value">value</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_builtin_parser_version#value \| DataDatabricksLakewatchBuiltinParserVersion#value}. |
+| <code><a href="#@cdktn/provider-databricks.dataDatabricksLakewatchBuiltinParserVersion.DataDatabricksLakewatchBuiltinParserVersionTags.property.key">key</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/lakewatch_builtin_parser_version#key \| DataDatabricksLakewatchBuiltinParserVersion#key}. |
+| <code><a href="#@cdktn/provider-databricks.dataDatabricksLakewatchBuiltinParserVersion.DataDatabricksLakewatchBuiltinParserVersionTags.property.value">value</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/lakewatch_builtin_parser_version#value \| DataDatabricksLakewatchBuiltinParserVersion#value}. |
 
 ---
 
@@ -978,7 +978,7 @@ public java.lang.String getKey();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_builtin_parser_version#key | DataDatabricksLakewatchBuiltinParserVersion#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/lakewatch_builtin_parser_version#key | DataDatabricksLakewatchBuiltinParserVersion#key}.
 
 ---
 
@@ -990,7 +990,7 @@ public java.lang.String getValue();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_builtin_parser_version#value | DataDatabricksLakewatchBuiltinParserVersion#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/lakewatch_builtin_parser_version#value | DataDatabricksLakewatchBuiltinParserVersion#value}.
 
 ---
 

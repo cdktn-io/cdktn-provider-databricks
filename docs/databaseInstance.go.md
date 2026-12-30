@@ -6,7 +6,7 @@
 
 - *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
 
-Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance | databricks_database_instance}.
+Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance | databricks_database_instance}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.databaseInstance.DatabaseInstance.Initializer"></a>
 
@@ -642,7 +642,7 @@ The construct id used in the generated config for the DatabaseInstance to import
 
 The id of the existing DatabaseInstance that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#import | import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1295,9 +1295,9 @@ import "github.com/cdktn-io/cdktn-provider-databricks-go/databricks/v19/database
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceChildInstanceRefs.property.branchTime">BranchTime</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#branch_time \| DatabaseInstance#branch_time}. |
-| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceChildInstanceRefs.property.lsn">Lsn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#lsn \| DatabaseInstance#lsn}. |
-| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceChildInstanceRefs.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#name \| DatabaseInstance#name}. |
+| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceChildInstanceRefs.property.branchTime">BranchTime</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#branch_time \| DatabaseInstance#branch_time}. |
+| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceChildInstanceRefs.property.lsn">Lsn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#lsn \| DatabaseInstance#lsn}. |
+| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceChildInstanceRefs.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#name \| DatabaseInstance#name}. |
 
 ---
 
@@ -1309,7 +1309,7 @@ BranchTime *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#branch_time | DatabaseInstance#branch_time}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#branch_time | DatabaseInstance#branch_time}.
 
 ---
 
@@ -1321,7 +1321,7 @@ Lsn *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#lsn | DatabaseInstance#lsn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#lsn | DatabaseInstance#lsn}.
 
 ---
 
@@ -1333,7 +1333,7 @@ Name *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#name | DatabaseInstance#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#name | DatabaseInstance#name}.
 
 ---
 
@@ -1378,18 +1378,18 @@ import "github.com/cdktn-io/cdktn-provider-databricks-go/databricks/v19/database
 | <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceConfig.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#name \| DatabaseInstance#name}. |
-| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceConfig.property.capacity">Capacity</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#capacity \| DatabaseInstance#capacity}. |
-| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceConfig.property.customTags">CustomTags</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#custom_tags \| DatabaseInstance#custom_tags}. |
-| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceConfig.property.enablePgNativeLogin">EnablePgNativeLogin</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#enable_pg_native_login \| DatabaseInstance#enable_pg_native_login}. |
-| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceConfig.property.enableReadableSecondaries">EnableReadableSecondaries</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#enable_readable_secondaries \| DatabaseInstance#enable_readable_secondaries}. |
-| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceConfig.property.nodeCount">NodeCount</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#node_count \| DatabaseInstance#node_count}. |
-| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceConfig.property.parentInstanceRef">ParentInstanceRef</a></code> | <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceParentInstanceRef">DatabaseInstanceParentInstanceRef</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#parent_instance_ref \| DatabaseInstance#parent_instance_ref}. |
-| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceConfig.property.providerConfig">ProviderConfig</a></code> | <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceProviderConfig">DatabaseInstanceProviderConfig</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#provider_config \| DatabaseInstance#provider_config}. |
-| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceConfig.property.purgeOnDelete">PurgeOnDelete</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#purge_on_delete \| DatabaseInstance#purge_on_delete}. |
-| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceConfig.property.retentionWindowInDays">RetentionWindowInDays</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#retention_window_in_days \| DatabaseInstance#retention_window_in_days}. |
-| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceConfig.property.stopped">Stopped</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#stopped \| DatabaseInstance#stopped}. |
-| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceConfig.property.usagePolicyId">UsagePolicyId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#usage_policy_id \| DatabaseInstance#usage_policy_id}. |
+| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceConfig.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#name \| DatabaseInstance#name}. |
+| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceConfig.property.capacity">Capacity</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#capacity \| DatabaseInstance#capacity}. |
+| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceConfig.property.customTags">CustomTags</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#custom_tags \| DatabaseInstance#custom_tags}. |
+| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceConfig.property.enablePgNativeLogin">EnablePgNativeLogin</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#enable_pg_native_login \| DatabaseInstance#enable_pg_native_login}. |
+| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceConfig.property.enableReadableSecondaries">EnableReadableSecondaries</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#enable_readable_secondaries \| DatabaseInstance#enable_readable_secondaries}. |
+| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceConfig.property.nodeCount">NodeCount</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#node_count \| DatabaseInstance#node_count}. |
+| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceConfig.property.parentInstanceRef">ParentInstanceRef</a></code> | <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceParentInstanceRef">DatabaseInstanceParentInstanceRef</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#parent_instance_ref \| DatabaseInstance#parent_instance_ref}. |
+| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceConfig.property.providerConfig">ProviderConfig</a></code> | <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceProviderConfig">DatabaseInstanceProviderConfig</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#provider_config \| DatabaseInstance#provider_config}. |
+| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceConfig.property.purgeOnDelete">PurgeOnDelete</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#purge_on_delete \| DatabaseInstance#purge_on_delete}. |
+| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceConfig.property.retentionWindowInDays">RetentionWindowInDays</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#retention_window_in_days \| DatabaseInstance#retention_window_in_days}. |
+| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceConfig.property.stopped">Stopped</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#stopped \| DatabaseInstance#stopped}. |
+| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceConfig.property.usagePolicyId">UsagePolicyId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#usage_policy_id \| DatabaseInstance#usage_policy_id}. |
 
 ---
 
@@ -1471,7 +1471,7 @@ Name *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#name | DatabaseInstance#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#name | DatabaseInstance#name}.
 
 ---
 
@@ -1483,7 +1483,7 @@ Capacity *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#capacity | DatabaseInstance#capacity}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#capacity | DatabaseInstance#capacity}.
 
 ---
 
@@ -1495,7 +1495,7 @@ CustomTags interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#custom_tags | DatabaseInstance#custom_tags}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#custom_tags | DatabaseInstance#custom_tags}.
 
 ---
 
@@ -1507,7 +1507,7 @@ EnablePgNativeLogin interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#enable_pg_native_login | DatabaseInstance#enable_pg_native_login}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#enable_pg_native_login | DatabaseInstance#enable_pg_native_login}.
 
 ---
 
@@ -1519,7 +1519,7 @@ EnableReadableSecondaries interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#enable_readable_secondaries | DatabaseInstance#enable_readable_secondaries}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#enable_readable_secondaries | DatabaseInstance#enable_readable_secondaries}.
 
 ---
 
@@ -1531,7 +1531,7 @@ NodeCount *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#node_count | DatabaseInstance#node_count}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#node_count | DatabaseInstance#node_count}.
 
 ---
 
@@ -1543,7 +1543,7 @@ ParentInstanceRef DatabaseInstanceParentInstanceRef
 
 - *Type:* <a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceParentInstanceRef">DatabaseInstanceParentInstanceRef</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#parent_instance_ref | DatabaseInstance#parent_instance_ref}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#parent_instance_ref | DatabaseInstance#parent_instance_ref}.
 
 ---
 
@@ -1555,7 +1555,7 @@ ProviderConfig DatabaseInstanceProviderConfig
 
 - *Type:* <a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceProviderConfig">DatabaseInstanceProviderConfig</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#provider_config | DatabaseInstance#provider_config}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#provider_config | DatabaseInstance#provider_config}.
 
 ---
 
@@ -1567,7 +1567,7 @@ PurgeOnDelete interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#purge_on_delete | DatabaseInstance#purge_on_delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#purge_on_delete | DatabaseInstance#purge_on_delete}.
 
 ---
 
@@ -1579,7 +1579,7 @@ RetentionWindowInDays *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#retention_window_in_days | DatabaseInstance#retention_window_in_days}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#retention_window_in_days | DatabaseInstance#retention_window_in_days}.
 
 ---
 
@@ -1591,7 +1591,7 @@ Stopped interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#stopped | DatabaseInstance#stopped}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#stopped | DatabaseInstance#stopped}.
 
 ---
 
@@ -1603,7 +1603,7 @@ UsagePolicyId *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#usage_policy_id | DatabaseInstance#usage_policy_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#usage_policy_id | DatabaseInstance#usage_policy_id}.
 
 ---
 
@@ -1624,8 +1624,8 @@ import "github.com/cdktn-io/cdktn-provider-databricks-go/databricks/v19/database
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceCustomTags.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#key \| DatabaseInstance#key}. |
-| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceCustomTags.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#value \| DatabaseInstance#value}. |
+| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceCustomTags.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#key \| DatabaseInstance#key}. |
+| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceCustomTags.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#value \| DatabaseInstance#value}. |
 
 ---
 
@@ -1637,7 +1637,7 @@ Key *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#key | DatabaseInstance#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#key | DatabaseInstance#key}.
 
 ---
 
@@ -1649,7 +1649,7 @@ Value *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#value | DatabaseInstance#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#value | DatabaseInstance#value}.
 
 ---
 
@@ -1670,8 +1670,8 @@ import "github.com/cdktn-io/cdktn-provider-databricks-go/databricks/v19/database
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceEffectiveCustomTags.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#key \| DatabaseInstance#key}. |
-| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceEffectiveCustomTags.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#value \| DatabaseInstance#value}. |
+| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceEffectiveCustomTags.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#key \| DatabaseInstance#key}. |
+| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceEffectiveCustomTags.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#value \| DatabaseInstance#value}. |
 
 ---
 
@@ -1683,7 +1683,7 @@ Key *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#key | DatabaseInstance#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#key | DatabaseInstance#key}.
 
 ---
 
@@ -1695,7 +1695,7 @@ Value *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#value | DatabaseInstance#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#value | DatabaseInstance#value}.
 
 ---
 
@@ -1717,9 +1717,9 @@ import "github.com/cdktn-io/cdktn-provider-databricks-go/databricks/v19/database
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceParentInstanceRef.property.branchTime">BranchTime</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#branch_time \| DatabaseInstance#branch_time}. |
-| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceParentInstanceRef.property.lsn">Lsn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#lsn \| DatabaseInstance#lsn}. |
-| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceParentInstanceRef.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#name \| DatabaseInstance#name}. |
+| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceParentInstanceRef.property.branchTime">BranchTime</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#branch_time \| DatabaseInstance#branch_time}. |
+| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceParentInstanceRef.property.lsn">Lsn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#lsn \| DatabaseInstance#lsn}. |
+| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceParentInstanceRef.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#name \| DatabaseInstance#name}. |
 
 ---
 
@@ -1731,7 +1731,7 @@ BranchTime *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#branch_time | DatabaseInstance#branch_time}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#branch_time | DatabaseInstance#branch_time}.
 
 ---
 
@@ -1743,7 +1743,7 @@ Lsn *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#lsn | DatabaseInstance#lsn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#lsn | DatabaseInstance#lsn}.
 
 ---
 
@@ -1755,7 +1755,7 @@ Name *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#name | DatabaseInstance#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#name | DatabaseInstance#name}.
 
 ---
 
@@ -1775,7 +1775,7 @@ import "github.com/cdktn-io/cdktn-provider-databricks-go/databricks/v19/database
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceProviderConfig.property.workspaceId">WorkspaceId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#workspace_id \| DatabaseInstance#workspace_id}. |
+| <code><a href="#@cdktn/provider-databricks.databaseInstance.DatabaseInstanceProviderConfig.property.workspaceId">WorkspaceId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#workspace_id \| DatabaseInstance#workspace_id}. |
 
 ---
 
@@ -1787,7 +1787,7 @@ WorkspaceId *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/database_instance#workspace_id | DatabaseInstance#workspace_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/database_instance#workspace_id | DatabaseInstance#workspace_id}.
 
 ---
 

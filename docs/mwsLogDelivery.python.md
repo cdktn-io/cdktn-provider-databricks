@@ -6,7 +6,7 @@
 
 - *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
 
-Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery | databricks_mws_log_delivery}.
+Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery | databricks_mws_log_delivery}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-databricks.mwsLogDelivery.MwsLogDelivery.Initializer"></a>
 
@@ -49,18 +49,18 @@ mwsLogDelivery.MwsLogDelivery(
 | <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDelivery.Initializer.parameter.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDelivery.Initializer.parameter.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDelivery.Initializer.parameter.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDelivery.Initializer.parameter.accountId">account_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#account_id \| MwsLogDelivery#account_id}. |
-| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDelivery.Initializer.parameter.credentialsId">credentials_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#credentials_id \| MwsLogDelivery#credentials_id}. |
-| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDelivery.Initializer.parameter.logType">log_type</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#log_type \| MwsLogDelivery#log_type}. |
-| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDelivery.Initializer.parameter.outputFormat">output_format</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#output_format \| MwsLogDelivery#output_format}. |
-| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDelivery.Initializer.parameter.storageConfigurationId">storage_configuration_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#storage_configuration_id \| MwsLogDelivery#storage_configuration_id}. |
-| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDelivery.Initializer.parameter.configId">config_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#config_id \| MwsLogDelivery#config_id}. |
-| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDelivery.Initializer.parameter.configName">config_name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#config_name \| MwsLogDelivery#config_name}. |
-| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDelivery.Initializer.parameter.deliveryPathPrefix">delivery_path_prefix</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#delivery_path_prefix \| MwsLogDelivery#delivery_path_prefix}. |
-| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDelivery.Initializer.parameter.deliveryStartTime">delivery_start_time</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#delivery_start_time \| MwsLogDelivery#delivery_start_time}. |
-| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDelivery.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#id \| MwsLogDelivery#id}. |
-| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDelivery.Initializer.parameter.status">status</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#status \| MwsLogDelivery#status}. |
-| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDelivery.Initializer.parameter.workspaceIdsFilter">workspace_ids_filter</a></code> | <code>typing.List[typing.Union[int, float]]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#workspace_ids_filter \| MwsLogDelivery#workspace_ids_filter}. |
+| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDelivery.Initializer.parameter.accountId">account_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#account_id \| MwsLogDelivery#account_id}. |
+| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDelivery.Initializer.parameter.credentialsId">credentials_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#credentials_id \| MwsLogDelivery#credentials_id}. |
+| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDelivery.Initializer.parameter.logType">log_type</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#log_type \| MwsLogDelivery#log_type}. |
+| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDelivery.Initializer.parameter.outputFormat">output_format</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#output_format \| MwsLogDelivery#output_format}. |
+| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDelivery.Initializer.parameter.storageConfigurationId">storage_configuration_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#storage_configuration_id \| MwsLogDelivery#storage_configuration_id}. |
+| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDelivery.Initializer.parameter.configId">config_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#config_id \| MwsLogDelivery#config_id}. |
+| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDelivery.Initializer.parameter.configName">config_name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#config_name \| MwsLogDelivery#config_name}. |
+| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDelivery.Initializer.parameter.deliveryPathPrefix">delivery_path_prefix</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#delivery_path_prefix \| MwsLogDelivery#delivery_path_prefix}. |
+| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDelivery.Initializer.parameter.deliveryStartTime">delivery_start_time</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#delivery_start_time \| MwsLogDelivery#delivery_start_time}. |
+| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDelivery.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#id \| MwsLogDelivery#id}. |
+| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDelivery.Initializer.parameter.status">status</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#status \| MwsLogDelivery#status}. |
+| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDelivery.Initializer.parameter.workspaceIdsFilter">workspace_ids_filter</a></code> | <code>typing.List[typing.Union[int, float]]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#workspace_ids_filter \| MwsLogDelivery#workspace_ids_filter}. |
 
 ---
 
@@ -128,7 +128,7 @@ Must be unique amongst siblings in the same scope
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#account_id | MwsLogDelivery#account_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#account_id | MwsLogDelivery#account_id}.
 
 ---
 
@@ -136,7 +136,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#credentials_id | MwsLogDelivery#credentials_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#credentials_id | MwsLogDelivery#credentials_id}.
 
 ---
 
@@ -144,7 +144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#log_type | MwsLogDelivery#log_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#log_type | MwsLogDelivery#log_type}.
 
 ---
 
@@ -152,7 +152,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#output_format | MwsLogDelivery#output_format}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#output_format | MwsLogDelivery#output_format}.
 
 ---
 
@@ -160,7 +160,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#storage_configuration_id | MwsLogDelivery#storage_configuration_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#storage_configuration_id | MwsLogDelivery#storage_configuration_id}.
 
 ---
 
@@ -168,7 +168,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#config_id | MwsLogDelivery#config_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#config_id | MwsLogDelivery#config_id}.
 
 ---
 
@@ -176,7 +176,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#config_name | MwsLogDelivery#config_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#config_name | MwsLogDelivery#config_name}.
 
 ---
 
@@ -184,7 +184,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#delivery_path_prefix | MwsLogDelivery#delivery_path_prefix}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#delivery_path_prefix | MwsLogDelivery#delivery_path_prefix}.
 
 ---
 
@@ -192,7 +192,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#delivery_start_time | MwsLogDelivery#delivery_start_time}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#delivery_start_time | MwsLogDelivery#delivery_start_time}.
 
 ---
 
@@ -200,7 +200,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#id | MwsLogDelivery#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#id | MwsLogDelivery#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -211,7 +211,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#status | MwsLogDelivery#status}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#status | MwsLogDelivery#status}.
 
 ---
 
@@ -219,7 +219,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datab
 
 - *Type:* typing.List[typing.Union[int, float]]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#workspace_ids_filter | MwsLogDelivery#workspace_ids_filter}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#workspace_ids_filter | MwsLogDelivery#workspace_ids_filter}.
 
 ---
 
@@ -804,7 +804,7 @@ The construct id used in the generated config for the MwsLogDelivery to import.
 
 The id of the existing MwsLogDelivery that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#import | import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1304,18 +1304,18 @@ mwsLogDelivery.MwsLogDeliveryConfig(
 | <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDeliveryConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDeliveryConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDeliveryConfig.property.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDeliveryConfig.property.accountId">account_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#account_id \| MwsLogDelivery#account_id}. |
-| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDeliveryConfig.property.credentialsId">credentials_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#credentials_id \| MwsLogDelivery#credentials_id}. |
-| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDeliveryConfig.property.logType">log_type</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#log_type \| MwsLogDelivery#log_type}. |
-| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDeliveryConfig.property.outputFormat">output_format</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#output_format \| MwsLogDelivery#output_format}. |
-| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDeliveryConfig.property.storageConfigurationId">storage_configuration_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#storage_configuration_id \| MwsLogDelivery#storage_configuration_id}. |
-| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDeliveryConfig.property.configId">config_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#config_id \| MwsLogDelivery#config_id}. |
-| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDeliveryConfig.property.configName">config_name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#config_name \| MwsLogDelivery#config_name}. |
-| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDeliveryConfig.property.deliveryPathPrefix">delivery_path_prefix</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#delivery_path_prefix \| MwsLogDelivery#delivery_path_prefix}. |
-| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDeliveryConfig.property.deliveryStartTime">delivery_start_time</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#delivery_start_time \| MwsLogDelivery#delivery_start_time}. |
-| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDeliveryConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#id \| MwsLogDelivery#id}. |
-| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDeliveryConfig.property.status">status</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#status \| MwsLogDelivery#status}. |
-| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDeliveryConfig.property.workspaceIdsFilter">workspace_ids_filter</a></code> | <code>typing.List[typing.Union[int, float]]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#workspace_ids_filter \| MwsLogDelivery#workspace_ids_filter}. |
+| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDeliveryConfig.property.accountId">account_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#account_id \| MwsLogDelivery#account_id}. |
+| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDeliveryConfig.property.credentialsId">credentials_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#credentials_id \| MwsLogDelivery#credentials_id}. |
+| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDeliveryConfig.property.logType">log_type</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#log_type \| MwsLogDelivery#log_type}. |
+| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDeliveryConfig.property.outputFormat">output_format</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#output_format \| MwsLogDelivery#output_format}. |
+| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDeliveryConfig.property.storageConfigurationId">storage_configuration_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#storage_configuration_id \| MwsLogDelivery#storage_configuration_id}. |
+| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDeliveryConfig.property.configId">config_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#config_id \| MwsLogDelivery#config_id}. |
+| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDeliveryConfig.property.configName">config_name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#config_name \| MwsLogDelivery#config_name}. |
+| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDeliveryConfig.property.deliveryPathPrefix">delivery_path_prefix</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#delivery_path_prefix \| MwsLogDelivery#delivery_path_prefix}. |
+| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDeliveryConfig.property.deliveryStartTime">delivery_start_time</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#delivery_start_time \| MwsLogDelivery#delivery_start_time}. |
+| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDeliveryConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#id \| MwsLogDelivery#id}. |
+| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDeliveryConfig.property.status">status</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#status \| MwsLogDelivery#status}. |
+| <code><a href="#@cdktn/provider-databricks.mwsLogDelivery.MwsLogDeliveryConfig.property.workspaceIdsFilter">workspace_ids_filter</a></code> | <code>typing.List[typing.Union[int, float]]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#workspace_ids_filter \| MwsLogDelivery#workspace_ids_filter}. |
 
 ---
 
@@ -1397,7 +1397,7 @@ account_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#account_id | MwsLogDelivery#account_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#account_id | MwsLogDelivery#account_id}.
 
 ---
 
@@ -1409,7 +1409,7 @@ credentials_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#credentials_id | MwsLogDelivery#credentials_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#credentials_id | MwsLogDelivery#credentials_id}.
 
 ---
 
@@ -1421,7 +1421,7 @@ log_type: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#log_type | MwsLogDelivery#log_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#log_type | MwsLogDelivery#log_type}.
 
 ---
 
@@ -1433,7 +1433,7 @@ output_format: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#output_format | MwsLogDelivery#output_format}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#output_format | MwsLogDelivery#output_format}.
 
 ---
 
@@ -1445,7 +1445,7 @@ storage_configuration_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#storage_configuration_id | MwsLogDelivery#storage_configuration_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#storage_configuration_id | MwsLogDelivery#storage_configuration_id}.
 
 ---
 
@@ -1457,7 +1457,7 @@ config_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#config_id | MwsLogDelivery#config_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#config_id | MwsLogDelivery#config_id}.
 
 ---
 
@@ -1469,7 +1469,7 @@ config_name: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#config_name | MwsLogDelivery#config_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#config_name | MwsLogDelivery#config_name}.
 
 ---
 
@@ -1481,7 +1481,7 @@ delivery_path_prefix: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#delivery_path_prefix | MwsLogDelivery#delivery_path_prefix}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#delivery_path_prefix | MwsLogDelivery#delivery_path_prefix}.
 
 ---
 
@@ -1493,7 +1493,7 @@ delivery_start_time: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#delivery_start_time | MwsLogDelivery#delivery_start_time}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#delivery_start_time | MwsLogDelivery#delivery_start_time}.
 
 ---
 
@@ -1505,7 +1505,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#id | MwsLogDelivery#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#id | MwsLogDelivery#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1520,7 +1520,7 @@ status: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#status | MwsLogDelivery#status}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#status | MwsLogDelivery#status}.
 
 ---
 
@@ -1532,7 +1532,7 @@ workspace_ids_filter: typing.List[typing.Union[int, float]]
 
 - *Type:* typing.List[typing.Union[int, float]]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/mws_log_delivery#workspace_ids_filter | MwsLogDelivery#workspace_ids_filter}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/mws_log_delivery#workspace_ids_filter | MwsLogDelivery#workspace_ids_filter}.
 
 ---
 
